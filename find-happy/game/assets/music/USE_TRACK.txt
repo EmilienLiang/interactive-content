@@ -1,0 +1,1 @@
+配乐：USE_TRACK.txt 存在时，tools/build.cjs 把 assets/music/m_case.mp3 打包进成品，全片只用这一首；不存在时只用 audio.js 程序合成的配乐。

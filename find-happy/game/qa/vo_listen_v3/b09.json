@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "我也这么想，他每到一个地方都先停下来听一听，像是顺着那个声音在一层一层找人。",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "温和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 856,
+   "candidatesTokenCount": 106,
+   "totalTokenCount": 1179,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 106
+    }
+   ],
+   "thoughtsTokenCount": 217
+  },
+  "finish": "STOP",
+  "seconds": 8.9
+ }
+}

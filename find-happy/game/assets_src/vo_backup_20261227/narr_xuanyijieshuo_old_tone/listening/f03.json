@@ -1,0 +1,44 @@
+{
+ "result": {
+  "transcript": "你点了一下屏幕，它抬起右前爪，贴向镜头。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "沉稳",
+   "温和",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平和自然。",
+  "emotion_tags": [
+   "平和",
+   "自然"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 799,
+   "candidatesTokenCount": 161,
+   "totalTokenCount": 1606,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 161
+    }
+   ],
+   "thoughtsTokenCount": 646
+  },
+  "finish": "STOP",
+  "seconds": 15.7
+ }
+}

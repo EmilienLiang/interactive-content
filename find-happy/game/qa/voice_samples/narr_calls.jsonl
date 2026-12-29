@@ -1,0 +1,63 @@
+{"t": "2026-12-27 17:06:18", "kind": "tts", "stem": "narr_02_云舟", "voice": "zh_male_m191_uranus_bigtts", "attempt": 1, "seconds": 25.1, "ok": true, "http": 200, "logid": "20261227170556A9B3F304CC533E33606F", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 195885}
+{"t": "2026-12-27 17:06:18", "kind": "tts", "stem": "narr_03_儒雅逸辰", "voice": "zh_male_ruyayichen_uranus_bigtts", "attempt": 1, "seconds": 25.2, "ok": true, "http": 200, "logid": "202612271705592815B2A6582B3C3DE521", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 215469}
+{"t": "2026-12-27 17:06:35", "kind": "tts", "stem": "narr_04_磁性解说男声", "voice": "zh_male_cixingjieshuonan_uranus_bigtts", "attempt": 1, "seconds": 42.3, "ok": true, "http": 200, "logid": "202612271706005200359DB56BB43CB78C", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 275373}
+{"t": "2026-12-27 17:06:50", "kind": "tts", "stem": "narr_07_儒雅青年", "voice": "zh_male_ruyaqingnian_uranus_bigtts", "attempt": 1, "seconds": 14.2, "ok": true, "http": 200, "logid": "20261227170647609F58E4869780AF8F32", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 192813}
+{"t": "2026-12-27 17:06:53", "kind": "tts", "stem": "narr_08_刘飞", "voice": "zh_male_liufei_uranus_bigtts", "attempt": 1, "seconds": 3.3, "ok": true, "http": 200, "logid": "2026122717065185D4EB711F9F613CE6BC", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 176685}
+{"t": "2026-12-27 17:06:56", "kind": "tts", "stem": "narr_01_深夜播客", "voice": "zh_male_shenyeboke_uranus_bigtts", "attempt": 1, "seconds": 63.2, "ok": true, "http": 200, "logid": "202612271705551D28AC1E10C897AB83FE", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 211629}
+{"t": "2026-12-27 17:06:57", "kind": "tts", "stem": "narr_09_大壹", "voice": "zh_male_dayi_uranus_bigtts", "attempt": 1, "seconds": 3.6, "ok": true, "http": 200, "logid": "20261227170655A88E43BDBDF9DE39B958", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 164397}
+{"t": "2026-12-27 17:06:57", "kind": "tts", "stem": "narr_05_高冷沉稳", "voice": "zh_male_gaolengchenwen_uranus_bigtts", "attempt": 1, "seconds": 38.5, "ok": true, "http": 200, "logid": "202612271706549085E93F3BCCE6E4E16A", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 225069}
+{"t": "2026-12-27 17:06:59", "kind": "tts", "stem": "narr_10_悠悠君子", "voice": "zh_male_youyoujunzi_uranus_bigtts", "attempt": 1, "seconds": 3.1, "ok": true, "http": 200, "logid": "2026122717065853DC10C69CB8A5B5D831", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 170157}
+{"t": "2026-12-27 17:07:00", "kind": "tts", "stem": "narr_11_醇厚低音", "voice": "ICL_uranus_zh_male_chunhoudiyin_tob", "attempt": 1, "seconds": 3.1, "ok": true, "http": 200, "logid": "20261227170658982FEDBF404E9F3F14A7", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 195885}
+{"t": "2026-12-27 17:07:01", "kind": "tts", "stem": "narr_06_温暖阿虎", "voice": "zh_male_wennuanahu_uranus_bigtts", "attempt": 1, "seconds": 42.9, "ok": true, "http": 200, "logid": "20261227170659F314B9821188AC344D0F", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 202797}
+{"t": "2026-12-27 17:07:01", "kind": "tts", "stem": "narr_12_知性灿灿", "voice": "zh_female_cancan_uranus_bigtts", "attempt": 1, "seconds": 4.4, "ok": true, "http": 200, "logid": "2026122717065956768926BB4EBF9FC3A7", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 198957}
+{"t": "2026-12-27 17:07:03", "kind": "tts", "stem": "narr_13_文静毛毛", "voice": "zh_female_wenjingmaomao_uranus_bigtts", "attempt": 1, "seconds": 3.9, "ok": true, "http": 200, "logid": "202612271707012B90DBBD70A4259E6C16", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 205869}
+{"t": "2026-12-27 17:07:04", "kind": "tts", "stem": "narr_R1_悬疑解说_旧语气", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "attempt": 1, "seconds": 3.8, "ok": true, "http": 200, "logid": "2026122717070193FEE4EB2D98D04F5732", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 218157}
+{"t": "2026-12-27 17:07:09", "kind": "tts", "stem": "narr_R2_悬疑解说_新语气", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "attempt": 1, "seconds": 7.9, "ok": true, "http": 200, "logid": "202612271707061E51EB7895BDBA7E1DE3", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 235053}
+{"t": "2026-12-27 17:07:34", "kind": "judge", "stem": "narr_01_深夜播客", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 15.5}
+{"t": "2026-12-27 17:07:34", "kind": "judge", "stem": "narr_02_云舟", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 15.8}
+{"t": "2026-12-27 17:07:34", "kind": "judge", "stem": "narr_02_云舟", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 16.0}
+{"t": "2026-12-27 17:07:35", "kind": "judge", "stem": "narr_01_深夜播客", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 17.4}
+{"t": "2026-12-27 17:07:48", "kind": "judge", "stem": "narr_03_儒雅逸辰", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.5}
+{"t": "2026-12-27 17:07:49", "kind": "judge", "stem": "narr_03_儒雅逸辰", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 15.6}
+{"t": "2026-12-27 17:07:51", "kind": "judge", "stem": "narr_04_磁性解说男声", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 16.0}
+{"t": "2026-12-27 17:07:52", "kind": "judge", "stem": "narr_04_磁性解说男声", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 17.8}
+{"t": "2026-12-27 17:08:03", "kind": "judge", "stem": "narr_05_高冷沉稳", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.6}
+{"t": "2026-12-27 17:08:06", "kind": "judge", "stem": "narr_06_温暖阿虎", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.8}
+{"t": "2026-12-27 17:08:07", "kind": "judge", "stem": "narr_05_高冷沉稳", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 18.1}
+{"t": "2026-12-27 17:08:08", "kind": "judge", "stem": "narr_06_温暖阿虎", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 16.3}
+{"t": "2026-12-27 17:08:16", "kind": "judge", "stem": "narr_07_儒雅青年", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 13.8}
+{"t": "2026-12-27 17:08:22", "kind": "judge", "stem": "narr_08_刘飞", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 13.8}
+{"t": "2026-12-27 17:08:23", "kind": "judge", "stem": "narr_08_刘飞", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 15.0}
+{"t": "2026-12-27 17:08:24", "kind": "judge", "stem": "narr_07_儒雅青年", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 17.5}
+{"t": "2026-12-27 17:08:31", "kind": "judge", "stem": "narr_09_大壹", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.7}
+{"t": "2026-12-27 17:08:38", "kind": "judge", "stem": "narr_10_悠悠君子", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 15.2}
+{"t": "2026-12-27 17:08:39", "kind": "judge", "stem": "narr_09_大壹", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 16.7}
+{"t": "2026-12-27 17:08:39", "kind": "judge", "stem": "narr_10_悠悠君子", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 15.4}
+{"t": "2026-12-27 17:08:47", "kind": "judge", "stem": "narr_11_醇厚低音", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 16.3}
+{"t": "2026-12-27 17:08:52", "kind": "judge", "stem": "narr_12_知性灿灿", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 13.8}
+{"t": "2026-12-27 17:08:53", "kind": "judge", "stem": "narr_12_知性灿灿", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 13.6}
+{"t": "2026-12-27 17:08:53", "kind": "judge", "stem": "narr_11_醇厚低音", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 15.5}
+{"t": "2026-12-27 17:09:02", "kind": "judge", "stem": "narr_13_文静毛毛", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.8}
+{"t": "2026-12-27 17:09:07", "kind": "judge", "stem": "narr_13_文静毛毛", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 14.6}
+{"t": "2026-12-27 17:09:08", "kind": "judge", "stem": "narr_R1_悬疑解说_旧语气", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 15.7}
+{"t": "2026-12-27 17:09:12", "kind": "judge", "stem": "narr_R1_悬疑解说_旧语气", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 18.5}
+{"t": "2026-12-27 17:09:17", "kind": "judge", "stem": "narr_R2_悬疑解说_新语气", "pass": 1, "attempt": 1, "ok": true, "error": "", "seconds": 14.4}
+{"t": "2026-12-27 17:09:22", "kind": "judge", "stem": "narr_R2_悬疑解说_新语气", "pass": 2, "attempt": 1, "ok": true, "error": "", "seconds": 14.6}
+{"t": "2026-12-27 17:11:11", "kind": "judge_compare", "run": 1, "attempt": 1, "ok": true, "error": "", "seconds": 51.0}
+{"t": "2026-12-27 17:12:14", "kind": "judge_compare", "run": 2, "attempt": 1, "ok": true, "error": "", "seconds": 54.9}
+{"t": "2026-12-27 17:13:07", "kind": "judge_compare", "run": 3, "attempt": 1, "ok": true, "error": "", "seconds": 52.7}
+{"t": "2026-12-27 17:30:10", "kind": "tts", "stem": "narr_R2_悬疑解说_新语气_rate+10", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 10, "attempt": 1, "seconds": 4.1, "ok": true, "http": 200, "logid": "20261227173008F466C19746810039A295", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 198189}
+{"t": "2026-12-27 17:30:14", "kind": "tts", "stem": "narr_R2_悬疑解说_新语气_rate+20", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 20, "attempt": 1, "seconds": 3.8, "ok": true, "http": 200, "logid": "20261227173011BC63EF0E69BB594EEBD7", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 190509}
+{"t": "2026-12-27 17:30:27", "kind": "judge_speed", "stem": "narr_R2_悬疑解说_新语气", "attempt": 1, "ok": true, "error": "", "seconds": 12.5}
+{"t": "2026-12-27 17:30:43", "kind": "judge_speed", "stem": "narr_R2_悬疑解说_新语气_rate+10", "attempt": 1, "ok": true, "error": "", "seconds": 15.8}
+{"t": "2026-12-27 17:30:52", "kind": "judge_speed", "stem": "narr_R2_悬疑解说_新语气_rate+20", "attempt": 1, "ok": true, "error": "", "seconds": 8.6}
+{"t": "2026-12-27 17:31:24", "kind": "tts", "stem": "scratch:R2_rate0_b", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 4.1, "ok": true, "http": 200, "logid": "20261227173121EED6AC911D49F555082D", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 224685}
+{"t": "2026-12-27 17:31:27", "kind": "tts", "stem": "scratch:R2_rate10_b", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 10, "attempt": 1, "seconds": 3.7, "ok": true, "http": 200, "logid": "20261227173125705981446D2797416A47", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 180909}
+{"t": "2026-12-27 17:32:09", "kind": "tts", "stem": "scratch:R2_rate0_c", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.7, "ok": true, "http": 200, "logid": "2026122717320763553C4BB3FB5CBA551D", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 218157}
+{"t": "2026-12-27 17:32:09", "kind": "tts", "stem": "scratch:R2_rate20_b", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 20, "attempt": 1, "seconds": 4.1, "ok": true, "http": 200, "logid": "20261227173207C28501CCCF4BFA1C1DAE", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 176685}
+{"t": "2026-12-27 17:32:09", "kind": "tts", "stem": "scratch:R2_rate10_c", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 10, "attempt": 1, "seconds": 4.2, "ok": true, "http": 200, "logid": "20261227173207AEFE90AFA671DE85F549", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 201645}
+{"t": "2026-12-27 17:32:13", "kind": "tts", "stem": "scratch:R2_rate5_a", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 5, "attempt": 1, "seconds": 3.5, "ok": true, "http": 200, "logid": "202612271732115F81D3DDD6CDC39E0334", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 198957}
+{"t": "2026-12-27 17:32:13", "kind": "tts", "stem": "scratch:R2_rate20_c", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 20, "attempt": 1, "seconds": 3.9, "ok": true, "http": 200, "logid": "20261227173211FAE31426D4373D3FF103", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 185133}
+{"t": "2026-12-27 17:32:14", "kind": "tts", "stem": "scratch:R2_rate5_b", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 5, "attempt": 1, "seconds": 4.4, "ok": true, "http": 200, "logid": "20261227173211248693649E258D406622", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 217389}
+{"t": "2026-12-27 17:32:17", "kind": "tts", "stem": "scratch:R2_rate5_c", "voice": "zh_male_xuanyijieshuo_uranus_bigtts", "rate": 5, "attempt": 1, "seconds": 4.1, "ok": true, "http": 200, "logid": "20261227173215137DBB066FECC24C6201", "code": 20000000, "message": "OK", "text_words": 56, "bytes": 207789}
+{"t": "2026-12-27 17:35:39", "kind": "judge_speed", "stem": "narr_R2_悬疑解说_新语气_rate+5", "attempt": 1, "ok": true, "error": "", "seconds": 10.3}

@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "客房的同事说，他特别粘人，住进来这几天，连房门口都不肯自己去。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 32,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 485,
+   "candidatesTokenCount": 94,
+   "totalTokenCount": 942,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 94
+    }
+   ],
+   "thoughtsTokenCount": 363
+  },
+  "finish": "STOP",
+  "seconds": 7.4
+ }
+}

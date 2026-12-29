@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个女性声音在稍远处叫了一个名字。",
+  "is_human_voice": "yes",
+  "transcript": "哈利",
+  "action": "叫名字",
+  "gender": "female",
+  "gender_confidence": 8,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 1135,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 100
+    }
+   ],
+   "thoughtsTokenCount": 663
+  },
+  "finish": "STOP",
+  "seconds": 9.8
+ }
+}

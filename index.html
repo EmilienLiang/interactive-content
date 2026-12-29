@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>互动内容</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f6f3ee; --fg: #1d1b18; --muted: #6f6a62; --line: #ddd6ca; --card: #fffdf9; --accent: #8a5a2b; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14130f; --fg: #ece7dd; --muted: #9a9387; --line: #2e2b25; --card: #1c1a16; --accent: #d9a566; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.7 -apple-system, "PingFang SC", "Noto Sans SC", "Microsoft YaHei", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 64px 24px 96px; }
+  h1 { font-size: 30px; line-height: 1.3; margin: 0 0 12px; letter-spacing: .02em; }
+  .lede { color: var(--muted); margin: 0 0 48px; text-wrap: pretty; }
+  h2 { font-size: 13px; font-weight: 600; letter-spacing: .16em; color: var(--muted); margin: 0 0 14px; }
+  a.card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 22px 20px; margin-bottom: 14px; }
+  a.card:hover, a.card:focus-visible { border-color: var(--accent); outline: none; }
+  .card h3 { font-size: 20px; margin: 0 0 6px; }
+  .card p { margin: 0; color: var(--muted); font-size: 15px; }
+  .card .go { display: inline-block; margin-top: 14px; color: var(--accent); font-size: 15px; font-weight: 600; }
+  section + section { margin-top: 44px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>互动内容</h1>
+  <p class="lede">把一件想说的事做成能点、能玩的小作品。下面的作品用手机点开就能体验。</p>
+
+  <section>
+    <h2>作 品</h2>
+    <a class="card" href="find-happy/">
+      <h3>寻找 Happy</h3>
+      <p>2026 年 12 月。悬疑互动邀请游戏，约 5 分钟，建议打开声音。</p>
+      <span class="go">开始体验</span>
+    </a>
+  </section>
+
+  <section>
+    <h2>方 法</h2>
+    <a class="card" href="互动内容工作流.html">
+      <h3>互动内容工作流</h3>
+      <p>做这类作品的通用流程：五个问题、十个步骤、八条原则。</p>
+      <span class="go">阅读文档</span>
+    </a>
+  </section>
+</main>
+</body>
+</html>

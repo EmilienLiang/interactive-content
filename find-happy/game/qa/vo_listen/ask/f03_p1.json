@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "zhua": "zhuǎ"
+  },
+  "evidence": "在「右前爪」中，可以清晰听到「爪」读作 zhuǎ。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 322,
+   "candidatesTokenCount": 37,
+   "totalTokenCount": 700,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 37
+    }
+   ],
+   "thoughtsTokenCount": 341
+  },
+  "finish": "STOP",
+  "seconds": 7.3
+ }
+}

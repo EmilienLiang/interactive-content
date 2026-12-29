@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个略显沉闷的男声在叫一个名字",
+  "is_human_voice": "yes",
+  "transcript": "哈利",
+  "action": "叫名字",
+  "gender": "male",
+  "gender_confidence": 8,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 103,
+   "totalTokenCount": 737,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 103
+    }
+   ],
+   "thoughtsTokenCount": 262
+  },
+  "finish": "STOP",
+  "seconds": 8.6
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "苏元纸袋没拆，香肠好好的，门锁小票停在八点四十五。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "平直"
+  ],
+  "pace": "medium",
+  "delivery": "语气平淡克制，冷静陈述细节。",
+  "emotion_tags": [
+   "冷静",
+   "平淡",
+   "克制"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 838,
+   "candidatesTokenCount": 180,
+   "totalTokenCount": 1492,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 180
+    }
+   ],
+   "thoughtsTokenCount": 474
+  },
+  "finish": "STOP",
+  "seconds": 16.2
+ }
+}

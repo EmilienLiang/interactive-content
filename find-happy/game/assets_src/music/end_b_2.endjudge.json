@@ -1,0 +1,37 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "key_mode": "minor",
+  "mood": [
+   "忧郁",
+   "温暖",
+   "神秘",
+   "怀旧",
+   "温柔"
+  ],
+  "sad": 6,
+  "hopeful": 4,
+  "warm": 6,
+  "suspense": 5,
+  "sudden_loud": [],
+  "fit_end": 7,
+  "fit_reason": "整体温暖且带有恰到好处的侦探悬疑感，但小调旋律略显忧郁，期待感稍弱，且结尾收束感较强不利于直接无缝循环。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 4122,
+   "candidatesTokenCount": 104,
+   "totalTokenCount": 5245,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 104
+    }
+   ],
+   "thoughtsTokenCount": 1019
+  },
+  "finish": "STOP",
+  "seconds": 14.4
+ }
+}

@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "de": "děi"
+  },
+  "evidence": "音频中清晰读作第三声 děi。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 349,
+   "candidatesTokenCount": 26,
+   "totalTokenCount": 518,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 26
+    }
+   ],
+   "thoughtsTokenCount": 143
+  },
+  "finish": "STOP",
+  "seconds": 5.2
+ }
+}

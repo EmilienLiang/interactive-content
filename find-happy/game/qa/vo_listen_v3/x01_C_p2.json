@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个略显遥远、带有回声的女声在说“Hello”。",
+  "is_human_voice": "yes",
+  "transcript": "Hello",
+  "action": "说话",
+  "gender": "female",
+  "gender_confidence": 8,
+  "distance": "far",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 105,
+   "totalTokenCount": 984,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 105
+    }
+   ],
+   "thoughtsTokenCount": 507
+  },
+  "finish": "STOP",
+  "seconds": 9.2
+ }
+}

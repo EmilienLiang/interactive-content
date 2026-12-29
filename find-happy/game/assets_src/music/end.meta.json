@@ -1,0 +1,17 @@
+{
+ "name": "end",
+ "task_id": 294785266,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 38.6,
+ "prompt": "Warm, gentle closing cue from the same light detective mystery soundtrack: the recurring four note motif played slowly on soft piano and celesta, warm sustained strings, upright bass, only the softest brushes. Starts in a minor key and settles into a hopeful major key feeling, cozy, like the case will continue tomorrow. Around 84 BPM. Instrumental only, no vocals, no choir, no humming, no spoken words. Not horror, no jump scares, no big hits, no risers, no heavy drums. Steady, even dynamics from start to end so it can sit under spoken dialogue; loopable.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "end_1.mp3",
+  "end_2.mp3"
+ ],
+ "error": null
+}

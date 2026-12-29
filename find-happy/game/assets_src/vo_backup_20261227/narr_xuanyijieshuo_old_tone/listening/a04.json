@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "你照亮灰色扶手椅，团着条白毛巾，暗处像睡着的他。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "低沉",
+   "磁性",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气平静舒缓，略带怀念。",
+  "emotion_tags": [
+   "平静",
+   "舒缓",
+   "怀念"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 842,
+   "candidatesTokenCount": 195,
+   "totalTokenCount": 1356,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 195
+    }
+   ],
+   "thoughtsTokenCount": 319
+  },
+  "finish": "STOP",
+  "seconds": 12.8
+ }
+}

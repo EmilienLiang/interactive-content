@@ -1,0 +1,50 @@
+{
+ "result": {
+  "transcript": "Happy在八零八房不见了，门锁得好好的，香肠一口没动。",
+  "english_words": [
+   {
+    "word": "Happy",
+    "sounded_like": "嗨皮",
+    "natural": true
+   }
+  ],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气略带担忧和疑惑。",
+  "emotion_tags": [
+   "担忧",
+   "疑惑"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 826,
+   "candidatesTokenCount": 220,
+   "totalTokenCount": 1797,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 220
+    }
+   ],
+   "thoughtsTokenCount": 751
+  },
+  "finish": "STOP",
+  "seconds": 16.2
+ }
+}

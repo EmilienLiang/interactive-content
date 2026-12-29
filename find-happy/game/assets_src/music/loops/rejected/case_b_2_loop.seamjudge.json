@@ -1,0 +1,52 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "yes",
+     "when_s": 8,
+     "what": "在约 8 秒处尾音和节拍衔接略有突兀跳变，音色突然切入高音钢片琴过渡并转入长笛与弦乐段落。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "全段节拍连贯、音色与过渡自然流畅，未听出剪辑拼接痕迹。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 1"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段音乐节拍连贯、和声与配器过渡自然，未听出剪辑拼接痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8,
+     "what": "约第8秒处音乐突然切入另一乐句，伴随明显的乐段跳变、音色变化与轻微节奏断开感。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

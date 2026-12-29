@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#05070b">
+<meta name="format-detection" content="telephone=no">
+<meta name="robots" content="noindex">
+<meta name="description" content="一只小白狗从锁着的客房里消失了。接起电话，帮忙找找它。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%90%BE%3C/text%3E%3C/svg%3E">
+<title>@TITLE@</title>
+<style>@CSS@</style>
+</head>
+<body>
+<div id="app">
+ <div id="stage" data-state="loading">
+  <canvas id="gl" aria-label="游戏画面"></canvas>
+  <canvas id="fog" hidden></canvas>
+  <div id="feed" hidden>
+   <i class="c tl"></i><i class="c tr"></i><i class="c bl"></i><i class="c br"></i>
+   <div class="rec"><b></b><span id="feedRec">REC</span></div>
+   <div class="cam" id="feedLabel"></div>
+   <div class="tc" id="feedTime"></div>
+   <div class="lost" id="feedLost" hidden>NO SIGNAL</div>
+   <div class="sys" id="feedSys" hidden></div>
+  </div>
+  <div id="hotspots"></div>
+  <div id="shadeBottom"></div>
+  <div id="lids"><i></i><i></i></div>
+
+  <div id="hud" hidden>
+   <div id="chapter"></div>
+   <div class="btns">
+    <button id="btnClues" aria-label="线索簿"><svg viewBox="0 0 24 24"><path d="M6 3h10l3 3v15H6zM9 9h7M9 13h7M9 17h4"/></svg><b id="clueCount">0</b></button>
+    <button id="btnSound" aria-label="声音"><svg viewBox="0 0 24 24"><path class="on" d="M4 9v6h4l5 4V5L8 9zM16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path class="off" d="M4 9v6h4l5 4V5L8 9zM16 9l5 6M21 9l-5 6"/></svg></button>
+   </div>
+  </div>
+
+  <div id="witness" hidden>
+   <div class="ava" id="witAva"></div>
+   <div class="meta"><b id="witName"></b><span id="witRole"></span></div>
+   <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <div id="subs" aria-live="polite"><span class="who" id="subWho"></span><p id="subText"></p></div>
+  <div id="prompt" hidden><span class="ring"><i></i></span><span id="promptText"></span></div>
+  <div id="toast" hidden></div>
+
+  <div id="card" hidden><div class="in"><span class="kick" id="cardKick"></span><h2 id="cardTitle"></h2><i class="rule"></i><p id="cardSub"></p></div></div>
+
+  <div id="closeup" hidden>
+   <div class="prop"><img id="cuImg" alt=""></div>
+   <div class="note"><span class="stamp" id="cuStamp" hidden>线索</span><h3 id="cuTitle"></h3><p id="cuText"></p></div>
+   <div class="tapmore">轻触继续</div>
+  </div>
+
+  <div id="notebook" hidden>
+   <div class="sheet"><header><h3>线索簿</h3><button id="nbClose" aria-label="关闭">×</button></header><ul id="nbList"></ul><p class="empty" id="nbEmpty">还没有线索。到处看看。</p></div>
+  </div>
+
+  <div id="puzzle" hidden>
+   <div class="file"><span class="tab" id="pzTab">推理</span><h3 id="pzTitle"></h3><p class="ask" id="pzAsk"></p><div id="pzBody"></div><p class="fb" id="pzFb"></p><div class="acts"><button id="pzReset" hidden>重来</button><button id="pzOk" hidden>确定</button></div></div>
+  </div>
+
+  <div id="choice" hidden><div class="opts" id="choiceOpts"></div></div>
+
+  <div id="invite" hidden>
+   <div class="ticket">
+    <span class="kick" id="ivKick"></span>
+    <h2 id="ivTitle"></h2>
+    <div class="date"><b id="ivDate"></b><span id="ivPlace"></span></div>
+    <p id="ivBody"></p>
+    <div class="acts"><button class="yes" id="ivYes"></button><button class="no" id="ivNo"></button></div>
+   </div>
+  </div>
+
+  <div id="final" hidden><div class="in"><div class="top"><span class="kick" id="fnKick"></span><h2 id="fnTitle"></h2><p id="fnBody"></p></div><div class="bot"><span class="foot" id="fnFoot"></span><button id="fnAgain">再玩一次</button></div></div></div>
+
+  <div id="call" hidden>
+   <div class="who">
+    <span class="kick" id="callKick"></span>
+    <div class="ava" id="callAva"><i></i><i></i><i></i><svg viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.5a12 12 0 0 0 7.1 7.1l1.5-2.1 4.2 1.6v3.2a1.8 1.8 0 0 1-1.9 1.8A17 17 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5z"/></svg></div>
+    <h2 id="callFrom"></h2>
+    <p id="callSub"></p>
+   </div>
+   <div class="slide" id="callTrack"><span id="callHint"></span><button id="callKnob" aria-label="接听"><svg viewBox="0 0 24 24"><path d="M5 3.5h3.2l1.6 4.2-2.1 1.5a12 12 0 0 0 7.1 7.1l1.5-2.1 4.2 1.6v3.2a1.8 1.8 0 0 1-1.9 1.8A17 17 0 0 1 3.2 5.4 1.8 1.8 0 0 1 5 3.5z"/></svg></button></div>
+  </div>
+
+  <div id="start" hidden>
+   <div class="in">
+    <h1 id="stTitle"></h1>
+    <button id="stGo"><span class="ring"><i></i></span><em id="stGoText">轻触开始</em></button>
+    <span class="tip">建议打开声音，约 5 分钟</span>
+   </div>
+  </div>
+  <div id="loading"><div class="in"><i class="paw"></i><span id="loadText">正在调取案卷</span></div></div>
+  <div id="rotate">请把手机竖过来</div>
+ </div>
+</div>
+<script>
+// 首屏先出：案卷很大，后面的脚本还在下载时，加载动画已经在转。
+(function(){var s=document.getElementById('stage');function u(){s.style.setProperty('--u',(s.clientWidth/100)+'px')}u();addEventListener('resize',u);window.__fhUnit=u;})();
+</script>
+<script>@VENDOR@</script>
+<script>@ENGINE@</script>
+<script>@DATA@</script>
+<script>@MAIN@</script>
+</body>
+</html>

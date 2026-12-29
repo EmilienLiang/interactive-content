@@ -1,0 +1,33 @@
+{
+ "result": {
+  "transcript": "Happy从八零八房里不见了，门是锁着的，给它点的三文鱼罐头一口没动。",
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清脆",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": [],
+  "room_reading": "八零八"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 701,
+   "candidatesTokenCount": 118,
+   "totalTokenCount": 1354,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 118
+    }
+   ],
+   "thoughtsTokenCount": 535
+  },
+  "finish": "STOP",
+  "seconds": 13.7
+ }
+}

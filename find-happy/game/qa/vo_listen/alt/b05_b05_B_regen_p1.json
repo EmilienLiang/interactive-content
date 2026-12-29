@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "苏元的变迁。八点五十，闻过香肠没停，进了电梯，旁边还有半块饼干。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平静沉稳，带有客观叙述感。",
+  "emotion_tags": [
+   "平静",
+   "沉稳",
+   "客观"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 900,
+   "candidatesTokenCount": 162,
+   "totalTokenCount": 1613,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 162
+    }
+   ],
+   "thoughtsTokenCount": 551
+  },
+  "finish": "STOP",
+  "seconds": 16.6
+ }
+}

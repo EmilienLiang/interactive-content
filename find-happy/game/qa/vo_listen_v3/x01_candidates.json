@@ -1,0 +1,277 @@
+{
+ "A": {
+  "male": "zh_male_wennuanahu_uranus_bigtts",
+  "female": "zh_female_cancan_uranus_bigtts",
+  "dur": 1.15,
+  "mean": -27.0,
+  "peak": -9.6,
+  "lufs": -25.0,
+  "shift_male": 2.0,
+  "shift_female": -2.0,
+  "lowpass": 1000,
+  "judge": [
+   {
+    "what": "一个略显模糊且带有混响的人声在远处打招呼",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "打招呼",
+    "gender": "female",
+    "gender_confidence": 7,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "听到一个略显沉闷、带有混响的男声说了一声“Hello”。",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "说话",
+    "gender": "male",
+    "gender_confidence": 7,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ },
+ "B": {
+  "male": "zh_male_m191_uranus_bigtts",
+  "female": "zh_female_wenjingmaomao_uranus_bigtts",
+  "dur": 1.27,
+  "mean": -27.0,
+  "peak": -11.3,
+  "lufs": -25.4,
+  "shift_male": 2.5,
+  "shift_female": -2.5,
+  "lowpass": 900,
+  "judge": [
+   {
+    "what": "一个略显沉闷和遥远的女性声音在轻声呼唤",
+    "is_human_voice": "yes",
+    "transcript": "阿姨",
+    "action": "叫名字",
+    "gender": "female",
+    "gender_confidence": 8,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一个略显模糊的女声似乎在叫人。",
+    "is_human_voice": "yes",
+    "transcript": "阿姨",
+    "action": "叫名字",
+    "gender": "female",
+    "gender_confidence": 7,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ },
+ "C": {
+  "male": "zh_male_wennuanahu_uranus_bigtts",
+  "female": "zh_female_cancan_uranus_bigtts",
+  "dur": 1.15,
+  "mean": -26.9,
+  "peak": -9.4,
+  "lufs": -25.0,
+  "shift_male": 2.0,
+  "shift_female": -2.0,
+  "lowpass": 800,
+  "judge": [
+   {
+    "what": "一段听起来有些遥远且闷闷的人声在说Hello",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "说话",
+    "gender": "female",
+    "gender_confidence": 6,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一个略显遥远、带有回声的女声在说“Hello”。",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "说话",
+    "gender": "female",
+    "gender_confidence": 8,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ },
+ "D": {
+  "male": "zh_male_wennuanahu_uranus_bigtts",
+  "female": "zh_female_cancan_uranus_bigtts",
+  "dur": 1.15,
+  "mean": -27.0,
+  "peak": -10.1,
+  "lufs": -25.0,
+  "shift_male": 3.4,
+  "shift_female": -4.8,
+  "lowpass": 1200,
+  "judge": [
+   {
+    "what": "一个听起来有些遥远且发闷的人声在叫名字，听起来像是“海伦”。",
+    "is_human_voice": "yes",
+    "transcript": "海伦",
+    "action": "叫名字",
+    "gender": "male",
+    "gender_confidence": 6,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一声从远处传来的、略显闷糊的男声呼喊，似乎在叫“海伦”",
+    "is_human_voice": "yes",
+    "transcript": "海伦",
+    "action": "叫名字",
+    "gender": "male",
+    "gender_confidence": 7,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "yes",
+    "artefacts": []
+   }
+  ]
+ },
+ "E": {
+  "male": "zh_male_wennuanahu_uranus_bigtts",
+  "female": "zh_female_cancan_uranus_bigtts",
+  "dur": 1.15,
+  "mean": -26.9,
+  "peak": -9.4,
+  "lufs": -24.9,
+  "shift_male": 2.6,
+  "shift_female": -5.6,
+  "lowpass": 1100,
+  "judge": [
+   {
+    "what": "一个男性在有一定距离的地方说了一声Hello，带有明显的房间回声",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "说话",
+    "gender": "male",
+    "gender_confidence": 9,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一个听起来有些遥远且带有混响的男声说了一声Hello",
+    "is_human_voice": "yes",
+    "transcript": "Hello",
+    "action": "说话",
+    "gender": "male",
+    "gender_confidence": 8,
+    "distance": "far",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ },
+ "F": {
+  "male": "zh_male_wennuanahu_uranus_bigtts",
+  "female": null,
+  "dur": 1.16,
+  "mean": -26.9,
+  "peak": -10.4,
+  "lufs": -24.5,
+  "shift_male": 2.6,
+  "shift_female": null,
+  "lowpass": 1200,
+  "judge": [
+   {
+    "what": "一个略显沉闷的男声在叫一个名字",
+    "is_human_voice": "yes",
+    "transcript": "哈利",
+    "action": "叫名字",
+    "gender": "male",
+    "gender_confidence": 8,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一个女性声音在稍远处叫了一个名字。",
+    "is_human_voice": "yes",
+    "transcript": "哈利",
+    "action": "叫名字",
+    "gender": "female",
+    "gender_confidence": 8,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ },
+ "_final": {
+  "picked": "F",
+  "target_lufs": -27.1,
+  "lines_lufs_mean": -19.06,
+  "lines_mean_db": -18.94,
+  "dur": 1.16,
+  "mean": -28.9,
+  "peak": -12.4,
+  "lufs": -26.5,
+  "shift_male": 2.6,
+  "shift_female": null,
+  "lowpass": 1200,
+  "judge": [
+   {
+    "what": "一个女性声音在稍远处叫了一声名字，听起来像“海弟”或“Heidi”。",
+    "is_human_voice": "yes",
+    "transcript": "海弟",
+    "action": "叫名字",
+    "gender": "female",
+    "gender_confidence": 8,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   },
+   {
+    "what": "一个略带混响的男声在叫“哈利”。",
+    "is_human_voice": "yes",
+    "transcript": "哈利",
+    "action": "叫名字",
+    "gender": "male",
+    "gender_confidence": 8,
+    "distance": "medium",
+    "muffled": "yes",
+    "mood": "neutral",
+    "is_shout": "no",
+    "artefacts": []
+   }
+  ]
+ }
+}

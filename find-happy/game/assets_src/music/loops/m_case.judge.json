@@ -1,0 +1,45 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "拨弦乐器",
+   "长笛",
+   "单簧管",
+   "钢片琴",
+   "弓弦乐器"
+  ],
+  "tempo_bpm": 115,
+  "key_mode": "minor",
+  "mood": [
+   "神秘",
+   "俏皮",
+   "好奇",
+   "温暖",
+   "优雅"
+  ],
+  "genre": "轻松悬疑风格的侦探室内乐配乐",
+  "sudden_loud": [],
+  "dynamics": "varies",
+  "horror": "no",
+  "under_dialogue": 8,
+  "fit": 9,
+  "fit_reason": "拨弦、木管与钢片琴的搭配营造出恰到好处的悬疑与俏皮感，温暖优雅且毫无恐怖氛围，非常契合轻松侦探解谜游戏的查案场景。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2378,
+   "candidatesTokenCount": 192,
+   "totalTokenCount": 3408,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 192
+    }
+   ],
+   "thoughtsTokenCount": 838
+  },
+  "finish": "STOP",
+  "seconds": 13.3
+ }
+}

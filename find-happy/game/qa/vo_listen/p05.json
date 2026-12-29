@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "门外滚轮一响，镜头就被撞歪，彻底黑屏。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 30,
+  "age_high": 40,
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "厚实"
+  ],
+  "pace": "medium",
+  "delivery": "带有叙事感和轻微紧张感的陈述语气。",
+  "emotion_tags": [
+   "紧张",
+   "严肃",
+   "叙事"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 831,
+   "candidatesTokenCount": 179,
+   "totalTokenCount": 1209,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 179
+    }
+   ],
+   "thoughtsTokenCount": 199
+  },
+  "finish": "STOP",
+  "seconds": 10.9
+ }
+}

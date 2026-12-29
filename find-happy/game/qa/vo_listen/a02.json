@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "电子锁我刚复核过，没坏，所以我才头大呢。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清晰",
+   "干练",
+   "略沉"
+  ],
+  "pace": "medium",
+  "delivery": "语气无奈，略带烦恼。",
+  "emotion_tags": [
+   "无奈",
+   "烦恼",
+   "困惑"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 149,
+   "totalTokenCount": 1330,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 149
+    }
+   ],
+   "thoughtsTokenCount": 376
+  },
+  "finish": "STOP",
+  "seconds": 12.1
+ }
+}

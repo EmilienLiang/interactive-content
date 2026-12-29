@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "你照到门边，他最爱的篮球掉在这，沾了团杏子果酱。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "沉稳",
+   "温和",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，带有讲故事的叙述感。",
+  "emotion_tags": [
+   "平静",
+   "叙述",
+   "温和"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 860,
+   "candidatesTokenCount": 200,
+   "totalTokenCount": 1428,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 200
+    }
+   ],
+   "thoughtsTokenCount": 368
+  },
+  "finish": "STOP",
+  "seconds": 12.7
+ }
+}

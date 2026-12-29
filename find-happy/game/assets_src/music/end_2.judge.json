@@ -1,0 +1,43 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "钢琴",
+   "弦乐",
+   "长笛"
+  ],
+  "tempo_bpm": 80,
+  "key_mode": "minor",
+  "mood": [
+   "忧伤",
+   "怀旧",
+   "温柔",
+   "宁静",
+   "神秘"
+  ],
+  "genre": "抒情柔和的钢琴与室内管弦乐原声配乐",
+  "sudden_loud": [],
+  "dynamics": "varies",
+  "horror": "no",
+  "under_dialogue": 8,
+  "fit": 4,
+  "fit_reason": "整体曲风过于忧伤抒情且节奏偏慢，虽然温暖不恐怖，但缺乏侦探查案应有的轻快、俏皮与好奇探索感。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2434,
+   "candidatesTokenCount": 174,
+   "totalTokenCount": 3870,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 174
+    }
+   ],
+   "thoughtsTokenCount": 1262
+  },
+  "finish": "STOP",
+  "seconds": 17.6
+ }
+}

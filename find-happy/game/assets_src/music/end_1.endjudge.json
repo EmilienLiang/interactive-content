@@ -1,0 +1,37 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "key_mode": "minor",
+  "mood": [
+   "温暖",
+   "微忧",
+   "神秘",
+   "期待",
+   "治愈"
+  ],
+  "sad": 4,
+  "hopeful": 7,
+  "warm": 8,
+  "suspense": 5,
+  "sudden_loud": [],
+  "fit_end": 9,
+  "fit_reason": "旋律温暖治愈又带有一丝轻柔的神秘感，弦乐推进营造出期待氛围，情绪克制不恐怖，非常适合作为寻找小狗未果但充满后续期待的结尾循环配乐。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2229,
+   "candidatesTokenCount": 106,
+   "totalTokenCount": 3136,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 106
+    }
+   ],
+   "thoughtsTokenCount": 801
+  },
+  "finish": "STOP",
+  "seconds": 13.7
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "那太好了，他认得您，说不定您一到，他自己就跑出来了。",
+  "gender": "female",
+  "age_low": 20,
+  "age_high": 28,
+  "timbre": [
+   "清脆",
+   "明亮",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 465,
+   "candidatesTokenCount": 81,
+   "totalTokenCount": 923,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 81
+    }
+   ],
+   "thoughtsTokenCount": 377
+  },
+  "finish": "STOP",
+  "seconds": 7.5
+ }
+}

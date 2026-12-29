@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个女性声音在稍远处叫了一声名字，听起来像“海弟”或“Heidi”。",
+  "is_human_voice": "yes",
+  "transcript": "海弟",
+  "action": "叫名字",
+  "gender": "female",
+  "gender_confidence": 8,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 113,
+   "totalTokenCount": 993,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 113
+    }
+   ],
+   "thoughtsTokenCount": 508
+  },
+  "finish": "STOP",
+  "seconds": 10.3
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "放心，他安全得很，就是只肯等熟人来接手。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 24,
+  "age_high": 32,
+  "timbre": [
+   "沉稳",
+   "清亮",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳从容，带有安抚意味。",
+  "emotion_tags": [
+   "沉稳",
+   "安抚",
+   "笃定"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 155,
+   "totalTokenCount": 1624,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 155
+    }
+   ],
+   "thoughtsTokenCount": 664
+  },
+  "finish": "STOP",
+  "seconds": 13.2
+ }
+}

@@ -1,0 +1,8 @@
+[
+ {"id": "av_spring", "out": "assets_src/props/a_spring", "ar": "1:1", "size": "1K",
+  "prompt": "Square photorealistic macro close-up, no face and no person visible beyond fabric: the lapel of a well-tailored dark navy hotel blazer, and pinned on it a small elegant brushed-brass name bar engraved with the single word \"Spring\" in a refined serif typeface. The name bar is centered and fills about half the frame width, sharp and clearly readable. Soft warm hotel lobby light, gentle golden bokeh in the background, shallow depth of field. No face, no neck, no hands, no logos, no other text, no watermark."},
+ {"id": "av_mai", "out": "assets_src/props/a_mai_v2", "ar": "1:1", "size": "1K",
+  "prompt": "Square photorealistic close-up, no face visible: the chest of a clean white double-breasted pastry chef jacket with cloth buttons, lightly dusted with flour, and two flour-dusted hands holding a small freshly baked golden round bread roll in front of it. Warm bakery light, softly blurred wooden shelves with loaves behind. Cozy and cheerful. No face, no head, no text, no logos, no watermark."},
+ {"id": "av_mo", "out": "assets_src/props/a_mo_v2", "ar": "1:1", "size": "1K",
+  "prompt": "Square photorealistic close-up, no face visible: the torso of a bartender in a dark charcoal waistcoat over a crisp white shirt with rolled sleeves, hands calmly polishing a crystal rocks glass with a white cloth. Moody warm amber bar light from one side, softly blurred backlit bottle shelves behind. Composed and understated. No face, no head, no text, no logos, no watermark."}
+]

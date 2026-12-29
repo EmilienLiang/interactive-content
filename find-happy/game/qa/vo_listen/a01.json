@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "屋里切了夜灯，巡检手电给您，您最懂它。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清晰",
+   "温和",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气柔和恭敬，略带体贴。",
+  "emotion_tags": [
+   "温和",
+   "恭敬",
+   "体贴"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 793,
+   "candidatesTokenCount": 191,
+   "totalTokenCount": 1404,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 191
+    }
+   ],
+   "thoughtsTokenCount": 420
+  },
+  "finish": "STOP",
+  "seconds": 14.7
+ }
+}

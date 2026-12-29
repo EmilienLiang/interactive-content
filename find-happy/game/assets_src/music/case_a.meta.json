@@ -1,0 +1,17 @@
+{
+ "name": "case_a",
+ "task_id": 294785267,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 55.5,
+ "prompt": "Light detective mystery underscore for a cozy puzzle game. Sneaky pizzicato strings and a walking upright bass, a small recurring four note motif on vibraphone and celesta, soft brushed drums and a quiet clock like tick. Minor key, moderate tempo around 96 BPM. Curious and suspenseful, someone quietly working a case, but warm and slightly playful: a small dog has wandered off inside a hotel, not a crime. Instrumental only, no vocals, no choir, no humming, no spoken words. Not horror, no jump scares, no big hits, no risers, no heavy drums. Steady, even dynamics from start to end so it can sit under spoken dialogue; loopable.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "case_a_1.mp3",
+  "case_a_2.mp3"
+ ],
+ "error": null
+}

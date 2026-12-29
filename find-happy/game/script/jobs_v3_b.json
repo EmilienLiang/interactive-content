@@ -1,0 +1,26 @@
+[
+ {
+  "id": "s2",
+  "out": "assets_src/plates/s2_room_dark_v3",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/plates/s2_room_dark.jpg",
+   "assets_src/props/p2_plush_v3.jpg",
+   "assets_src/props/p3_meituan_v3.jpg"
+  ],
+  "prompt": "Edit the first reference photo and keep it exactly the same everywhere except two small objects: same camera, framing, night lighting, colours, rattan walls, window, teal rug, wooden floor, door and cabinet. The crumpled white towel on the grey armchair must stay exactly as it is, do not change it in any way. Change 1: replace the small sky-blue fluffy toy ball lying on the wooden floor near the door at the lower right with the plush toy from the second reference image (the same pale golden yellow plush puppy with a round head, floppy darker ears and dot eyes), lying on its side on the floor in exactly the same spot, about the same size as the ball or slightly larger, dimly lit by the warm night light. Change 2: replace the kraft paper bag standing on top of the wooden entrance cabinet with the yellow 美团外卖 delivery bag from the third reference image, standing in the same position at about the same size as the old paper bag, with its white receipt stapled to the front, dimly lit, its black print small. Do not add, move or remove anything else."
+ },
+ {
+  "id": "s2b",
+  "out": "assets_src/plates/s2_room_dark_v3b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/plates/s2_room_dark.jpg",
+   "assets_src/props/p2_plush_v3.jpg",
+   "assets_src/props/p3_meituan_v3.jpg"
+  ],
+  "prompt": "Edit the first reference photo and keep it exactly the same everywhere except two small objects: same camera, framing, night lighting, colours, rattan walls, window, teal rug, wooden floor, door and cabinet. The crumpled white towel on the grey armchair must stay exactly as it is, do not change it in any way. Change 1: replace the small sky-blue fluffy toy ball lying on the wooden floor near the door at the lower right with the plush toy from the second reference image (the same pale golden yellow plush puppy with a round head, floppy darker ears and dot eyes), lying on its side on the floor in exactly the same spot, keep it SMALL: only slightly bigger than the old ball (at most one and a half times the ball's width, much narrower than the bottom panel of the door), lying low and partly in shadow, dimly lit by the warm night light so it is no brighter than the wooden floor around it. Change 2: replace the kraft paper bag standing on top of the wooden entrance cabinet with the yellow 美团外卖 delivery bag from the third reference image, standing in the same position at about the same size as the old paper bag, with its white receipt stapled to the front, dimly lit, its black print small. Do not add, move or remove anything else."
+ }
+]

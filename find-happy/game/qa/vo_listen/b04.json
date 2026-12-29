@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "隔壁要来的干式熟成牛排粒，一口没动，他居然忍住了。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 30,
+  "age_high": 40,
+  "timbre": [
+   "沉稳",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气略带惊讶与调侃。",
+  "emotion_tags": [
+   "惊讶",
+   "调侃",
+   "叙述"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 856,
+   "candidatesTokenCount": 198,
+   "totalTokenCount": 1389,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 198
+    }
+   ],
+   "thoughtsTokenCount": 335
+  },
+  "finish": "STOP",
+  "seconds": 12.9
+ }
+}

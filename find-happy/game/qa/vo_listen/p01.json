@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "断讯前，镜头只连过您的手机，回放发您了。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清晰",
+   "柔和",
+   "沉稳"
+  ],
+  "pace": "medium",
+  "delivery": "语气冷静专业，平稳交代情况。",
+  "emotion_tags": [
+   "冷静",
+   "专业",
+   "平稳"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 169,
+   "totalTokenCount": 1581,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 169
+    }
+   ],
+   "thoughtsTokenCount": 607
+  },
+  "finish": "STOP",
+  "seconds": 14.8
+ }
+}

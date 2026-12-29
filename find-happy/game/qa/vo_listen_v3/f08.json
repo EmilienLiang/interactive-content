@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "您放心，我们会一直找下去，只是他见了生人就跑，我们一靠近，他就躲。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "柔和",
+   "清晰",
+   "温润"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 506,
+   "candidatesTokenCount": 84,
+   "totalTokenCount": 1162,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 84
+    }
+   ],
+   "thoughtsTokenCount": 572
+  },
+  "finish": "STOP",
+  "seconds": 8.8
+ }
+}

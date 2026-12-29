@@ -1,0 +1,102 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整体衔接自然流畅，从拨弦过渡到单簧管主旋律没有明显剪辑痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8,
+     "what": "约8秒处拨弦刚结束便突然切入钟琴与弦乐段落，配器和听感明显跳变且衔接生硬。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段节奏连贯，第8秒附近从拨弦过渡到钟琴与贝斯段落自然平滑，未听出拼接痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.8,
+     "what": "第7.8秒拨弦结束处有明显的切入感和突然换段，木管乐器弱起直接跳接到后半段主旋律，衔接略显生硬。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "全段节奏稳定、乐器衔接自然，从拨弦过渡到木管主旋律流畅连贯，未听出剪辑拼接痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8.0,
+     "what": "约8秒处拨弦尾音后突然切入钢片琴风格的另一段落，伴随明显的音色跳变、突然换段感与轻微节奏衔接生硬。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段节奏平稳，弦乐下行后自然衔接到钢片琴般的轻柔旋律，没有明显剪辑痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.5,
+     "what": "下行弦乐结尾处突然切入单簧管旋律段，存在明显的突然换段、音色跳变和轻微的节奏衔接生硬感。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

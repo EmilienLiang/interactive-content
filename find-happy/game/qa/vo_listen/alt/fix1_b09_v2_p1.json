@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "破案了，他听见您的声音，以为您已经到楼下了。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "年轻",
+   "干净"
+  ],
+  "pace": "medium",
+  "delivery": "恍然大悟且略带急切。",
+  "emotion_tags": [
+   "恍然大悟",
+   "急切",
+   "轻松"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 764,
+   "candidatesTokenCount": 175,
+   "totalTokenCount": 1223,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 175
+    }
+   ],
+   "thoughtsTokenCount": 284
+  },
+  "finish": "STOP",
+  "seconds": 13.7
+ }
+}

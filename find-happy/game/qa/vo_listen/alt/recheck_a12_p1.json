@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "还是您眼尖，他撞歪镜头切了夜灯，趁开门溜了，连球都没叼。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "平稳"
+  ],
+  "pace": "medium",
+  "delivery": "语气自然平稳，略带赞叹与无奈。",
+  "emotion_tags": [
+   "平稳",
+   "赞叹",
+   "无奈"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 865,
+   "candidatesTokenCount": 180,
+   "totalTokenCount": 1370,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 180
+    }
+   ],
+   "thoughtsTokenCount": 325
+  },
+  "finish": "STOP",
+  "seconds": 16.0
+ }
+}

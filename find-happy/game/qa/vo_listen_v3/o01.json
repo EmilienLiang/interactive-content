@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "金大牙先生您好，我是上海临港凯悦酒店的Spring，这么晚打扰您了。",
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 28,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "甜美"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 485,
+   "candidatesTokenCount": 103,
+   "totalTokenCount": 977,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 103
+    }
+   ],
+   "thoughtsTokenCount": 389
+  },
+  "finish": "STOP",
+  "seconds": 9.0
+ }
+}

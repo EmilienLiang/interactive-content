@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "time": "八点五十"
+  },
+  "evidence": "「便签」后面听到的时间读音清晰为“八点五十”。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 432,
+   "candidatesTokenCount": 34,
+   "totalTokenCount": 662,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 34
+    }
+   ],
+   "thoughtsTokenCount": 196
+  },
+  "finish": "STOP",
+  "seconds": 6.6
+ }
+}

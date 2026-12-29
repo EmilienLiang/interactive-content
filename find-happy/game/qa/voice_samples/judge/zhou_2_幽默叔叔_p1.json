@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "屋里是黑，可我看得真真的，它就缩在椅子上睡觉。嗨，是条毛巾，怪不得出门时，脚边钻过一阵风，还蹭掉了我一点果酱。",
+  "gender": "male",
+  "age_low": 45,
+  "age_high": 58,
+  "timbre": [
+   "浑厚",
+   "干练",
+   "沉稳"
+  ],
+  "pace": "medium",
+  "naturalness": 8.5,
+  "clarity": 9.5,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "声音为成熟男声，与角色要求的成熟女声性别完全不符。"
+   },
+   "B": {
+    "score": 8.5,
+    "reason": "音色成熟浑厚、中气足且有精气神，表达干练利落，很符合烘焙老师傅的设定。"
+   },
+   "C": {
+    "score": 2,
+    "reason": "声音年龄感明显偏大，过于老成沉稳，缺乏二十多岁年轻调酒师的松弛与机灵感。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 948,
+   "candidatesTokenCount": 291,
+   "totalTokenCount": 1879,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 291
+    }
+   ],
+   "thoughtsTokenCount": 640
+  },
+  "finish": "STOP",
+  "seconds": 10.0
+ }
+}

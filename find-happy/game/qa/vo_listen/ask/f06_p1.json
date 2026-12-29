@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "date": "十二月三十一号"
+  },
+  "evidence": "音频在“写着”后面清晰地读出了“shí èr yuè sān shí yī hào”。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 403,
+   "candidatesTokenCount": 44,
+   "totalTokenCount": 773,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 44
+    }
+   ],
+   "thoughtsTokenCount": 326
+  },
+  "finish": "STOP",
+  "seconds": 7.6
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "你递出饼干，它抬起右前爪，乖乖跟你握手。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "温和",
+   "沉稳",
+   "清亮"
+  ],
+  "pace": "medium",
+  "delivery": "语气温和自然，带有轻松的叙述感。",
+  "emotion_tags": [
+   "温和",
+   "亲切",
+   "平静"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 793,
+   "candidatesTokenCount": 192,
+   "totalTokenCount": 1369,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 192
+    }
+   ],
+   "thoughtsTokenCount": 384
+  },
+  "finish": "STOP",
+  "seconds": 14.3
+ }
+}

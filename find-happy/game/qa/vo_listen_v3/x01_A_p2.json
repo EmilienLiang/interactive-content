@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "听到一个略显沉闷、带有混响的男声说了一声“Hello”。",
+  "is_human_voice": "yes",
+  "transcript": "Hello",
+  "action": "说话",
+  "gender": "male",
+  "gender_confidence": 7,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 107,
+   "totalTokenCount": 919,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 107
+    }
+   ],
+   "thoughtsTokenCount": 440
+  },
+  "finish": "STOP",
+  "seconds": 7.9
+ }
+}

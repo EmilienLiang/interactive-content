@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "屋里是黑，可我看得真真的，它就缩在椅子上睡觉。嗨，是条毛巾。怪不得出门时，脚边钻过一阵风，还蹭掉了我一点果酱。",
+  "gender": "male",
+  "age_low": 50,
+  "age_high": 65,
+  "timbre": [
+   "沙哑",
+   "洪亮",
+   "沧桑"
+  ],
+  "pace": "medium",
+  "naturalness": 8,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "说话人为年长男声，与成熟女性角色性别完全不符。"
+   },
+   "B": {
+    "score": 8,
+    "reason": "声音年龄感与中气十足的精气神很贴合烘焙老师傅，仅略带一丝有声书式的戏剧腔。"
+   },
+   "C": {
+    "score": 2,
+    "reason": "音色明显偏老且厚重，缺乏二十多岁青年的年轻感与松弛感。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 1051,
+   "candidatesTokenCount": 256,
+   "totalTokenCount": 1966,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 256
+    }
+   ],
+   "thoughtsTokenCount": 659
+  },
+  "finish": "STOP",
+  "seconds": 11.1
+ }
+}

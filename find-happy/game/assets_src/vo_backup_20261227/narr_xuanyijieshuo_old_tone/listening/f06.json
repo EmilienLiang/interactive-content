@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "坐垫上留着一圈压痕和几根白毛，旁边的台历卡写着十二月三十一号。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，带有叙事感。",
+  "emotion_tags": [
+   "平静",
+   "沉稳",
+   "叙事"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 869,
+   "candidatesTokenCount": 200,
+   "totalTokenCount": 1838,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 200
+    }
+   ],
+   "thoughtsTokenCount": 769
+  },
+  "finish": "STOP",
+  "seconds": 17.2
+ }
+}

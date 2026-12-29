@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "订单备注写着放进玄关就行，我放好就带上门走了，走的时候，他还在扶手椅上睡觉呢。",
+  "gender": "male",
+  "age_low": 30,
+  "age_high": 45,
+  "timbre": [
+   "浑厚",
+   "略带沙哑",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 576,
+   "candidatesTokenCount": 93,
+   "totalTokenCount": 1061,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 93
+    }
+   ],
+   "thoughtsTokenCount": 392
+  },
+  "finish": "STOP",
+  "seconds": 7.3
+ }
+}

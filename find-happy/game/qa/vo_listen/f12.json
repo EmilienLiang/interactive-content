@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "不急，他正玩得开心，邀请一直为你留着。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "温和",
+   "清亮",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气温和从容，带着友善。",
+  "emotion_tags": [
+   "温和",
+   "从容",
+   "友善"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 3
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 825,
+   "candidatesTokenCount": 193,
+   "totalTokenCount": 1719,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 193
+    }
+   ],
+   "thoughtsTokenCount": 701
+  },
+  "finish": "STOP",
+  "seconds": 14.9
+ }
+}

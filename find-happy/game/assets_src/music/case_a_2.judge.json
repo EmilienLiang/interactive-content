@@ -1,0 +1,45 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "颤音琴",
+   "拨弦弦乐",
+   "低音提琴",
+   "钢琴",
+   "轻柔鼓刷打击乐"
+  ],
+  "tempo_bpm": 96,
+  "key_mode": "minor",
+  "mood": [
+   "悬疑",
+   "俏皮",
+   "温暖",
+   "好奇",
+   "轻松"
+  ],
+  "genre": "轻松悬疑爵士风游戏配乐",
+  "sudden_loud": [],
+  "dynamics": "steady",
+  "horror": "no",
+  "under_dialogue": 9,
+  "fit": 9,
+  "fit_reason": "拨弦弦乐与温暖的颤音琴旋律完美营造出轻松俏皮、带有一点查案悬疑感且毫不恐怖的侦探解谜氛围。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 4639,
+   "candidatesTokenCount": 185,
+   "totalTokenCount": 5288,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 185
+    }
+   ],
+   "thoughtsTokenCount": 464
+  },
+  "finish": "STOP",
+  "seconds": 13.1
+ }
+}

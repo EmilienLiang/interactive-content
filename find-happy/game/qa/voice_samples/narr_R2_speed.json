@@ -1,0 +1,329 @@
+{
+ "method": "speech = first to last 10 ms frame within 35 dB of the loudest frame; artic = speech minus internal pauses of 150 ms or more; ratios are original R2 / take",
+ "takes": {
+  "orig": {
+   "stem": "narr_R2_悬疑解说_新语气",
+   "rate": 0,
+   "code": "旁白 R2 原速",
+   "raw_dur": 14.69,
+   "mastered_dur": 14.27,
+   "file_dur": 14.27,
+   "speech": 14.12,
+   "pauses": 4.54,
+   "artic": 9.58,
+   "cps": 3.4,
+   "cps_artic": 5.01,
+   "f0_median": 121.8,
+   "mean_db": -18.9,
+   "ratio_speech": 1.0,
+   "ratio_artic": 1.0,
+   "ratio_raw": 1.0,
+   "on_page": true,
+   "judge": {
+    "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，他抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫他一声名字。",
+    "pace": "medium",
+    "rushed": "no",
+    "artefacts": [],
+    "misread": [],
+    "de_reading": "děi",
+    "de_evidence": "清晰读作第三声 děi。",
+    "zhua_reading": "zhuǎ",
+    "sim": 0.96,
+    "diffs": [
+     {
+      "script": "它",
+      "heard": "他",
+      "kind": "homophone"
+     },
+     {
+      "script": "它",
+      "heard": "他",
+      "kind": "homophone"
+     }
+    ],
+    "error": null
+   }
+  },
+  "r05": {
+   "stem": "narr_R2_悬疑解说_新语气_rate+5",
+   "rate": 5,
+   "code": "旁白 R2 加速 0.1",
+   "raw_dur": 12.98,
+   "mastered_dur": 12.96,
+   "file_dur": 12.96,
+   "speech": 12.63,
+   "pauses": 3.71,
+   "artic": 8.92,
+   "cps": 3.8,
+   "cps_artic": 5.38,
+   "f0_median": 125.9,
+   "mean_db": -19.1,
+   "ratio_speech": 1.118,
+   "ratio_artic": 1.074,
+   "ratio_raw": 1.1317,
+   "on_page": true,
+   "judge": {
+    "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，它抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫它一声名字。",
+    "pace": "medium",
+    "rushed": "no",
+    "artefacts": [],
+    "misread": [],
+    "de_reading": "děi",
+    "de_evidence": "实际读的是带三声变调的 děi 音，表示“需要、必须”的意思。",
+    "zhua_reading": "zhuǎ",
+    "sim": 1.0,
+    "diffs": [],
+    "error": null
+   }
+  },
+  "r20": {
+   "stem": "narr_R2_悬疑解说_新语气_rate+20",
+   "rate": 20,
+   "code": "旁白 R2 加速 0.2",
+   "raw_dur": 11.9,
+   "mastered_dur": 11.88,
+   "file_dur": 11.88,
+   "speech": 11.53,
+   "pauses": 3.58,
+   "artic": 7.95,
+   "cps": 4.16,
+   "cps_artic": 6.04,
+   "f0_median": 118.2,
+   "mean_db": -19.1,
+   "ratio_speech": 1.2246,
+   "ratio_artic": 1.205,
+   "ratio_raw": 1.2345,
+   "on_page": true,
+   "judge": {
+    "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，他抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫他一声名字。",
+    "pace": "medium",
+    "rushed": "no",
+    "artefacts": [],
+    "misread": [],
+    "de_reading": "děi",
+    "de_evidence": "清晰地读作三声děi，发音饱满准确。",
+    "zhua_reading": "zhuǎ",
+    "sim": 0.96,
+    "diffs": [
+     {
+      "script": "它",
+      "heard": "他",
+      "kind": "homophone"
+     },
+     {
+      "script": "它",
+      "heard": "他",
+      "kind": "homophone"
+     }
+    ],
+    "error": null
+   }
+  },
+  "r10": {
+   "stem": "narr_R2_悬疑解说_新语气_rate+10",
+   "rate": 10,
+   "code": "旁白 R2 rate +10（已移出页面）",
+   "raw_dur": 12.38,
+   "mastered_dur": 12.37,
+   "file_dur": 12.37,
+   "speech": 12.02,
+   "pauses": 3.36,
+   "artic": 8.66,
+   "cps": 3.99,
+   "cps_artic": 5.54,
+   "f0_median": 128.5,
+   "mean_db": -19.1,
+   "ratio_speech": 1.1747,
+   "ratio_artic": 1.1062,
+   "ratio_raw": 1.1866,
+   "on_page": false,
+   "judge": {
+    "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，它抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫它一声名字。",
+    "pace": "medium",
+    "rushed": "no",
+    "artefacts": [],
+    "misread": [],
+    "de_reading": "děi",
+    "de_evidence": "清晰读作第三声 děi。",
+    "zhua_reading": "zhuǎ",
+    "sim": 1.0,
+    "diffs": [],
+    "error": null
+   }
+  }
+ },
+ "sweep": {
+  "0": {
+   "takes": [
+    {
+     "take": "页面 旁白 R2 原速",
+     "file_dur": 14.27,
+     "speech": 14.12,
+     "pauses": 4.54,
+     "artic": 9.58,
+     "cps": 3.4
+    },
+    {
+     "take": "R2_rate0_b",
+     "file_dur": 13.75,
+     "speech": 13.6,
+     "pauses": 4.01,
+     "artic": 9.59,
+     "cps": 3.53
+    },
+    {
+     "take": "R2_rate0_c",
+     "file_dur": 13.59,
+     "speech": 13.2,
+     "pauses": 4.06,
+     "artic": 9.14,
+     "cps": 3.64
+    }
+   ],
+   "speech_mean": 13.64,
+   "pauses_mean": 4.2,
+   "ratio_vs_rate0_mean": 1.0,
+   "ratio_artic_vs_rate0_mean": 1.0,
+   "ratio_each_vs_rate0_mean": [
+    0.966,
+    1.003,
+    1.033
+   ],
+   "ratio_each_vs_page_R2": [
+    1.0,
+    1.038,
+    1.07
+   ],
+   "artic_mean": 9.44
+  },
+  "5": {
+   "takes": [
+    {
+     "take": "R2_rate5_a",
+     "file_dur": 12.41,
+     "speech": 12.04,
+     "pauses": 3.18,
+     "artic": 8.86,
+     "cps": 3.99
+    },
+    {
+     "take": "R2_rate5_b",
+     "file_dur": 13.36,
+     "speech": 13.22,
+     "pauses": 4.21,
+     "artic": 9.01,
+     "cps": 3.63
+    },
+    {
+     "take": "页面 旁白 R2 加速 0.1（R2_rate5_c）",
+     "file_dur": 12.96,
+     "speech": 12.63,
+     "pauses": 3.71,
+     "artic": 8.92,
+     "cps": 3.8
+    }
+   ],
+   "speech_mean": 12.63,
+   "pauses_mean": 3.7,
+   "ratio_vs_rate0_mean": 1.08,
+   "ratio_artic_vs_rate0_mean": 1.057,
+   "ratio_each_vs_rate0_mean": [
+    1.133,
+    1.032,
+    1.08
+   ],
+   "ratio_each_vs_page_R2": [
+    1.173,
+    1.068,
+    1.118
+   ],
+   "artic_mean": 8.93
+  },
+  "10": {
+   "takes": [
+    {
+     "take": "已移出页面 rate +10",
+     "file_dur": 12.37,
+     "speech": 12.02,
+     "pauses": 3.36,
+     "artic": 8.66,
+     "cps": 3.99
+    },
+    {
+     "take": "R2_rate10_b",
+     "file_dur": 11.22,
+     "speech": 10.82,
+     "pauses": 2.85,
+     "artic": 7.97,
+     "cps": 4.44
+    },
+    {
+     "take": "R2_rate10_c",
+     "file_dur": 12.29,
+     "speech": 12.14,
+     "pauses": 3.47,
+     "artic": 8.67,
+     "cps": 3.95
+    }
+   ],
+   "speech_mean": 11.66,
+   "pauses_mean": 3.23,
+   "ratio_vs_rate0_mean": 1.17,
+   "ratio_artic_vs_rate0_mean": 1.119,
+   "ratio_each_vs_rate0_mean": [
+    1.135,
+    1.261,
+    1.124
+   ],
+   "ratio_each_vs_page_R2": [
+    1.175,
+    1.305,
+    1.163
+   ],
+   "artic_mean": 8.43
+  },
+  "20": {
+   "takes": [
+    {
+     "take": "页面 旁白 R2 加速 0.2",
+     "file_dur": 11.88,
+     "speech": 11.53,
+     "pauses": 3.58,
+     "artic": 7.95,
+     "cps": 4.16
+    },
+    {
+     "take": "R2_rate20_b",
+     "file_dur": 11.02,
+     "speech": 10.72,
+     "pauses": 3.28,
+     "artic": 7.44,
+     "cps": 4.48
+    },
+    {
+     "take": "R2_rate20_c",
+     "file_dur": 11.56,
+     "speech": 11.25,
+     "pauses": 3.18,
+     "artic": 8.07,
+     "cps": 4.27
+    }
+   ],
+   "speech_mean": 11.17,
+   "pauses_mean": 3.35,
+   "ratio_vs_rate0_mean": 1.221,
+   "ratio_artic_vs_rate0_mean": 1.207,
+   "ratio_each_vs_rate0_mean": [
+    1.183,
+    1.272,
+    1.212
+   ],
+   "ratio_each_vs_page_R2": [
+    1.225,
+    1.317,
+    1.255
+   ],
+   "artic_mean": 7.82
+  }
+ }
+}

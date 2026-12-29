@@ -1,0 +1,1 @@
+{"model": "gem-4-neon", "modelVersion": "gem-4-neon", "thinkingLevel": "high", "finishReason": "STOP", "usage": {"promptTokenCount": 3662, "candidatesTokenCount": 4776, "totalTokenCount": 22630, "candidatesTokensDetails": [{"modality": "TEXT", "tokenCount": 4776}], "thoughtsTokenCount": 14192}, "task_id": "294689055", "seconds": 130.6, "chars": 6498}

@@ -1,0 +1,36 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "合成器铺底",
+   "低音持续音",
+   "类似雨声或风声的环境底噪"
+  ],
+  "mood": [
+   "安静",
+   "迷离",
+   "神秘",
+   "舒缓",
+   "微忧郁"
+  ],
+  "suspense": 4,
+  "liveliness": 1,
+  "horror": "no",
+  "harsh_or_sudden": [],
+  "real_instruments": 2,
+  "under_dialogue": 8,
+  "one_line": "一段由缓慢起伏的电子合成器铺底和持续沙沙底噪构成的纯环境音乐，氛围安静迷离，没有明显节奏。"
+ },
+ "meta": {
+  "usage": {
+   "candidatesTokenCount": 116,
+   "promptTokenCount": 2343,
+   "thoughtsTokenCount": 755,
+   "toolUsePromptTokenCount": 0,
+   "totalTokenCount": 3214
+  },
+  "finish": "STOP",
+  "seconds": 14.2
+ }
+}

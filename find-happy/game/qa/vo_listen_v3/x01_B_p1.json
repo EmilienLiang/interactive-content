@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个略显沉闷和遥远的女性声音在轻声呼唤",
+  "is_human_voice": "yes",
+  "transcript": "阿姨",
+  "action": "叫名字",
+  "gender": "female",
+  "gender_confidence": 8,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 374,
+   "candidatesTokenCount": 116,
+   "totalTokenCount": 1186,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 116
+    }
+   ],
+   "thoughtsTokenCount": 696
+  },
+  "finish": "STOP",
+  "seconds": 11.2
+ }
+}

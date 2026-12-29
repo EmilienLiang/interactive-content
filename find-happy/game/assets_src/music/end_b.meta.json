@@ -1,0 +1,17 @@
+{
+ "name": "end_b",
+ "task_id": 294807749,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 53.6,
+ "prompt": "Warm, gentle closing loop from the same light detective mystery soundtrack. Soft celesta and felt piano play a short four note motif over one repeating four bar chord progression that moves from minor to its relative major, warm sustained strings, upright bass, the softest brushes. Cyclical like a music box: the same progression repeats the whole time, no intro, no big ending, no build, no key change. Hopeful and cozy with a little mystery left, as if the search will continue tomorrow. Around 84 BPM. Instrumental only, no vocals, no choir, no humming, no spoken words. Not horror, no jump scares, no big hits, no risers, no heavy drums. Steady, even dynamics from start to end so it can sit under spoken dialogue; loopable.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "end_b_1.mp3",
+  "end_b_2.mp3"
+ ],
+ "error": null
+}

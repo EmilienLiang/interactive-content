@@ -1,0 +1,33 @@
+{
+ "result": {
+  "transcript": "门锁记录我核对过，今晚只在八点四十五开过一次，之后就再没动过。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清晰",
+   "沉稳",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": [],
+  "time_reading": "八点四十五"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 507,
+   "candidatesTokenCount": 117,
+   "totalTokenCount": 874,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 117
+    }
+   ],
+   "thoughtsTokenCount": 250
+  },
+  "finish": "STOP",
+  "seconds": 6.2
+ }
+}

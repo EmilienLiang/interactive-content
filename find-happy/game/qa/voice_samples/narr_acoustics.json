@@ -1,0 +1,249 @@
+{
+ "narr_01_深夜播客": {
+  "ok": true,
+  "dur": 12.88,
+  "chars": 48,
+  "cps": 3.73,
+  "f0_median": 102.6,
+  "f0_p10_p90": [
+   86.6,
+   126.8
+  ],
+  "voiced_frac": 0.22,
+  "mean_db": -19.4
+ },
+ "narr_02_云舟": {
+  "ok": true,
+  "dur": 12.11,
+  "chars": 48,
+  "cps": 3.96,
+  "f0_median": 104.6,
+  "f0_p10_p90": [
+   86.1,
+   136.5
+  ],
+  "voiced_frac": 0.28,
+  "mean_db": -19.1
+ },
+ "narr_03_儒雅逸辰": {
+  "ok": true,
+  "dur": 13.46,
+  "chars": 48,
+  "cps": 3.57,
+  "f0_median": 123.2,
+  "f0_p10_p90": [
+   93.8,
+   175.1
+  ],
+  "voiced_frac": 0.27,
+  "mean_db": -19.2
+ },
+ "narr_04_磁性解说男声": {
+  "ok": true,
+  "dur": 16.85,
+  "chars": 48,
+  "cps": 2.85,
+  "f0_median": 128.9,
+  "f0_p10_p90": [
+   98.7,
+   204.3
+  ],
+  "voiced_frac": 0.21,
+  "mean_db": -19.0
+ },
+ "narr_05_高冷沉稳": {
+  "ok": true,
+  "dur": 13.76,
+  "chars": 48,
+  "cps": 3.49,
+  "f0_median": 114.1,
+  "f0_p10_p90": [
+   89.7,
+   161.5
+  ],
+  "voiced_frac": 0.29,
+  "mean_db": -19.0
+ },
+ "narr_06_温暖阿虎": {
+  "ok": true,
+  "dur": 12.56,
+  "chars": 48,
+  "cps": 3.82,
+  "f0_median": 113.6,
+  "f0_p10_p90": [
+   88.3,
+   182.8
+  ],
+  "voiced_frac": 0.37,
+  "mean_db": -19.2
+ },
+ "narr_07_儒雅青年": {
+  "ok": true,
+  "dur": 12.02,
+  "chars": 48,
+  "cps": 3.99,
+  "f0_median": 109.3,
+  "f0_p10_p90": [
+   88.7,
+   133.7
+  ],
+  "voiced_frac": 0.32,
+  "mean_db": -19.4
+ },
+ "narr_08_刘飞": {
+  "ok": true,
+  "dur": 10.94,
+  "chars": 48,
+  "cps": 4.39,
+  "f0_median": 112.5,
+  "f0_p10_p90": [
+   96.4,
+   179.3
+  ],
+  "voiced_frac": 0.41,
+  "mean_db": -19.1
+ },
+ "narr_09_大壹": {
+  "ok": true,
+  "dur": 10.26,
+  "chars": 48,
+  "cps": 4.68,
+  "f0_median": 134.5,
+  "f0_p10_p90": [
+   109.0,
+   218.0
+  ],
+  "voiced_frac": 0.47,
+  "mean_db": -19.1
+ },
+ "narr_10_悠悠君子": {
+  "ok": true,
+  "dur": 10.51,
+  "chars": 48,
+  "cps": 4.56,
+  "f0_median": 118.6,
+  "f0_p10_p90": [
+   90.2,
+   162.1
+  ],
+  "voiced_frac": 0.3,
+  "mean_db": -19.0
+ },
+ "narr_11_醇厚低音": {
+  "ok": true,
+  "dur": 12.05,
+  "chars": 48,
+  "cps": 3.98,
+  "f0_median": 111.1,
+  "f0_p10_p90": [
+   91.6,
+   146.1
+  ],
+  "voiced_frac": 0.29,
+  "mean_db": -19.1
+ },
+ "narr_12_知性灿灿": {
+  "ok": true,
+  "dur": 12.07,
+  "chars": 48,
+  "cps": 3.98,
+  "f0_median": 202.5,
+  "f0_p10_p90": [
+   150.9,
+   280.3
+  ],
+  "voiced_frac": 0.49,
+  "mean_db": -18.9
+ },
+ "narr_13_文静毛毛": {
+  "ok": true,
+  "dur": 12.58,
+  "chars": 48,
+  "cps": 3.81,
+  "f0_median": 207.3,
+  "f0_p10_p90": [
+   158.7,
+   279.6
+  ],
+  "voiced_frac": 0.47,
+  "mean_db": -18.9
+ },
+ "narr_R1_悬疑解说_旧语气": {
+  "ok": true,
+  "dur": 13.61,
+  "chars": 48,
+  "cps": 3.53,
+  "f0_median": 126.3,
+  "f0_p10_p90": [
+   96.5,
+   179.4
+  ],
+  "voiced_frac": 0.35,
+  "mean_db": -19.0
+ },
+ "narr_R2_悬疑解说_新语气": {
+  "ok": true,
+  "dur": 14.27,
+  "chars": 48,
+  "cps": 3.36,
+  "f0_median": 121.8,
+  "f0_p10_p90": [
+   95.6,
+   179.5
+  ],
+  "voiced_frac": 0.35,
+  "mean_db": -18.9
+ },
+ "ref:mo_3_反卷青年": {
+  "ok": true,
+  "dur": 7.93,
+  "chars": 32,
+  "cps": 4.03,
+  "f0_median": 142.0,
+  "f0_p10_p90": [
+   111.6,
+   199.4
+  ],
+  "voiced_frac": 0.52,
+  "mean_db": -18.8
+ },
+ "ref:zhou_5_幽默大爷_rate+10": {
+  "ok": true,
+  "dur": 11.55,
+  "chars": 47,
+  "cps": 4.07,
+  "f0_median": 165.4,
+  "f0_p10_p90": [
+   132.7,
+   214.4
+  ],
+  "voiced_frac": 0.61,
+  "mean_db": -18.7
+ },
+ "ref:spring_5_高冷御姐": {
+  "ok": true,
+  "dur": 8.96,
+  "chars": 33,
+  "cps": 3.68,
+  "f0_median": 207.9,
+  "f0_p10_p90": [
+   141.4,
+   277.5
+  ],
+  "voiced_frac": 0.46,
+  "mean_db": -18.9
+ },
+ "ref:narr_ref_悬疑解说": {
+  "ok": true,
+  "dur": 10.55,
+  "chars": 32,
+  "cps": 3.03,
+  "f0_median": 143.8,
+  "f0_p10_p90": [
+   102.4,
+   197.6
+  ],
+  "voiced_frac": 0.34,
+  "mean_db": -19.0
+ }
+}

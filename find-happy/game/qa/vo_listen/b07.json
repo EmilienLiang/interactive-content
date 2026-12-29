@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "他躲开了满楼好吃的，路线连上，你隐约懂了。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，带有悬疑旁白感。",
+  "emotion_tags": [
+   "沉稳",
+   "神秘",
+   "悬疑"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 848,
+   "candidatesTokenCount": 201,
+   "totalTokenCount": 1650,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 201
+    }
+   ],
+   "thoughtsTokenCount": 601
+  },
+  "finish": "STOP",
+  "seconds": 15.2
+ }
+}

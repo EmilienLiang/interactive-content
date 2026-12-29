@@ -1,0 +1,55 @@
+{
+ "result": {
+  "clips": [
+   {
+    "label": "候选 A",
+    "detective": 8,
+    "warm_playful": 8,
+    "under_dialogue": 6,
+    "motif": 7,
+    "busy_or_distracting": "后半段弦乐齐奏与高音木管线条动态起伏较大，长时间垫在人物对白下容易抢戏。",
+    "notes": "拨弦与木管营造出鲜明的欧式酒店探案感，兼具俏皮与好奇，但中后段编排略显戏剧化。"
+   },
+   {
+    "label": "候选 B",
+    "detective": 7,
+    "warm_playful": 9,
+    "under_dialogue": 7,
+    "motif": 8,
+    "busy_or_distracting": "长笛与钢片琴的主旋律存在感较强，在密集对白时偶尔会轻微分散注意力。",
+    "notes": "气质温暖童话且带有一点俏皮，很贴合寻找走丢小白狗的氛围，但查案悬疑感略偏柔和。"
+   },
+   {
+    "label": "候选 C",
+    "detective": 8,
+    "warm_playful": 8,
+    "under_dialogue": 9,
+    "motif": 8,
+    "busy_or_distracting": "整体配器克制、动态平稳且留白充足，长时间循环铺底基本不会干扰对白阅读。",
+    "notes": "颤音琴与轻爵士拨弦既有酒店大堂的温暖微俏皮感，又精准契合看监控找线索的探案氛围，开头动机清晰耐听。"
+   },
+   {
+    "label": "候选 D",
+    "detective": 9,
+    "warm_playful": 8,
+    "under_dialogue": 5,
+    "motif": 9,
+    "busy_or_distracting": "木琴与拨弦的跳跃音型过于密集活跃，长时间垫在人物对白下会显得吵闹且容易听觉疲劳。",
+    "notes": "俏皮侦探动机抓耳、查案趣味性很强，但整体太抢戏，更适合短过场或搜证小高潮而非主背景音乐。"
+   }
+  ],
+  "ranking": [
+   "候选 C",
+   "候选 B",
+   "候选 A",
+   "候选 D"
+  ],
+  "best_reason": "候选 C 在探案好奇感、酒店温暖微俏皮氛围、清晰记忆动机以及长时间垫在对白下不抢戏之间取得了最均衡的表现。"
+ },
+ "order": {
+  "A": "case_b_1",
+  "B": "case_b_2",
+  "C": "case_a_2",
+  "D": "case_a_1"
+ }
+}

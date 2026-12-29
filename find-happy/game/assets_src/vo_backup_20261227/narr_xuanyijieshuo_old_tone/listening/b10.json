@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "原来都是你。那一声呼唤，让他一层一层找遍了酒店。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "旁白语气沉稳，带有轻微的悬疑感。",
+  "emotion_tags": [
+   "沉稳",
+   "叙事",
+   "微悬疑"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 836,
+   "candidatesTokenCount": 196,
+   "totalTokenCount": 1290,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 196
+    }
+   ],
+   "thoughtsTokenCount": 258
+  },
+  "finish": "STOP",
+  "seconds": 15.3
+ }
+}

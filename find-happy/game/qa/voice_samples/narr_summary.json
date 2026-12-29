@@ -1,0 +1,954 @@
+{
+ "rows": [
+  {
+   "id": "01",
+   "code": "旁白 1",
+   "name": "深夜播客",
+   "voice": "zh_male_shenyeboke_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_01_深夜播客",
+   "rank": 1,
+   "rank_abs": 4,
+   "dur": 12.88,
+   "cps": 3.73,
+   "f0_median": 102.6,
+   "d_bart": -39.4,
+   "d_chef": -62.8,
+   "d_spring": -105.3,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     28.0,
+     38.0
+    ]
+   ],
+   "timbre": [
+    [
+     "低沉",
+     "温和",
+     "磁性"
+    ],
+    [
+     "低沉",
+     "温和",
+     "磁性"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 3.0,
+   "c_naturalness": 7.0,
+   "c_fit": 7.0,
+   "c_rank_story": [
+    1,
+    1,
+    1
+   ],
+   "c_rank_fit": [
+    1,
+    1,
+    1
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  },
+  {
+   "id": "02",
+   "code": "旁白 2",
+   "name": "云舟",
+   "voice": "zh_male_m191_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_02_云舟",
+   "rank": 2,
+   "rank_abs": 10,
+   "dur": 12.11,
+   "cps": 3.96,
+   "f0_median": 104.6,
+   "d_bart": -37.4,
+   "d_chef": -60.8,
+   "d_spring": -103.3,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     25.0,
+     32.0
+    ]
+   ],
+   "timbre": [
+    [
+     "沉稳",
+     "温和",
+     "低沉"
+    ],
+    [
+     "沉稳",
+     "温和",
+     "清晰"
+    ]
+   ],
+   "storyteller": 6.0,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 3.67,
+   "c_naturalness": 6.83,
+   "c_fit": 6.5,
+   "c_rank_story": [
+    2,
+    2,
+    3
+   ],
+   "c_rank_fit": [
+    2,
+    2,
+    3
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "清朗"
+   ]
+  },
+  {
+   "id": "06",
+   "code": "旁白 6",
+   "name": "温暖阿虎",
+   "voice": "zh_male_wennuanahu_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_06_温暖阿虎",
+   "rank": 3,
+   "rank_abs": 8,
+   "dur": 12.56,
+   "cps": 3.82,
+   "f0_median": 113.6,
+   "d_bart": -28.4,
+   "d_chef": -51.8,
+   "d_spring": -94.3,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "温和",
+     "清亮",
+     "沉稳"
+    ],
+    [
+     "温和",
+     "清亮",
+     "平稳"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 6.5,
+   "c_storyteller": 3.83,
+   "c_naturalness": 6.67,
+   "c_fit": 6.67,
+   "c_rank_story": [
+    4,
+    3,
+    2
+   ],
+   "c_rank_fit": [
+    3,
+    3,
+    2
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "松弛",
+    "清亮",
+    "清朗"
+   ]
+  },
+  {
+   "id": "10",
+   "code": "旁白 10",
+   "name": "悠悠君子",
+   "voice": "zh_male_youyoujunzi_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_10_悠悠君子",
+   "rank": 4,
+   "rank_abs": 1,
+   "dur": 10.51,
+   "cps": 4.56,
+   "f0_median": 118.6,
+   "d_bart": -23.4,
+   "d_chef": -46.8,
+   "d_spring": -89.3,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     32.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "温和",
+     "清亮",
+     "柔和"
+    ],
+    [
+     "温和",
+     "平稳",
+     "清晰"
+    ]
+   ],
+   "storyteller": 5.0,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 4.17,
+   "c_naturalness": 6.33,
+   "c_fit": 5.0,
+   "c_rank_story": [
+    3,
+    8,
+    4
+   ],
+   "c_rank_fit": [
+    7,
+    9,
+    8
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "明快",
+    "清亮",
+    "清朗",
+    "清爽",
+    "轻快"
+   ]
+  },
+  {
+   "id": "12",
+   "code": "旁白 12",
+   "name": "知性灿灿",
+   "voice": "zh_female_cancan_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_12_知性灿灿",
+   "rank": 5,
+   "rank_abs": 2,
+   "dur": 12.07,
+   "cps": 3.98,
+   "f0_median": 202.5,
+   "d_bart": 60.5,
+   "d_chef": 37.1,
+   "d_spring": -5.4,
+   "genders": [
+    "female",
+    "female"
+   ],
+   "ages": [
+    [
+     22.0,
+     28.0
+    ],
+    [
+     22.0,
+     28.0
+    ]
+   ],
+   "timbre": [
+    [
+     "清脆",
+     "温和",
+     "柔和"
+    ],
+    [
+     "清亮",
+     "柔和",
+     "温暖"
+    ]
+   ],
+   "storyteller": 5.0,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 4.83,
+   "c_naturalness": 6.5,
+   "c_fit": 5.67,
+   "c_rank_story": [
+    6,
+    10,
+    5
+   ],
+   "c_rank_fit": [
+    4,
+    7,
+    5
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "清亮",
+    "清脆"
+   ]
+  },
+  {
+   "id": "13",
+   "code": "旁白 13",
+   "name": "文静毛毛",
+   "voice": "zh_female_wenjingmaomao_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_13_文静毛毛",
+   "rank": 6,
+   "rank_abs": 3,
+   "dur": 12.58,
+   "cps": 3.81,
+   "f0_median": 207.3,
+   "d_bart": 65.3,
+   "d_chef": 41.9,
+   "d_spring": -0.6,
+   "genders": [
+    "female",
+    "female"
+   ],
+   "ages": [
+    [
+     22.0,
+     28.0
+    ],
+    [
+     22.0,
+     28.0
+    ]
+   ],
+   "timbre": [
+    [
+     "柔和",
+     "清亮",
+     "温暖"
+    ],
+    [
+     "清澈",
+     "柔和",
+     "温暖"
+    ]
+   ],
+   "storyteller": 5.0,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 4.83,
+   "c_naturalness": 6.0,
+   "c_fit": 5.67,
+   "c_rank_story": [
+    7,
+    4,
+    7
+   ],
+   "c_rank_fit": [
+    6,
+    5,
+    7
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "明亮",
+    "清亮",
+    "清脆"
+   ]
+  },
+  {
+   "id": "07",
+   "code": "旁白 7",
+   "name": "儒雅青年",
+   "voice": "zh_male_ruyaqingnian_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_07_儒雅青年",
+   "rank": 7,
+   "rank_abs": 6,
+   "dur": 12.02,
+   "cps": 3.99,
+   "f0_median": 109.3,
+   "d_bart": -32.7,
+   "d_chef": -56.1,
+   "d_spring": -98.6,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     26.0,
+     35.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "沉稳",
+     "温和",
+     "清晰"
+    ],
+    [
+     "沉稳",
+     "温和",
+     "清晰"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 4.83,
+   "c_naturalness": 5.17,
+   "c_fit": 4.5,
+   "c_rank_story": [
+    5,
+    6,
+    10
+   ],
+   "c_rank_fit": [
+    10,
+    11,
+    10
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "干脆"
+   ]
+  },
+  {
+   "id": "05",
+   "code": "旁白 5",
+   "name": "高冷沉稳",
+   "voice": "zh_male_gaolengchenwen_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_05_高冷沉稳",
+   "rank": 8,
+   "rank_abs": 7,
+   "dur": 13.76,
+   "cps": 3.49,
+   "f0_median": 114.1,
+   "d_bart": -27.9,
+   "d_chef": -51.3,
+   "d_spring": -93.8,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "低沉",
+     "磁性",
+     "温和"
+    ],
+    [
+     "低沉",
+     "温和",
+     "磁性"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 6.5,
+   "c_storyteller": 5.33,
+   "c_naturalness": 6.33,
+   "c_fit": 5.83,
+   "c_rank_story": [
+    11,
+    5,
+    9
+   ],
+   "c_rank_fit": [
+    8,
+    4,
+    4
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  },
+  {
+   "id": "09",
+   "code": "旁白 9",
+   "name": "大壹",
+   "voice": "zh_male_dayi_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_09_大壹",
+   "rank": 9,
+   "rank_abs": 11,
+   "dur": 10.26,
+   "cps": 4.68,
+   "f0_median": 134.5,
+   "d_bart": -7.5,
+   "d_chef": -30.9,
+   "d_spring": -73.4,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "清晰",
+     "平稳",
+     "温润"
+    ],
+    [
+     "清晰",
+     "沉稳",
+     "干脆"
+    ]
+   ],
+   "storyteller": 6.0,
+   "naturalness": 7.0,
+   "fit": 6.0,
+   "c_storyteller": 5.33,
+   "c_naturalness": 6.17,
+   "c_fit": 3.83,
+   "c_rank_story": [
+    9,
+    12,
+    6
+   ],
+   "c_rank_fit": [
+    13,
+    12,
+    12
+   ],
+   "flag_bart": true,
+   "shared_bart_words": [
+    "干脆",
+    "明亮",
+    "活泼",
+    "爽利",
+    "脆爽"
+   ]
+  },
+  {
+   "id": "11",
+   "code": "旁白 11",
+   "name": "醇厚低音",
+   "voice": "ICL_uranus_zh_male_chunhoudiyin_tob",
+   "tone_label": "新语气",
+   "stem": "narr_11_醇厚低音",
+   "rank": 10,
+   "rank_abs": 9,
+   "dur": 12.05,
+   "cps": 3.98,
+   "f0_median": 111.1,
+   "d_bart": -30.9,
+   "d_chef": -54.3,
+   "d_spring": -96.8,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     28.0,
+     35.0
+    ],
+    [
+     28.0,
+     38.0
+    ]
+   ],
+   "timbre": [
+    [
+     "低沉",
+     "磁性",
+     "温和"
+    ],
+    [
+     "低沉",
+     "温暖",
+     "磁性"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 6.5,
+   "c_storyteller": 5.33,
+   "c_naturalness": 5.0,
+   "c_fit": 4.67,
+   "c_rank_story": [
+    8,
+    9,
+    8
+   ],
+   "c_rank_fit": [
+    9,
+    10,
+    9
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  },
+  {
+   "id": "03",
+   "code": "旁白 3",
+   "name": "儒雅逸辰",
+   "voice": "zh_male_ruyayichen_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_03_儒雅逸辰",
+   "rank": 11,
+   "rank_abs": 5,
+   "dur": 13.46,
+   "cps": 3.57,
+   "f0_median": 123.2,
+   "d_bart": -18.8,
+   "d_chef": -42.2,
+   "d_spring": -84.7,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     25.0,
+     35.0
+    ]
+   ],
+   "timbre": [
+    [
+     "温和",
+     "磁性",
+     "清朗"
+    ],
+    [
+     "沉稳",
+     "温和",
+     "磁性"
+    ]
+   ],
+   "storyteller": 5.5,
+   "naturalness": 7.0,
+   "fit": 7.0,
+   "c_storyteller": 5.83,
+   "c_naturalness": 6.0,
+   "c_fit": 5.67,
+   "c_rank_story": [
+    10,
+    11,
+    11
+   ],
+   "c_rank_fit": [
+    5,
+    6,
+    6
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "清朗"
+   ]
+  },
+  {
+   "id": "08",
+   "code": "旁白 8",
+   "name": "刘飞",
+   "voice": "zh_male_liufei_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_08_刘飞",
+   "rank": 12,
+   "rank_abs": 12,
+   "dur": 10.94,
+   "cps": 4.39,
+   "f0_median": 112.5,
+   "d_bart": -29.5,
+   "d_chef": -52.9,
+   "d_spring": -95.4,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     25.0,
+     35.0
+    ],
+    [
+     28.0,
+     38.0
+    ]
+   ],
+   "timbre": [
+    [
+     "清亮",
+     "沉稳",
+     "温和"
+    ],
+    [
+     "浑厚",
+     "清晰",
+     "稳重"
+    ]
+   ],
+   "storyteller": 6.5,
+   "naturalness": 7.0,
+   "fit": 5.5,
+   "c_storyteller": 6.0,
+   "c_naturalness": 6.0,
+   "c_fit": 3.83,
+   "c_rank_story": [
+    12,
+    7,
+    12
+   ],
+   "c_rank_fit": [
+    14,
+    8,
+    14
+   ],
+   "flag_bart": false,
+   "shared_bart_words": [
+    "明亮",
+    "清亮",
+    "爽朗",
+    "轻快"
+   ]
+  },
+  {
+   "id": "04",
+   "code": "旁白 4",
+   "name": "磁性解说男声",
+   "voice": "zh_male_cixingjieshuonan_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_04_磁性解说男声",
+   "rank": 13,
+   "rank_abs": 13,
+   "dur": 16.85,
+   "cps": 2.85,
+   "f0_median": 128.9,
+   "d_bart": -13.1,
+   "d_chef": -36.5,
+   "d_spring": -79.0,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     28.0,
+     36.0
+    ],
+    [
+     28.0,
+     36.0
+    ]
+   ],
+   "timbre": [
+    [
+     "低沉",
+     "沉稳",
+     "清晰"
+    ],
+    [
+     "沉稳",
+     "低沉",
+     "清晰"
+    ]
+   ],
+   "storyteller": 6.5,
+   "naturalness": 6.0,
+   "fit": 5.5,
+   "c_storyteller": 6.83,
+   "c_naturalness": 4.0,
+   "c_fit": 3.0,
+   "c_rank_story": [
+    15,
+    13,
+    15
+   ],
+   "c_rank_fit": [
+    15,
+    15,
+    15
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  },
+  {
+   "id": "R1",
+   "code": "旁白 R1",
+   "name": "悬疑解说",
+   "voice": "zh_male_xuanyijieshuo_uranus_bigtts",
+   "tone_label": "旧语气",
+   "stem": "narr_R1_悬疑解说_旧语气",
+   "rank": null,
+   "rank_abs": null,
+   "dur": 13.61,
+   "cps": 3.53,
+   "f0_median": 126.3,
+   "d_bart": -15.7,
+   "d_chef": -39.1,
+   "d_spring": -81.6,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     28.0,
+     38.0
+    ],
+    [
+     28.0,
+     38.0
+    ]
+   ],
+   "timbre": [
+    [
+     "沉稳",
+     "醇厚",
+     "清晰"
+    ],
+    [
+     "低沉",
+     "沉稳",
+     "温和"
+    ]
+   ],
+   "storyteller": 6.5,
+   "naturalness": 6.5,
+   "fit": 5.5,
+   "c_storyteller": 6.67,
+   "c_naturalness": 5.67,
+   "c_fit": 4.0,
+   "c_rank_story": [
+    13,
+    14,
+    13
+   ],
+   "c_rank_fit": [
+    11,
+    13,
+    11
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  },
+  {
+   "id": "R2",
+   "code": "旁白 R2",
+   "name": "悬疑解说",
+   "voice": "zh_male_xuanyijieshuo_uranus_bigtts",
+   "tone_label": "新语气",
+   "stem": "narr_R2_悬疑解说_新语气",
+   "rank": null,
+   "rank_abs": null,
+   "dur": 14.27,
+   "cps": 3.36,
+   "f0_median": 121.8,
+   "d_bart": -20.2,
+   "d_chef": -43.6,
+   "d_spring": -86.1,
+   "genders": [
+    "male",
+    "male"
+   ],
+   "ages": [
+    [
+     28.0,
+     38.0
+    ],
+    [
+     28.0,
+     38.0
+    ]
+   ],
+   "timbre": [
+    [
+     "低沉",
+     "磁性",
+     "温和"
+    ],
+    [
+     "低沉",
+     "沉稳",
+     "磁性"
+    ]
+   ],
+   "storyteller": 6.0,
+   "naturalness": 7.0,
+   "fit": 6.0,
+   "c_storyteller": 6.83,
+   "c_naturalness": 5.33,
+   "c_fit": 3.67,
+   "c_rank_story": [
+    14,
+    15,
+    14
+   ],
+   "c_rank_fit": [
+    12,
+    14,
+    13
+   ],
+   "flag_bart": false,
+   "shared_bart_words": []
+  }
+ ],
+ "ref": {
+  "bart": 142.0,
+  "chef": 165.4,
+  "spring": 207.9,
+  "bart_words": [
+   "清亮",
+   "干净",
+   "轻快",
+   "松弛"
+  ]
+ },
+ "recommend": {
+  "01": "三轮并排盲听说书感都最低（3/10）、匹配度都第一；音高约 103 Hz，比调酒师低约 39 Hz，音色词（低沉、轻柔、磁性）与调酒师不重叠。",
+  "02": "并排盲听说书感第二低（3.7），匹配度第二，三轮名次稳定在 2 到 3；音色温润柔和，音高约 105 Hz，和调酒师、酒店厨师都拉得开。",
+  "06": "并排盲听说书感 3.8、匹配度 6.7，三轮名次稳定在 2 到 4；音色词里的清亮、松弛和调酒师有些重叠，但音高低约 28 Hz，建议和调酒师 3 连着听一下。"
+ }
+}

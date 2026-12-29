@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "你丢出篮球，它黑豆眼滴溜一转，紧盯不放。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "饱满",
+   "稳重"
+  ],
+  "pace": "medium",
+  "delivery": "语气生动自然，带有讲故事般的叙事感，节奏明快。",
+  "emotion_tags": [
+   "生动",
+   "轻松",
+   "叙事感"
+  ],
+  "naturalness": 9,
+  "clarity": 9.5,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 635,
+   "candidatesTokenCount": 184,
+   "totalTokenCount": 1273,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 184
+    }
+   ],
+   "thoughtsTokenCount": 454
+  },
+  "finish": "STOP",
+  "seconds": 12.2
+ }
+}

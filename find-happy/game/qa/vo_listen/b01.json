@@ -1,0 +1,40 @@
+{
+ "result": {
+  "transcript": "金大牙叔叔，郎巴切好了，天窗下他留了点东西。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 18,
+  "age_high": 25,
+  "timbre": [
+   "清亮",
+   "干净",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气平缓，带有告知口吻。",
+  "emotion_tags": [
+   "平静",
+   "自然",
+   "告知"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "candidatesTokenCount": 152,
+   "promptTokenCount": 626,
+   "thoughtsTokenCount": 849,
+   "toolUsePromptTokenCount": 0,
+   "totalTokenCount": 1627
+  },
+  "finish": "STOP",
+  "seconds": 30.9
+ }
+}

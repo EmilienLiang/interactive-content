@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "不像，他连饼干都丢了半块，他找的是刚才叫他的人。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "干脆",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气笃定，带有冷静分析的意味。",
+  "emotion_tags": [
+   "冷静",
+   "笃定",
+   "理性"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 793,
+   "candidatesTokenCount": 176,
+   "totalTokenCount": 1349,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 176
+    }
+   ],
+   "thoughtsTokenCount": 380
+  },
+  "finish": "STOP",
+  "seconds": 12.1
+ }
+}

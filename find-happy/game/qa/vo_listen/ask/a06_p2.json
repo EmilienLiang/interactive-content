@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "time": "八点四十五"
+  },
+  "evidence": "在「门锁小票停在」之后，清晰地听到了「bā diǎn sì shí wǔ」的读音。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 387,
+   "candidatesTokenCount": 49,
+   "totalTokenCount": 733,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 49
+    }
+   ],
+   "thoughtsTokenCount": 297
+  },
+  "finish": "STOP",
+  "seconds": 7.1
+ }
+}

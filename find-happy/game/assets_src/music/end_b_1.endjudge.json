@@ -1,0 +1,37 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "key_mode": "minor",
+  "mood": [
+   "温暖",
+   "怀旧",
+   "微忧伤",
+   "神秘",
+   "期待"
+  ],
+  "sad": 4,
+  "hopeful": 7,
+  "warm": 8,
+  "suspense": 4,
+  "sudden_loud": [],
+  "fit_end": 8,
+  "fit_reason": "钢琴与弦乐交织出温暖怀旧又带有一丝神秘的冬日氛围，非常契合跨年酒店继续寻狗的期待感与微悬疑，但结尾渐慢收束明显，直接无缝循环会略显生硬。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 3143,
+   "candidatesTokenCount": 118,
+   "totalTokenCount": 4121,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 118
+    }
+   ],
+   "thoughtsTokenCount": 860
+  },
+  "finish": "STOP",
+  "seconds": 13.9
+ }
+}

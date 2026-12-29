@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "八点五十五，二楼廊吧外，一阵小爪子哒哒响，像团白毛飘过去。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "明亮",
+   "清晰",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松自然，带有讲故事般的画面感和轻微的俏皮感。",
+  "emotion_tags": [
+   "轻松",
+   "自然",
+   "俏皮",
+   "叙事感"
+  ],
+  "naturalness": 8.5,
+  "clarity": 9.5,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 641,
+   "candidatesTokenCount": 195,
+   "totalTokenCount": 1288,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 195
+    }
+   ],
+   "thoughtsTokenCount": 452
+  },
+  "finish": "STOP",
+  "seconds": 9.0
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "入住的客人电话一直没人接，登记单上的紧急联系人是您，想请您帮我们一起看看。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清晰",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 512,
+   "candidatesTokenCount": 94,
+   "totalTokenCount": 800,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 94
+    }
+   ],
+   "thoughtsTokenCount": 194
+  },
+  "finish": "STOP",
+  "seconds": 7.2
+ }
+}

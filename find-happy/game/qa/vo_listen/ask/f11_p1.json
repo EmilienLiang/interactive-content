@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "de": "děi"
+  },
+  "evidence": "音频中该字发出了清晰的三声děi音。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 349,
+   "candidatesTokenCount": 29,
+   "totalTokenCount": 578,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 29
+    }
+   ],
+   "thoughtsTokenCount": 200
+  },
+  "finish": "STOP",
+  "seconds": 6.7
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "我们同事看到监控就赶过去了，还是晚了一步，坐垫摸着都还是热的。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 473,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 890,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 100
+    }
+   ],
+   "thoughtsTokenCount": 317
+  },
+  "finish": "STOP",
+  "seconds": 7.6
+ }
+}

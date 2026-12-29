@@ -1,0 +1,46 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "拨弦弦乐",
+   "钢片琴",
+   "长笛",
+   "低音提琴",
+   "拉弦弦乐",
+   "轻打击乐"
+  ],
+  "tempo_bpm": 115,
+  "key_mode": "minor",
+  "mood": [
+   "神秘",
+   "俏皮",
+   "好奇",
+   "悬疑",
+   "轻松"
+  ],
+  "genre": "轻悬疑侦探风室内乐游戏配乐",
+  "sudden_loud": [],
+  "dynamics": "varies",
+  "horror": "no",
+  "under_dialogue": 8,
+  "fit": 9,
+  "fit_reason": "拨弦与钢片琴精准营造出俏皮的侦探查案感，兼具好奇、轻悬疑与温暖氛围，毫无恐怖感，高度契合轻松解谜游戏。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 3495,
+   "candidatesTokenCount": 196,
+   "totalTokenCount": 4840,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 196
+    }
+   ],
+   "thoughtsTokenCount": 1149
+  },
+  "finish": "STOP",
+  "seconds": 16.8
+ }
+}

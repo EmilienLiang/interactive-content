@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "zhua": "zhuǎ"
+  },
+  "evidence": "在00:02至00:03处，说话人清晰地将「右爪印」中的「爪」读作zhuǎ。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 388,
+   "candidatesTokenCount": 50,
+   "totalTokenCount": 608,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 50
+    }
+   ],
+   "thoughtsTokenCount": 170
+  },
+  "finish": "STOP",
+  "seconds": 6.0
+ }
+}

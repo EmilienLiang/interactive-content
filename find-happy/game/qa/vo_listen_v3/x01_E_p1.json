@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个男性在有一定距离的地方说了一声Hello，带有明显的房间回声",
+  "is_human_voice": "yes",
+  "transcript": "Hello",
+  "action": "说话",
+  "gender": "male",
+  "gender_confidence": 9,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 115,
+   "totalTokenCount": 826,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 115
+    }
+   ],
+   "thoughtsTokenCount": 339
+  },
+  "finish": "STOP",
+  "seconds": 8.3
+ }
+}

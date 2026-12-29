@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "金大牙先生您好，我是二楼狼吧的调酒师，他刚才来过我这儿，我把镜头转过去给您看。",
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清朗",
+   "温和",
+   "干净"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 514,
+   "candidatesTokenCount": 104,
+   "totalTokenCount": 1160,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 104
+    }
+   ],
+   "thoughtsTokenCount": 542
+  },
+  "finish": "STOP",
+  "seconds": 9.0
+ }
+}

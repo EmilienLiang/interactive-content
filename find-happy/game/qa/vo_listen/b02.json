@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "隔壁宴牛排馆的焦香，隔着屏幕都快飘出来了。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "醇厚",
+   "清晰",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松自然，略带赞叹。",
+  "emotion_tags": [
+   "轻松",
+   "赞叹",
+   "愉悦"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 4
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 827,
+   "candidatesTokenCount": 197,
+   "totalTokenCount": 1673,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 197
+    }
+   ],
+   "thoughtsTokenCount": 649
+  },
+  "finish": "STOP",
+  "seconds": 15.8
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "result": {
+  "clips": [
+   {
+    "label": "候选 A",
+    "detective": 8,
+    "warm_playful": 9,
+    "under_dialogue": 8,
+    "motif": 8,
+    "busy_or_distracting": "整体编配克制、留白得当，垫在对白下清晰不抢戏。",
+    "notes": "拨弦、木管与钢片琴营造出优雅又俏皮的酒店探案氛围，温暖且记忆点明确。"
+   },
+   {
+    "label": "候选 B",
+    "detective": 6,
+    "warm_playful": 8,
+    "under_dialogue": 9,
+    "motif": 6,
+    "busy_or_distracting": "节奏舒缓、高频柔和，极适合长时间垫在人物对白下方。",
+    "notes": "颤音琴轻爵士很有酒店大堂的温暖松弛感，但查案的好奇悬疑感与主旋律动机偏弱。"
+   },
+   {
+    "label": "候选 C",
+    "detective": 9,
+    "warm_playful": 6,
+    "under_dialogue": 6,
+    "motif": 8,
+    "busy_or_distracting": "中后段弦乐齐奏起伏较强、戏剧张力偏重，垫在对白下容易抢戏。",
+    "notes": "小调拨弦与木管带来很强的侦探悬疑味，但整体略偏冷峻戏剧化，温暖俏皮感不足。"
+   },
+   {
+    "label": "候选 D",
+    "detective": 8,
+    "warm_playful": 9,
+    "under_dialogue": 7,
+    "motif": 9,
+    "busy_or_distracting": "高频木琴与颤音琴音符偏密、切分活跃，长时间垫在对白下略显抢耳。",
+    "notes": "轻快爵士节奏搭配灵动的键盘打击乐动机，俏皮好奇且极具记忆点，很有寻踪解谜的趣味。"
+   }
+  ],
+  "ranking": [
+   "候选 A",
+   "候选 D",
+   "候选 B",
+   "候选 C"
+  ],
+  "best_reason": "候选 A 在轻松查案的悬疑感、温暖俏皮的酒店氛围、鲜明动机与对白友好度之间达到了最均衡的契合。"
+ },
+ "order": {
+  "A": "case_b_2",
+  "B": "case_a_2",
+  "C": "case_b_1",
+  "D": "case_a_1"
+ }
+}

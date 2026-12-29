@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "time": "八点四十五"
+  },
+  "evidence": "「门锁小票停在」后面清楚地读出了“八点四十五”（bā diǎn sì shí wǔ）。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 387,
+   "candidatesTokenCount": 48,
+   "totalTokenCount": 811,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 48
+    }
+   ],
+   "thoughtsTokenCount": 376
+  },
+  "finish": "STOP",
+  "seconds": 8.8
+ }
+}

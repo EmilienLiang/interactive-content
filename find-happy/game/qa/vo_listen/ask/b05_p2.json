@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "time": "八点五十"
+  },
+  "evidence": "在「便签」后面清晰地读出了「八点五十」。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 432,
+   "candidatesTokenCount": 32,
+   "totalTokenCount": 738,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 32
+    }
+   ],
+   "thoughtsTokenCount": 274
+  },
+  "finish": "STOP",
+  "seconds": 6.1
+ }
+}

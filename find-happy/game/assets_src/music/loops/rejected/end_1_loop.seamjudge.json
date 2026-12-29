@@ -1,0 +1,52 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "yes",
+     "when_s": 7.5,
+     "what": "在约7.5秒处出现明显的突然换段与和声跳变，旋律和节奏衔接生硬，有明显的拼接感。",
+     "confidence": 9
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "全段旋律、和声与节奏推进自然连贯，未听到剪辑或跳变痕迹。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 1"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段音乐的节奏、和声与配器过渡自然连贯，没有听出明显的剪辑痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.5,
+     "what": "在约7.5秒处原有的律动突然中断，突兀地切换到另一段带钢琴上行琶音和弦乐长音的乐段，有明显的断开感与换段跳变。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

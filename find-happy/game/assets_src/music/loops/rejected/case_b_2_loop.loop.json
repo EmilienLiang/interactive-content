@@ -1,0 +1,86 @@
+{
+ "file": "case_b_2_loop.mp3",
+ "source": "case_b_2.mp3",
+ "sample_rate": 44100,
+ "channels": 2,
+ "kbps": 96,
+ "bpm_est": 93.02,
+ "beat_s": 0.645,
+ "loop_len_s": 61.940975,
+ "loop_len_samples": 2731597,
+ "loop_beats": 96.03,
+ "loop_bars_4_4": 24.01,
+ "src_loop_start_s": 18.8691,
+ "src_loop_end_s": 80.8101,
+ "loopStart": 2.580091,
+ "loopEnd": 64.521066,
+ "preroll_s": 2.5801,
+ "postroll_s": 0.5,
+ "fade_in_s": 1.2,
+ "crossfade_s": 0.645,
+ "seam_corr": 0.107,
+ "file_dur_s": 65.0211,
+ "lufs": -23.5,
+ "lra": 4.4,
+ "true_peak_dbfs": -8.9,
+ "sample_peak_dbfs": -8.2,
+ "gain_db": -7.9,
+ "bytes": 781210,
+ "seam_spec_change": 12.363,
+ "inloop_spec_change_median": 6.512,
+ "inloop_spec_change_p90": 9.824,
+ "ac_peak_lag_s": 61.94097,
+ "ac_runner_up": [
+  0.0740867768490001,
+  62.1482
+ ],
+ "seam_rhythm_residual_ms": -0.5,
+ "seam_rhythm_corr": 0.405,
+ "candidate": {
+  "score": 0.6963,
+  "start_s": 19.55,
+  "len_s": 61.951
+ },
+ "all_candidates": [
+  {
+   "score": 0.6963,
+   "start_s": 19.55,
+   "len_s": 61.951
+  },
+  {
+   "score": 0.6342,
+   "start_s": 14.49,
+   "len_s": 67.106
+  },
+  {
+   "score": 0.5172,
+   "start_s": 23.17,
+   "len_s": 64.551
+  },
+  {
+   "score": 0.5168,
+   "start_s": 15.42,
+   "len_s": 82.942
+  },
+  {
+   "score": 0.475,
+   "start_s": 24.2,
+   "len_s": 70.031
+  },
+  {
+   "score": 0.467,
+   "start_s": 14.49,
+   "len_s": 72.26
+  },
+  {
+   "score": 0.4645,
+   "start_s": 20.57,
+   "len_s": 77.787
+  },
+  {
+   "score": 0.4517,
+   "start_s": 14.44,
+   "len_s": 74.861
+  }
+ ]
+}

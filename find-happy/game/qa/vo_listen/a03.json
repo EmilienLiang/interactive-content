@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "可不是嘛，这么爱闹的小家伙，居然一声没吭。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "温柔",
+   "清亮",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气柔和，略带惊讶与宠溺。",
+  "emotion_tags": [
+   "惊讶",
+   "宠溺",
+   "温和"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 170,
+   "totalTokenCount": 1413,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 170
+    }
+   ],
+   "thoughtsTokenCount": 438
+  },
+  "finish": "STOP",
+  "seconds": 12.2
+ }
+}

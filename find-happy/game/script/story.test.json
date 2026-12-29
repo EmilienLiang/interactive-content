@@ -1,0 +1,54 @@
+{
+ "meta": {"title": "寻找 Happy", "kick": "引擎自测 · 非正式剧本", "sub": "这是一份用来验证引擎的占位流程", "cover": "feed", "coverFade": 0.5},
+ "cast": {"mgr": {"name": "测试经理", "role": "夜班经理"}},
+ "scenes": {
+  "feed": {"plate": "room", "depthMap": "room_d", "depth": 0.5, "chapter": "序章", "amb": "feed", "music": "cozy",
+           "feed": {"label": "PET CAM · 客房", "time": "23:46:50"}, "grade": {"sat": 0.9, "contrast": 1.04},
+           "fx": [{"type": "dust"}, {"type": "glow", "at": [0.375, 0.335], "r": 0.16, "color": "#ffb866", "opacity": 0.4, "flicker": 0.15}],
+           "happy": {"at": [0.5, 0.9], "h": 0.4, "visible": true, "tint": [1.0, 0.95, 0.88]}},
+  "dark": {"plate": "room", "depthMap": "room_d", "depth": 0.5, "chapter": "第一关", "amb": "night", "music": "mystery",
+           "dark": {"ambient": 0.07, "radius": 0.25}, "fx": [{"type": "dust"}],
+           "happy": {"at": [0.5, 0.9], "h": 0.4, "visible": false}}
+ },
+ "flow": [
+  {"t": "card", "kick": "序章", "title": "最后的画面", "sub": "十二月的一个夜晚", "dur": 1.6},
+  {"t": "scene", "id": "feed"},
+  {"t": "line", "id": "t1", "kind": "narr", "text": "二十三点四十六分。摄像头另一端，Happy 正看着我。"},
+  {"t": "pet", "label": "摸摸 Happy 的头", "count": 2},
+  {"t": "act", "gesture": "swipe_up", "label": "上滑 · 握个手"},
+  {"t": "happy", "action": "shake", "wait": true},
+  {"t": "act", "gesture": "tap", "label": "轻触 · 把球丢给它"},
+  {"t": "happy", "action": "ball", "wait": 3},
+  {"t": "label", "name": "gone"},
+  {"t": "fx", "jolt": true}, {"t": "fx", "glitch": 1, "dur": 0.3}, {"t": "fx", "lost": true},
+  {"t": "happy", "show": false, "instant": true},
+  {"t": "wait", "s": 1.0},
+  {"t": "fx", "lost": false}, {"t": "fx", "glitch": 0, "dur": 0.5},
+  {"t": "line", "id": "t2", "kind": "thought", "text": "画面回来的时候，地毯上只剩一只蓝色的球。"},
+  {"t": "label", "name": "dark"},
+  {"t": "scene", "id": "dark", "transition": "blink"},
+  {"t": "line", "id": "t3", "kind": "narr", "text": "房间熄了灯。我只能借一束手电，一寸一寸地找。"},
+  {"t": "explore", "hint": "拖动手电，寻找痕迹", "done": "离开房间", "hotspots": [
+    {"id": "h1", "at": [0.3, 0.62], "label": "床尾凳", "title": "床尾凳", "lines": [{"id": "t4", "kind": "thought", "text": "凳面上有一小撮白毛，还是温的。"}], "clue": {"id": "c1", "name": "一撮白毛", "desc": "床尾凳上，还带着体温。"}},
+    {"id": "h2", "at": [0.74, 0.6], "label": "扶手椅", "title": "扶手椅", "lines": [{"id": "t5", "kind": "thought", "text": "椅垫凹下去一块，像是刚有谁在这里坐过。"}], "clue": {"id": "c2", "name": "椅垫上的凹痕", "desc": "很小，很圆。"}},
+    {"id": "h3", "at": [0.86, 0.4], "label": "落地窗", "title": "落地窗", "lines": [{"id": "t6", "kind": "thought", "text": "窗是锁死的。它不是从这里出去的。"}]}
+  ]},
+  {"t": "label", "name": "witness"},
+  {"t": "witness", "who": "mgr", "via": "语音留言", "lines": [{"id": "t7", "text": "金大牙叔叔，我查过了，门卡记录只有一次进门，没有出门。"}]},
+  {"t": "label", "name": "puzzle"},
+  {"t": "puzzle", "kind": "order", "title": "那一晚的顺序", "ask": "按先后顺序依次点按。", "cards": [
+    {"id": "a", "small": "监控", "text": "画面中断"}, {"id": "b", "small": "门卡", "text": "房门从外面刷开"}, {"id": "c", "small": "酥园", "text": "少了一根香肠"}],
+   "answer": ["b", "a", "c"], "wrong": ["顺序不对。先想想谁先动的。", "门，总是最先响的。"], "ok": "对上了。"},
+  {"t": "puzzle", "kind": "code", "title": "房门密码", "ask": "线索里藏着四位数字。", "answer": "1231", "wrong": ["不是这个。想想那个日子。"], "ok": "咔哒。"},
+  {"t": "puzzle", "kind": "pick", "title": "谁在说谎", "ask": "点出和线索矛盾的那一句。", "cards": [{"id": "x", "small": "面包师", "text": "我整晚都在烤炉边。"}, {"id": "y", "small": "调酒师", "text": "廊吧十点就关了灯。"}], "answer": "y", "wrong": {"x": "他身上确实有面粉。", "_": "再想想。"}, "ok": "天窗下的灯，十一点还亮着。"},
+  {"t": "label", "name": "wipe"},
+  {"t": "fx", "dark": 0, "dur": 0.6}, {"t": "fx", "torch": false},
+  {"t": "wipe", "label": "擦去玻璃上的水雾", "clear": 0.45},
+  {"t": "choice", "opts": [{"label": "先去一楼的酥园看看", "steps": [{"t": "line", "id": "t8", "kind": "thought", "text": "香肠的味道，它不可能忍得住。"}]}, {"label": "先去二楼的泳池", "steps": [{"t": "line", "id": "t9", "kind": "thought", "text": "湿脚印，总要有个来处。"}]}]},
+  {"t": "label", "name": "invite"},
+  {"t": "invite", "kick": "未 结 案 件", "title": "来把 Happy 找出来", "date": "12.31", "place": "上海临港凯悦酒店", "body": "线上能查的，到此为止。剩下的那一半，只有你亲自走进这家酒店才解得开。", "yes": "接受邀请", "no": "再想想", "noAgain": "还是再想想",
+   "onNo": [{"t": "sfx", "name": "squeakFar"}, {"t": "line", "id": "t10", "kind": "thought", "text": "走廊尽头传来一声吱。它好像等得有点急。"}],
+   "onYes": [{"t": "sfx", "name": "squeak"}, {"t": "fx", "dark": 0, "dur": 0.4}]},
+  {"t": "final", "kick": "案 件 继 续", "title": "12 月 31 日见", "body": "上海临港凯悦酒店\nHappy 在等你", "foot": "CASE OPEN · 12.31"}
+ ]
+}

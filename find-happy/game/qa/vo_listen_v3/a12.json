@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "那他就是趁开门溜出去的，走得太急，连最宝贝的玩偶都没顾上叼。",
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清脆",
+   "明亮",
+   "干净"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 479,
+   "candidatesTokenCount": 96,
+   "totalTokenCount": 819,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 96
+    }
+   ],
+   "thoughtsTokenCount": 244
+  },
+  "finish": "STOP",
+  "seconds": 6.7
+ }
+}

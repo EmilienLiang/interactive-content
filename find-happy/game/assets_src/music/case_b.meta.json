@@ -1,0 +1,17 @@
+{
+ "name": "case_b",
+ "task_id": 294785270,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 47.8,
+ "prompt": "Playful noir mystery cue for a gentle investigation game. Tiptoeing pizzicato strings, upright bass, a soft piano and celesta motif that keeps returning, brushed snare and a light woodblock ticking like a clock. Minor key, around 92 BPM. Curious, sneaky, a little suspenseful, warm and charming rather than dark. Instrumental only, no vocals, no choir, no humming, no spoken words. Not horror, no jump scares, no big hits, no risers, no heavy drums. Steady, even dynamics from start to end so it can sit under spoken dialogue; loopable.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "case_b_1.mp3",
+  "case_b_2.mp3"
+ ],
+ "error": null
+}

@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "饱满",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气好奇，带有一点调侃。",
+  "emotion_tags": [
+   "好奇",
+   "疑惑",
+   "调侃"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 190,
+   "totalTokenCount": 1559,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 190
+    }
+   ],
+   "thoughtsTokenCount": 564
+  },
+  "finish": "STOP",
+  "seconds": 20.3
+ }
+}

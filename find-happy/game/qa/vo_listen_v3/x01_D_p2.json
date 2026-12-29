@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一声从远处传来的、略显闷糊的男声呼喊，似乎在叫“海伦”",
+  "is_human_voice": "yes",
+  "transcript": "海伦",
+  "action": "叫名字",
+  "gender": "male",
+  "gender_confidence": 7,
+  "distance": "far",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "yes",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 114,
+   "totalTokenCount": 854,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 114
+    }
+   ],
+   "thoughtsTokenCount": 368
+  },
+  "finish": "STOP",
+  "seconds": 8.2
+ }
+}

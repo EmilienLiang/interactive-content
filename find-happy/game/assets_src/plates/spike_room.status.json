@@ -1,0 +1,19 @@
+{
+ "task_id": 294176191,
+ "model": "banana-3",
+ "state": "success",
+ "status": "已完成",
+ "cost": 0.0887,
+ "channel_group": "ZYG-svip",
+ "result_type": "image",
+ "result_url": "https://oss-hk.lingkeai.vip/uploads/2026.12/27/20261227131927_579dfc9c8425b882ca28.jpg",
+ "result_urls": [
+  "https://oss-hk.lingkeai.vip/uploads/2026.12/27/20261227131927_579dfc9c8425b882ca28.jpg"
+ ],
+ "error": null,
+ "error_code": null,
+ "refunded": false,
+ "duration_seconds": 95,
+ "created_at": "2026-12-27T13:17:50+08:00",
+ "completed_at": "2026-12-27T13:19:25+08:00"
+}

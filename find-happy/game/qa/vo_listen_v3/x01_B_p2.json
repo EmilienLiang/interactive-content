@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个略显模糊的女声似乎在叫人。",
+  "is_human_voice": "yes",
+  "transcript": "阿姨",
+  "action": "叫名字",
+  "gender": "female",
+  "gender_confidence": 7,
+  "distance": "medium",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 374,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 1151,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 100
+    }
+   ],
+   "thoughtsTokenCount": 677
+  },
+  "finish": "STOP",
+  "seconds": 10.7
+ }
+}

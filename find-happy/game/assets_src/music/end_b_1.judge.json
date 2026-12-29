@@ -1,0 +1,44 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "钢琴",
+   "弦乐",
+   "长笛",
+   "双簧管"
+  ],
+  "tempo_bpm": 108,
+  "key_mode": "minor",
+  "mood": [
+   "温暖",
+   "怀旧",
+   "优雅",
+   "柔和",
+   "略带忧伤"
+  ],
+  "genre": "轻柔抒情的管弦乐圆舞曲风格配乐。",
+  "sudden_loud": [],
+  "dynamics": "varies",
+  "horror": "no",
+  "under_dialogue": 8,
+  "fit": 4,
+  "fit_reason": "曲风温暖不恐怖且带有优雅的圆舞曲韵律，但整体偏抒情怀旧，缺乏侦探查案所需的好奇悬疑感与俏皮节奏。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 3237,
+   "candidatesTokenCount": 183,
+   "totalTokenCount": 4484,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 183
+    }
+   ],
+   "thoughtsTokenCount": 1064
+  },
+  "finish": "STOP",
+  "seconds": 17.2
+ }
+}

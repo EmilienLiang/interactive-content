@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "不太像，楼上的罐头和我这的牛排他都没碰，哪有这样找吃的？",
+  "gender": "male",
+  "age_low": 20,
+  "age_high": 28,
+  "timbre": [
+   "清亮",
+   "年轻",
+   "干脆"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 473,
+   "candidatesTokenCount": 103,
+   "totalTokenCount": 1085,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 103
+    }
+   ],
+   "thoughtsTokenCount": 509
+  },
+  "finish": "STOP",
+  "seconds": 8.7
+ }
+}

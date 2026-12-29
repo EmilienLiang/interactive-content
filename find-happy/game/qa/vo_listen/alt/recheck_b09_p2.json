@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "昏暗了，他听见您的声音，以为您已经到楼下了。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 32,
+  "timbre": [
+   "干净",
+   "温和",
+   "明亮"
+  ],
+  "pace": "medium",
+  "delivery": "语气平和自然，带有礼貌的陈述感。",
+  "emotion_tags": [
+   "平静",
+   "礼貌",
+   "陈述"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 762,
+   "candidatesTokenCount": 189,
+   "totalTokenCount": 1844,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 189
+    }
+   ],
+   "thoughtsTokenCount": 893
+  },
+  "finish": "STOP",
+  "seconds": 19.7
+ }
+}

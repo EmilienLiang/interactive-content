@@ -1,0 +1,46 @@
+[
+  {
+    "vp": "360x640",
+    "lobby": {
+      "visible": true,
+      "label": "CAM 大堂吧",
+      "tag": "回放",
+      "time": "21:08:12",
+      "replay": "1",
+      "dotColor": "rgb(201, 206, 214)",
+      "dotAnim": "none",
+      "text": "回放 CAM 大堂吧 21:08:12"
+    },
+    "firstFlashAfterCardShown_s": 3.4,
+    "firstFlashAfterFadeDone_s": 2,
+    "intervals_s": [
+      6.99,
+      6.13,
+      6.89,
+      6.84
+    ],
+    "screenshotAfterCardShown_s": 3.46
+  },
+  {
+    "vp": "390x844",
+    "lobby": {
+      "visible": true,
+      "label": "CAM 大堂吧",
+      "tag": "回放",
+      "time": "21:08:12",
+      "replay": "1",
+      "dotColor": "rgb(201, 206, 214)",
+      "dotAnim": "none",
+      "text": "回放 CAM 大堂吧 21:08:12"
+    },
+    "firstFlashAfterCardShown_s": 3.4,
+    "firstFlashAfterFadeDone_s": 2,
+    "intervals_s": [
+      6.85,
+      6.35,
+      6.11,
+      6.64
+    ],
+    "screenshotAfterCardShown_s": 3.46
+  }
+]

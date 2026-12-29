@@ -1,0 +1,19 @@
+{
+  "spring": {
+    "voice": "zh_female_gaolengyujie_uranus_bigtts",
+    "name": "高冷御姐",
+    "rate": 0
+  },
+  "bell": {
+    "voice": "ICL_uranus_zh_male_youmodaye_tob",
+    "name": "幽默大爷",
+    "rate": 10
+  },
+  "mo": {
+    "voice": "zh_male_fanjuanqingnian_uranus_bigtts",
+    "name": "反卷青年",
+    "rate": 0
+  },
+  "method": "listening-judge",
+  "note": "v3（2026-12-27 用户确认）：旁白不再配音，只显示文字，narr 条目删除。酒店厨师取消，礼宾员（bell）沿用原厨师的幽默大爷、语速 +10。Spring 用高冷御姐。调酒师（mo）用反卷青年。语速参数不是线性的，+10 实测约 1.17 倍。"
+}

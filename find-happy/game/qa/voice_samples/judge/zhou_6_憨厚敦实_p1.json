@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "屋里是黑，可我看得真真的，他就缩在椅子上睡觉。嗨，是条毛巾。怪不得出门时脚边钻过一阵风，还蹭掉了一点果酱。",
+  "gender": "female",
+  "age_low": 8,
+  "age_high": 14,
+  "timbre": [
+   "稚嫩",
+   "清脆",
+   "甜美"
+  ],
+  "pace": "medium",
+  "naturalness": 8,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 1,
+    "reason": "声音过于稚嫩且带有明显童声感，完全不符合成熟沉稳的职业女性形象。"
+   },
+   "B": {
+    "score": 0,
+    "reason": "性别与年龄均完全不符，缺乏中老年男性的沉稳与中气。"
+   },
+   "C": {
+    "score": 0,
+    "reason": "性别不符且声音偏幼童，无法表现青年男性调酒师的松弛感。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 975,
+   "candidatesTokenCount": 225,
+   "totalTokenCount": 1543,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 225
+    }
+   ],
+   "thoughtsTokenCount": 343
+  },
+  "finish": "STOP",
+  "seconds": 11.3
+ }
+}

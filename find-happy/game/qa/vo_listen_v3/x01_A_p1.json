@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个略显模糊且带有混响的人声在远处打招呼",
+  "is_human_voice": "yes",
+  "transcript": "Hello",
+  "action": "打招呼",
+  "gender": "female",
+  "gender_confidence": 7,
+  "distance": "far",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 70,
+   "totalTokenCount": 814,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 70
+    }
+   ],
+   "thoughtsTokenCount": 372
+  },
+  "finish": "STOP",
+  "seconds": 7.7
+ }
+}

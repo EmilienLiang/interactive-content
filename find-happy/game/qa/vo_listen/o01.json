@@ -1,0 +1,51 @@
+{
+ "result": {
+  "transcript": "金大牙叔叔，我是上海临港凯悦酒店的Spring，今晚得请您帮忙。",
+  "english_words": [
+   {
+    "word": "Spring",
+    "sounded_like": "斯普林",
+    "natural": true
+   }
+  ],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清脆",
+   "明亮",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气礼貌恳切。",
+  "emotion_tags": [
+   "礼貌",
+   "温和",
+   "恳切"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 842,
+   "candidatesTokenCount": 246,
+   "totalTokenCount": 1672,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 246
+    }
+   ],
+   "thoughtsTokenCount": 584
+  },
+  "finish": "STOP",
+  "seconds": 16.3
+ }
+}

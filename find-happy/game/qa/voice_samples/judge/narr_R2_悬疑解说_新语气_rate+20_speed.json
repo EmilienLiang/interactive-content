@@ -1,0 +1,28 @@
+{
+ "result": {
+  "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，他抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫他一声名字。",
+  "pace": "medium",
+  "rushed": "no",
+  "artefacts": [],
+  "misread": [],
+  "de_reading": "děi",
+  "de_evidence": "清晰地读作三声děi，发音饱满准确。",
+  "zhua_reading": "zhuǎ"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 730,
+   "candidatesTokenCount": 124,
+   "totalTokenCount": 1239,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 124
+    }
+   ],
+   "thoughtsTokenCount": 385
+  },
+  "finish": "STOP",
+  "seconds": 8.6
+ }
+}

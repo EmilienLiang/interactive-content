@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f7f9fc">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';img-src data: blob:;connect-src 'none';base-uri 'none';object-src 'none';form-action 'none'">
+<title>Happy Lab · Three.js 与多层 2.5D 角色动画</title>
+<style>@CSS@</style></head>
+<body id="top">
+<svg aria-hidden="true" width="0" height="0" style="position:absolute"><defs>
+<symbol id="paw" viewBox="0 0 32 32"><g fill="currentColor" stroke="none"><ellipse cx="5.1" cy="13.2" rx="3.5" ry="4.9" transform="rotate(-25 5.1 13.2)"/><ellipse cx="12.3" cy="7" rx="3.5" ry="4.9" transform="rotate(-9 12.3 7)"/><ellipse cx="20.6" cy="7.5" rx="3.5" ry="4.9" transform="rotate(13 20.6 7.5)"/><ellipse cx="27.1" cy="14.1" rx="3.5" ry="4.9" transform="rotate(25 27.1 14.1)"/><path d="M7 21c3-2.4 3.7-7.3 9.1-7.4C21 13.6 22 18 25 21.3c5.1 6-1.5 10.4-6.4 7.4-1.1-.5-3-.8-5.4 0C7 31 2 26.4 7 21"/></g></symbol>
+<symbol id="print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6ZM17 11.5h1"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5M4 15v5h5m6 0h5v-5"/></symbol>
+<symbol id="small" viewBox="0 0 24 24"><path d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M4 10a8.4 8.4 0 1 1 1 7M4 4v6h6"/></symbol>
+<symbol id="send" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M7 5l12 7-12 7Z" fill="currentColor"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path d="M8.5 6v12m7-12v12" stroke-width="3.4"/></symbol>
+<symbol id="east" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+<symbol id="face" viewBox="0 0 32 32"><g transform="rotate(-16 16 16)"><path d="M8 13c0-4 3-7 8-7s8 3 8 7v6c0 5-4 8-8 8s-8-3-8-8zm3-6c-6-1-9 5-9 10s6 4 6 0m13-10c6-1 9 5 9 10s-6 4-6 0"/><path d="M12 14v1m8-1v1m-5 4h2l-1 1z" stroke-width="2.7"/></g></symbol>
+<symbol id="wag" viewBox="0 0 32 32"><path d="M5 24c8-3 8-8 8-12 0-6 5-9 10-8-4 4-1 9 1 13 3 8-6 13-15 11M4 17q-2-7 4-12m0 10q-1-4 1-6m19 3q2 2 2 6"/></symbol>
+<symbol id="ball" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M5 12C20 16 11 27 19 27M14 4c9 3 1 12 13 16"/></symbol>
+<symbol id="bite" viewBox="0 0 32 32"><path d="M16 4a12 12 0 1 0 12 12c-3 1-5-1-5-4-5 1-8-4-7-8Z"/><path stroke-width="3.2" d="M11 13h.1M15 21h.1M21 18h.1M9 20h.1M23 6h.1M27 10h.1"/></symbol>
+<symbol id="moon" viewBox="0 0 32 32"><path d="M27 20A12 12 0 0 1 13 5a12 12 0 1 0 14 15Z"/><path d="M22 4q0 6 6 6-6 0-6 6 0-6-6-6 6 0 6-6Z"/></symbol>
+<symbol id="press" viewBox="0 0 24 24"><path d="m6 4 14 8-7 1-3 7ZM3 7l-2 1m8-7 1-1m-7 3L2 2"/></symbol>
+</defs></svg>
+<header><div class="wrap mast">
+ <a class="logo" href="#top"><svg><use href="#paw"/></svg>Happy Lab</a>
+ <span class="edition">Three.js 角色动画</span>
+ <nav><a href="#demo">互动演示</a><a href="#how">动画原理</a><a href="#ai">AI 决策</a></nav>
+ <button id="printBtn" title="打印或另存为 PDF" aria-label="打印或另存为 PDF"><svg><use href="#print"/></svg></button>
+</div></header>
+<main>
+<section id="demo" class="wrap first">
+ <div class="intro">
+  <h1>Happy<svg viewBox="0 0 49 46" aria-hidden="true"><path d="m5 16 6-13m6 20 17-12M21 34l21 3"/></svg></h1>
+  <p>用一张 AI 肖像和多层 2.5D 网格，让 Happy 在 Three.js 里看向你、歪头，还会摇尾巴。</p>
+ </div>
+ <div class="stage" id="stage" data-mode="home">
+  <div class="room" id="plate"></div>
+  <div class="ground"></div>
+  <img id="poster" alt="Happy 坐在客厅的地毯上">
+  <canvas id="view" role="img" aria-label="Happy 的多层 2.5D 动画，按方向键或移动指针引导视线，按回车摸头" tabindex="0"></canvas>
+  <canvas id="ink" aria-hidden="true"></canvas>
+  <div class="modes" role="group" aria-label="观察模式">
+   <button data-mode="home" aria-pressed="true">客厅</button><button data-mode="solo">独立模型</button><button data-mode="rig">骨骼</button><button data-mode="layers">分层</button>
+  </div>
+  <button id="enlarge" aria-label="放大演示" title="放大演示"><svg><use href="#full"/></svg></button>
+  <div id="callout" role="status" hidden></div>
+  <div class="statusbar"><button id="toggle" title="暂停动画" aria-label="暂停动画"><svg><use href="#pause"/></svg></button><span id="liveStatus">正在载入</span>
+   <span id="tip">移动指针引导视线，点头顶摸摸他</span></div>
+ </div>
+ <div class="control">
+  <div class="commands" role="group" aria-label="给 Happy 的动作指令">
+   <button data-action="tilt"><svg><use href="#face"/></svg>歪歪头</button>
+   <button data-action="wag"><svg><use href="#wag"/></svg>摇尾巴</button>
+   <button data-action="shake"><svg><use href="#paw"/></svg>抬前爪</button>
+   <button data-action="ball"><svg><use href="#ball"/></svg>玩皮球</button>
+   <button data-action="treat"><svg><use href="#bite"/></svg>小饼干</button>
+   <button data-action="rest"><svg><use href="#moon"/></svg><span>打个盹</span></button>
+  </div>
+  <form id="say"><input id="words" type="text" enterkeyhint="send" autocomplete="off" maxlength="70" aria-label="给 Happy 一句话" placeholder="试试说「Happy，我回来啦！」"><button aria-label="发送给 Happy" title="发送给 Happy"><svg><use href="#send"/></svg></button></form>
+  <div class="feedback" id="feedback" aria-live="polite">文字指令由本地规则解析，可离线体验。</div>
+  <div class="tune"><h3>动作调节</h3><button id="reset"><svg><use href="#back"/></svg>重置</button></div>
+  <label class="range" for="angle">歪头角度<input type="range" min="-16" max="16" step="1" value="0" id="angle"><output for="angle" id="angleVal">0°</output></label>
+  <label class="range" for="vigor">尾巴活力<input type="range" min="0" max="100" value="40" id="vigor"><output for="vigor" id="vigorVal">40%</output></label>
+ </div>
+</section>
+<section id="how" class="wrap explain">
+ <h2>一张原画，三种程序化动画</h2>
+ <p class="lede">Happy 和客厅各自独立。深度图给鼻尖、脸颊和耳朵不同的前后距离，24 个骨骼节点带动 5 张网格。<br class="desktop">下面的曲线记录实时动作。演示借鉴 Live2D 和 Spine 的控制方式，全部用 Three.js 和本地代码实现。</p>
+ <div class="tracks">
+  <article><div class="signal"><canvas id="blinkPlot"></canvas><output id="blinkValue">0%</output></div><h3>眨眼 <small>Live2D 的参数思路</small></h3>
+   <p>一个开合值控制上下眼睑。闭眼快，睁眼稍慢。每次眨眼的间隔会随机变化。</p>
+   <button data-try="blink">看一次慢眨眼 <svg><use href="#east"/></svg></button>
+  </article>
+  <article><div class="signal"><canvas id="pawPlot"></canvas><output id="pawValue">0%</output></div><h3>抬爪 <small>正向运动学与蒙皮</small></h3>
+   <p>肩膀带动整条右前腿向前摆，肘部随之展开。脚掌跟着前臂一起转动，腕部两侧的毛发也会一起移动。</p>
+   <button data-try="shake">看前腿骨骼 <svg><use href="#east"/></svg></button>
+  </article>
+  <article><div class="signal"><canvas id="tailPlot"></canvas><output id="tailValue">0°</output></div><h3>摇尾 <small>3D 骨骼链与惯性</small></h3>
+   <p>尾根先摆，后面六节逐段跟随。转向时，尾尖还会顺着原来的方向多走一点。</p>
+   <button data-try="wag">看尾巴跟随 <svg><use href="#east"/></svg></button>
+  </article>
+ </div>
+ <div class="cost"><h3>成本省在哪里？</h3><p>固定机位拍近景，原画就能保留毛发和眼神。制作时间主要花在拆层、补遮挡和调权重。新增小动作可复用骨架，运行时无需逐帧生成视频。转身、奔跑或绕拍会露出画外细节，需要补画视角或换用完整 3D 模型。</p></div>
+</section>
+<section class="decision" id="ai"><div class="wrap">
+ <h2>大语言模型决定做什么，<wbr>动画引擎决定怎么动</h2>
+ <p class="lede">模型可以把「轻轻握手」和「快来握手」翻译成同一动作、不同强度。说「再来一次」时，还需要读取上一次动作。这里用本地规则模拟模型输出，试试在上方输入这三句话。</p>
+ <div class="flow">
+  <div class="quote"><h3>玩家说</h3><blockquote id="heard">“Happy，我回来啦！”</blockquote><button id="repeat">试演这句话 <svg><use href="#play"/></svg></button></div>
+  <div class="payload"><h3>动作指令</h3><pre><span>{</span>
+  "action": <b id="aCode">"wag"</b>,
+  "intensity": <b id="iCode">0.82</b>,
+  "duration": <b id="dCode">4</b>
+<span>}</span></pre></div>
+  <div class="outcome"><h3>本地执行</h3><p id="decisionText"></p><p id="timing"></p></div>
+ </div>
+ <div class="guard"><strong>等待回复时</strong><p>本地持续呼吸、眨眼和追踪视线。收到指令后先检查动作名，再限制强度和时长。超时或指令无效时保留当前状态，玩家可以随时打断。</p></div>
+</div></section>
+</main>
+<footer class="wrap"><span>技术参考</span>
+ <a href="https://docs.live2d.com/zh-CHS/cubism-editor-manual/edit-parameters/" target="_blank" rel="noopener noreferrer">Live2D 参数</a>
+ <a href="https://zh.esotericsoftware.com/spine-weights" target="_blank" rel="noopener noreferrer">Spine 权重</a>
+ <a href="https://threejs.org/docs/pages/SkinnedMesh.html" target="_blank" rel="noopener noreferrer">Three.js 蒙皮</a>
+ <a href="https://developers.openai.com/api/docs/guides/structured-outputs" target="_blank" rel="noopener noreferrer">结构化输出</a>
+ <a href="#top">回到顶部 ↑</a>
+</footer>
+<script>@CODE@</script>
+<script>@LIVE@</script>
+</body></html>

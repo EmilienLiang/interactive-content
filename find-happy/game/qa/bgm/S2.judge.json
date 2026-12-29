@@ -1,0 +1,41 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "贝斯",
+   "轻柔的滴答打击乐",
+   "高音合成器/空灵铃音"
+  ],
+  "mood": [
+   "安静",
+   "悬疑",
+   "神秘",
+   "冷静",
+   "沉思"
+  ],
+  "suspense": 7,
+  "liveliness": 2,
+  "horror": "no",
+  "harsh_or_sudden": [],
+  "real_instruments": 4,
+  "under_dialogue": 8,
+  "one_line": "一段节奏缓慢、配器极简的悬疑风纯音乐，由低沉的贝斯拨弦、轻柔的滴答节拍和高音区绵长的空灵合成音组成。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2293,
+   "candidatesTokenCount": 127,
+   "totalTokenCount": 3237,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 127
+    }
+   ],
+   "thoughtsTokenCount": 817
+  },
+  "finish": "STOP",
+  "seconds": 15.3
+ }
+}

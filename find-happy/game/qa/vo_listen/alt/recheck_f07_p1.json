@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "他把酒店当游乐场了。金大牙叔叔，这案子怎么结？",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 7,
+  "age_high": 12,
+  "timbre": [
+   "清脆",
+   "稚嫩",
+   "明亮"
+  ],
+  "pace": "medium",
+  "delivery": "语气俏皮带点疑惑。",
+  "emotion_tags": [
+   "疑惑",
+   "俏皮",
+   "好奇"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 815,
+   "candidatesTokenCount": 190,
+   "totalTokenCount": 1660,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 190
+    }
+   ],
+   "thoughtsTokenCount": 655
+  },
+  "finish": "STOP",
+  "seconds": 17.5
+ }
+}

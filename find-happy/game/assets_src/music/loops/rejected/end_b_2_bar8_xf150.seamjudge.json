@@ -1,0 +1,102 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "yes",
+     "when_s": 8.0,
+     "what": "约8秒处长笛旋律与和声突然断开跳转，节奏有明显绊拍和突兀的拼接感。",
+     "confidence": 9
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段旋律、和声和节奏衔接自然流畅，没有听到明显的剪辑或跳变痕迹。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 1"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整体旋律、节奏与和声过渡自然连贯，未听到剪辑或拼接痕迹。",
+     "confidence": 9
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.8,
+     "what": "长笛高音延续中途突然切入另一乐句，伴随明显的节奏断开感与和声跳变。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "yes",
+     "when_s": 8,
+     "what": "约8秒处长笛高音乐句突然衔接生硬，出现明显的节奏绊顿与旋律、音色跳变感。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段节奏连贯稳定，长笛与弦乐过渡自然，未听出明显剪辑痕迹。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 1"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段旋律、节拍与伴奏和声过渡自然连贯，没有听到明显的剪辑或断层感。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8,
+     "what": "大约在8秒处长笛乐句和伴奏和声突然跳切，节拍与旋律衔接有明显的断开感。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

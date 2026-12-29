@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "狼巴切好了，天窗下他留了点东西，香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "松弛",
+   "年轻"
+  ],
+  "pace": "medium",
+  "naturalness": 8,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "说话人为年轻男性，与成熟女性大堂经理的性别和年龄要求完全不符。"
+   },
+   "B": {
+    "score": 2,
+    "reason": "声线明显偏年轻轻快，缺乏48到62岁老师傅应有的年龄感与厚重感。"
+   },
+   "C": {
+    "score": 9,
+    "reason": "青年男声音色清亮、语气松弛且带有几分机灵与调侃感，非常贴合25岁酒吧调酒师的设定。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 863,
+   "candidatesTokenCount": 288,
+   "totalTokenCount": 1618,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 288
+    }
+   ],
+   "thoughtsTokenCount": 467
+  },
+  "finish": "STOP",
+  "seconds": 12.3
+ }
+}

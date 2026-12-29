@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "zhua": "zhuǎ"
+  },
+  "evidence": "音频中「右前爪」的「爪」明显读作第三声的 zhuǎ。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 345,
+   "candidatesTokenCount": 38,
+   "totalTokenCount": 571,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 38
+    }
+   ],
+   "thoughtsTokenCount": 188
+  },
+  "finish": "STOP",
+  "seconds": 5.3
+ }
+}

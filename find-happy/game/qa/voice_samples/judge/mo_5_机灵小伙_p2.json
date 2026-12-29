@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "狼八切好了，天窗下，他留了点东西。香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "低沉",
+   "磁性",
+   "微哑"
+  ],
+  "pace": "slow",
+  "naturalness": 8,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "样本为男性声音，与角色要求的成熟女声完全不符。"
+   },
+   "B": {
+    "score": 3,
+    "reason": "声线偏年轻且语速偏慢，带有明显的悬疑叙事腔调，缺乏老师傅干练利落的精气神。"
+   },
+   "C": {
+    "score": 4,
+    "reason": "虽然年龄感相对接近，但声音过于低沉厚重且表演偏悬疑戏剧化，缺少年轻调酒师的松弛与机灵感。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 942,
+   "candidatesTokenCount": 276,
+   "totalTokenCount": 2200,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 276
+    }
+   ],
+   "thoughtsTokenCount": 982
+  },
+  "finish": "STOP",
+  "seconds": 16.9
+ }
+}

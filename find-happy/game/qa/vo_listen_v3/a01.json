@@ -1,0 +1,33 @@
+{
+ "result": {
+  "transcript": "我现在就在八零八，屋里没人以后，灯自动转成了夜灯，您说照哪儿，我就照哪儿。",
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 32,
+  "timbre": [
+   "清晰",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": [],
+  "room_reading": "八零八"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 553,
+   "candidatesTokenCount": 119,
+   "totalTokenCount": 1185,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 119
+    }
+   ],
+   "thoughtsTokenCount": 513
+  },
+  "finish": "STOP",
+  "seconds": 9.4
+ }
+}

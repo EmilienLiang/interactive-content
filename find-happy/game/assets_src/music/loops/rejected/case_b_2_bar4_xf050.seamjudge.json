@@ -1,0 +1,52 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "约8秒处拨弦结束后由单簧管弱起自然引入主旋律，节奏与音色混响衔接平顺，未听出明显剪辑痕迹。",
+     "confidence": 7
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.8,
+     "what": "约7.8秒处拨弦刚结束便突然切入钢琴与钢片琴段落，音色和织体跳变较突兀，有轻微断开感。",
+     "confidence": 7
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整体过渡自然，约8秒处拨弦过渡到钢琴与钟琴主旋律时节拍精准、衔接流畅，未听出剪辑痕迹。",
+     "confidence": 9
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8.0,
+     "what": "约8秒处拨弦刚结束便突然切入单簧管乐段，重拍延后了一拍，有明显的节奏绊一下和突然换段感。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

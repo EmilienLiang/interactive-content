@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "唉，刚走近两步，它尾巴一甩，又溜进大堂深处了。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "开头的叹气很自然，整体语气略带无奈和轻微的惋惜，像是在轻声叙述一件小事。",
+  "emotion_tags": [
+   "无奈",
+   "惋惜",
+   "轻柔"
+  ],
+  "naturalness": 8.5,
+  "clarity": 9,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 662,
+   "candidatesTokenCount": 197,
+   "totalTokenCount": 1176,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 197
+    }
+   ],
+   "thoughtsTokenCount": 317
+  },
+  "finish": "STOP",
+  "seconds": 8.7
+ }
+}

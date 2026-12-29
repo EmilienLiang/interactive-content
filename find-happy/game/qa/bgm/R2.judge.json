@@ -1,0 +1,42 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "低音弦乐",
+   "氛围合成器",
+   "带混响的钢琴",
+   "柔和的电子低音脉冲"
+  ],
+  "mood": [
+   "悬疑",
+   "安静",
+   "神秘",
+   "深沉",
+   "克制"
+  ],
+  "suspense": 8,
+  "liveliness": 2,
+  "horror": "no",
+  "harsh_or_sudden": [],
+  "real_instruments": 6,
+  "under_dialogue": 9,
+  "one_line": "一段以低沉弦乐、氛围合成器和稀疏钢琴音构成的安静悬疑配乐，带有克制的节奏脉冲，非常适合深夜查案场景。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2185,
+   "candidatesTokenCount": 119,
+   "totalTokenCount": 3285,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 119
+    }
+   ],
+   "thoughtsTokenCount": 981
+  },
+  "finish": "STOP",
+  "seconds": 21.6
+ }
+}

@@ -1,0 +1,2014 @@
+[
+  {
+    "tag": "loaded",
+    "vp": "360x640",
+    "stage": [
+      0,
+      0,
+      360,
+      640
+    ],
+    "happyBox": [
+      111,
+      266,
+      275,
+      457
+    ],
+    "happyFrames": 8,
+    "face": [
+      175,
+      312
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 19.6,
+    "gapHappyToBottomGroup": 103,
+    "cushionBottom": 550,
+    "gapCushionToBottomGroup": 9.6,
+    "bottomMargin": 21,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          32.4,
+          110.3,
+          327.6,
+          126.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          32.4,
+          138.6,
+          327.6,
+          180.9
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          32.4,
+          196,
+          327.6,
+          221.2
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          32.4,
+          221.2,
+          327.6,
+          246.4
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          139.7,
+          560,
+          220.3,
+          573
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          128.8,
+          585.3,
+          231.2,
+          619
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ],
+    "contrast": [
+      {
+        "name": "fnKick",
+        "text": "邀 请 已 接 受",
+        "fontPx": 11.16,
+        "worst": 6.91,
+        "median": 8.7,
+        "bgP95": [
+          40,
+          39,
+          39
+        ],
+        "bgMedian": [
+          16,
+          19,
+          11
+        ],
+        "textColor": "rgb(210, 171, 99)"
+      },
+      {
+        "name": "fnTitle",
+        "text": "12 月 31 日见",
+        "fontPx": 30.24,
+        "worst": 11.81,
+        "median": 16.44,
+        "bgP95": [
+          50,
+          46,
+          37
+        ],
+        "bgMedian": [
+          14,
+          19,
+          8
+        ],
+        "textColor": "rgb(244, 239, 230)"
+      },
+      {
+        "name": "fnBody line 1",
+        "text": "上海临港凯悦酒店",
+        "fontPx": 14.4,
+        "worst": 9.39,
+        "median": 12.21,
+        "bgP95": [
+          43,
+          45,
+          42
+        ],
+        "bgMedian": [
+          22,
+          17,
+          11
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnBody line 2",
+        "text": "寻找 Happy",
+        "fontPx": 14.4,
+        "worst": 7.82,
+        "median": 12.14,
+        "bgP95": [
+          71,
+          55,
+          41
+        ],
+        "bgMedian": [
+          25,
+          17,
+          12
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnFoot",
+        "text": "CASE OPEN",
+        "fontPx": 11.16,
+        "worst": 13.71,
+        "median": 14.01,
+        "bgP95": [
+          19,
+          16,
+          15
+        ],
+        "bgMedian": [
+          16,
+          13,
+          12
+        ],
+        "textColor": "rgb(240, 217, 168)"
+      },
+      {
+        "name": "fnAgain",
+        "text": "再玩一次",
+        "fontPx": 12.24,
+        "worst": 7.24,
+        "median": 7.27,
+        "bgP95": [
+          14,
+          13,
+          14
+        ],
+        "bgMedian": [
+          12,
+          11,
+          11
+        ],
+        "textColor": "rgba(244, 239, 230, 0.64)"
+      }
+    ]
+  },
+  {
+    "tag": "rotated to landscape",
+    "vp": "640x360",
+    "stage": [
+      219,
+      0,
+      421,
+      360
+    ],
+    "happyBox": [
+      280.6,
+      151,
+      371.4,
+      257
+    ],
+    "happyFrames": 4,
+    "face": [
+      317,
+      176
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 12.4,
+    "gapHappyToBottomGroup": 58,
+    "cushionBottom": 310,
+    "gapCushionToBottomGroup": 5.4,
+    "bottomMargin": 10.3,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          237,
+          62.4,
+          403,
+          70.9
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          237,
+          77.8,
+          403,
+          101.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          237,
+          110.2,
+          403,
+          124.4
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          237,
+          124.4,
+          403,
+          138.6
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          297.3,
+          315,
+          342.7,
+          322.5
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          290.7,
+          329.4,
+          349.3,
+          349.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "rotated back",
+    "vp": "360x640",
+    "stage": [
+      0,
+      0,
+      360,
+      640
+    ],
+    "happyBox": [
+      110,
+      267,
+      274,
+      458
+    ],
+    "happyFrames": 4,
+    "face": [
+      175,
+      313
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 20.6,
+    "gapHappyToBottomGroup": 102,
+    "cushionBottom": 550,
+    "gapCushionToBottomGroup": 9.6,
+    "bottomMargin": 21,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          32.4,
+          110.3,
+          327.6,
+          126.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          32.4,
+          138.6,
+          327.6,
+          180.9
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          32.4,
+          196,
+          327.6,
+          221.2
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          32.4,
+          221.2,
+          327.6,
+          246.4
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          139.7,
+          560,
+          220.3,
+          573
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          128.8,
+          585.3,
+          231.2,
+          619
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "resized 360x640 to 430x932",
+    "vp": "430x932",
+    "stage": [
+      0,
+      0,
+      430,
+      932
+    ],
+    "happyBox": [
+      112,
+      388,
+      351,
+      666
+    ],
+    "happyFrames": 4,
+    "face": [
+      207,
+      455
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 29.2,
+    "gapHappyToBottomGroup": 149.5,
+    "cushionBottom": 802,
+    "gapCushionToBottomGroup": 14,
+    "bottomMargin": 46.3,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          38.7,
+          196.8,
+          391.3,
+          215.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          38.7,
+          230,
+          391.3,
+          280.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          38.7,
+          298.6,
+          391.3,
+          328.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          38.7,
+          328.7,
+          391.3,
+          358.8
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          166.9,
+          815.5,
+          263.1,
+          831
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          154.1,
+          845.7,
+          275.9,
+          885.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "resized back to 360x640",
+    "vp": "360x640",
+    "stage": [
+      0,
+      0,
+      360,
+      640
+    ],
+    "happyBox": [
+      109,
+      266,
+      273,
+      458
+    ],
+    "happyFrames": 4,
+    "face": [
+      174,
+      312
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 19.6,
+    "gapHappyToBottomGroup": 102,
+    "cushionBottom": 550,
+    "gapCushionToBottomGroup": 9.6,
+    "bottomMargin": 21,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          32.4,
+          110.3,
+          327.6,
+          126.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          32.4,
+          138.6,
+          327.6,
+          180.9
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          32.4,
+          196,
+          327.6,
+          221.2
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          32.4,
+          221.2,
+          327.6,
+          246.4
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          139.7,
+          560,
+          220.3,
+          573
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          128.8,
+          585.3,
+          231.2,
+          619
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "loaded",
+    "vp": "390x844",
+    "stage": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "happyBox": [
+      102,
+      351,
+      320,
+      603
+    ],
+    "happyFrames": 8,
+    "face": [
+      188,
+      411
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 26.1,
+    "gapHappyToBottomGroup": 135.5,
+    "cushionBottom": 726,
+    "gapCushionToBottomGroup": 12.7,
+    "bottomMargin": 41.8,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          35.1,
+          177.8,
+          354.9,
+          194.8
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          35.1,
+          208.1,
+          354.9,
+          254
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          35.1,
+          270.4,
+          354.9,
+          297.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          35.1,
+          297.6,
+          354.9,
+          324.9
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          151.4,
+          738.5,
+          238.6,
+          752.5
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          139.6,
+          765.8,
+          250.4,
+          802.2
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ],
+    "contrast": [
+      {
+        "name": "fnKick",
+        "text": "邀 请 已 接 受",
+        "fontPx": 12.09,
+        "worst": 6.8,
+        "median": 8.69,
+        "bgP95": [
+          48,
+          39,
+          29
+        ],
+        "bgMedian": [
+          22,
+          17,
+          15
+        ],
+        "textColor": "rgb(210, 171, 99)"
+      },
+      {
+        "name": "fnTitle",
+        "text": "12 月 31 日见",
+        "fontPx": 32.76,
+        "worst": 11.86,
+        "median": 16.27,
+        "bgP95": [
+          52,
+          45,
+          35
+        ],
+        "bgMedian": [
+          22,
+          18,
+          14
+        ],
+        "textColor": "rgb(244, 239, 230)"
+      },
+      {
+        "name": "fnBody line 1",
+        "text": "上海临港凯悦酒店",
+        "fontPx": 15.6,
+        "worst": 8.67,
+        "median": 12.01,
+        "bgP95": [
+          64,
+          47,
+          35
+        ],
+        "bgMedian": [
+          26,
+          19,
+          12
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnBody line 2",
+        "text": "寻找 Happy",
+        "fontPx": 15.6,
+        "worst": 7.22,
+        "median": 11.99,
+        "bgP95": [
+          77,
+          61,
+          42
+        ],
+        "bgMedian": [
+          23,
+          20,
+          16
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnFoot",
+        "text": "CASE OPEN",
+        "fontPx": 12.09,
+        "worst": 13.68,
+        "median": 14,
+        "bgP95": [
+          20,
+          16,
+          15
+        ],
+        "bgMedian": [
+          16,
+          13,
+          13
+        ],
+        "textColor": "rgb(240, 217, 168)"
+      },
+      {
+        "name": "fnAgain",
+        "text": "再玩一次",
+        "fontPx": 13.26,
+        "worst": 7.24,
+        "median": 7.27,
+        "bgP95": [
+          15,
+          13,
+          14
+        ],
+        "bgMedian": [
+          13,
+          11,
+          11
+        ],
+        "textColor": "rgba(244, 239, 230, 0.64)"
+      }
+    ]
+  },
+  {
+    "tag": "rotated to landscape",
+    "vp": "844x390",
+    "stage": [
+      312,
+      0,
+      532,
+      390
+    ],
+    "happyBox": [
+      379.4,
+      163,
+      477.6,
+      279
+    ],
+    "happyFrames": 4,
+    "face": [
+      419,
+      190
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 12.8,
+    "gapHappyToBottomGroup": 62.3,
+    "cushionBottom": 335,
+    "gapCushionToBottomGroup": 5.9,
+    "bottomMargin": 11.9,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          332.1,
+          67.6,
+          511.9,
+          77.1
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          332.1,
+          84.6,
+          511.9,
+          110.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          332.1,
+          119.5,
+          511.9,
+          134.8
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          332.1,
+          134.8,
+          511.9,
+          150.2
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          397.5,
+          341.3,
+          446.5,
+          349.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          390.5,
+          356.7,
+          453.5,
+          378.1
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "rotated back",
+    "vp": "390x844",
+    "stage": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "happyBox": [
+      102,
+      352,
+      322,
+      603
+    ],
+    "happyFrames": 4,
+    "face": [
+      188,
+      413
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 27.1,
+    "gapHappyToBottomGroup": 135.5,
+    "cushionBottom": 726,
+    "gapCushionToBottomGroup": 12.7,
+    "bottomMargin": 41.8,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          35.1,
+          177.8,
+          354.9,
+          194.8
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          35.1,
+          208.1,
+          354.9,
+          254
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          35.1,
+          270.4,
+          354.9,
+          297.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          35.1,
+          297.6,
+          354.9,
+          324.9
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          151.4,
+          738.5,
+          238.6,
+          752.5
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          139.6,
+          765.8,
+          250.4,
+          802.2
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "loaded",
+    "vp": "430x932",
+    "stage": [
+      0,
+      0,
+      430,
+      932
+    ],
+    "happyBox": [
+      113,
+      387,
+      355,
+      666
+    ],
+    "happyFrames": 8,
+    "face": [
+      208,
+      454
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 28.2,
+    "gapHappyToBottomGroup": 149.5,
+    "cushionBottom": 802,
+    "gapCushionToBottomGroup": 14,
+    "bottomMargin": 46.3,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          38.7,
+          196.8,
+          391.3,
+          215.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          38.7,
+          230,
+          391.3,
+          280.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          38.7,
+          298.6,
+          391.3,
+          328.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          38.7,
+          328.7,
+          391.3,
+          358.8
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          166.9,
+          815.5,
+          263.1,
+          831
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          154.1,
+          845.7,
+          275.9,
+          885.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ],
+    "contrast": [
+      {
+        "name": "fnKick",
+        "text": "邀 请 已 接 受",
+        "fontPx": 13.33,
+        "worst": 6.79,
+        "median": 8.69,
+        "bgP95": [
+          42,
+          41,
+          30
+        ],
+        "bgMedian": [
+          17,
+          19,
+          11
+        ],
+        "textColor": "rgb(210, 171, 99)"
+      },
+      {
+        "name": "fnTitle",
+        "text": "12 月 31 日见",
+        "fontPx": 36.12,
+        "worst": 11.91,
+        "median": 16.27,
+        "bgP95": [
+          50,
+          45,
+          38
+        ],
+        "bgMedian": [
+          22,
+          18,
+          14
+        ],
+        "textColor": "rgb(244, 239, 230)"
+      },
+      {
+        "name": "fnBody line 1",
+        "text": "上海临港凯悦酒店",
+        "fontPx": 17.2,
+        "worst": 8.56,
+        "median": 12,
+        "bgP95": [
+          62,
+          49,
+          38
+        ],
+        "bgMedian": [
+          26,
+          19,
+          14
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnBody line 2",
+        "text": "寻找 Happy",
+        "fontPx": 17.2,
+        "worst": 7.23,
+        "median": 11.98,
+        "bgP95": [
+          82,
+          59,
+          37
+        ],
+        "bgMedian": [
+          27,
+          19,
+          12
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnFoot",
+        "text": "CASE OPEN",
+        "fontPx": 13.33,
+        "worst": 13.68,
+        "median": 14.01,
+        "bgP95": [
+          20,
+          16,
+          15
+        ],
+        "bgMedian": [
+          16,
+          13,
+          12
+        ],
+        "textColor": "rgb(240, 217, 168)"
+      },
+      {
+        "name": "fnAgain",
+        "text": "再玩一次",
+        "fontPx": 14.62,
+        "worst": 7.24,
+        "median": 7.27,
+        "bgP95": [
+          15,
+          13,
+          14
+        ],
+        "bgMedian": [
+          13,
+          11,
+          11
+        ],
+        "textColor": "rgba(244, 239, 230, 0.64)"
+      }
+    ]
+  },
+  {
+    "tag": "rotated to landscape",
+    "vp": "932x430",
+    "stage": [
+      345,
+      0,
+      587,
+      430
+    ],
+    "happyBox": [
+      419,
+      180,
+      528,
+      307
+    ],
+    "happyFrames": 4,
+    "face": [
+      463,
+      210
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 14.4,
+    "gapHappyToBottomGroup": 69.3,
+    "cushionBottom": 370,
+    "gapCushionToBottomGroup": 6.5,
+    "bottomMargin": 13.1,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          366.8,
+          74.3,
+          565.2,
+          84.8
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          366.8,
+          93.1,
+          565.2,
+          121.5
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          366.8,
+          131.7,
+          565.2,
+          148.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          366.8,
+          148.6,
+          565.2,
+          165.6
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          438.9,
+          376.3,
+          493.1,
+          385.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          431.3,
+          393.5,
+          500.7,
+          416.9
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "rotated back",
+    "vp": "430x932",
+    "stage": [
+      0,
+      0,
+      430,
+      932
+    ],
+    "happyBox": [
+      112,
+      389,
+      352,
+      666
+    ],
+    "happyFrames": 4,
+    "face": [
+      208,
+      456
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 30.2,
+    "gapHappyToBottomGroup": 149.5,
+    "cushionBottom": 802,
+    "gapCushionToBottomGroup": 14,
+    "bottomMargin": 46.3,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          38.7,
+          196.8,
+          391.3,
+          215.3
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          38.7,
+          230,
+          391.3,
+          280.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          38.7,
+          298.6,
+          391.3,
+          328.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          38.7,
+          328.7,
+          391.3,
+          358.8
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          166.9,
+          815.5,
+          263.1,
+          831
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          154.1,
+          845.7,
+          275.9,
+          885.7
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ]
+  },
+  {
+    "tag": "loaded",
+    "vp": "1440x900",
+    "stage": [
+      467,
+      0,
+      973,
+      900
+    ],
+    "happyBox": [
+      621,
+      374,
+      853.1,
+      643
+    ],
+    "happyFrames": 8,
+    "face": [
+      713,
+      439
+    ],
+    "overlaps": [],
+    "faceHits": [
+      "#fnBody .ln"
+    ],
+    "gapTopGroupToHead": 27.5,
+    "gapHappyToBottomGroup": 144.5,
+    "cushionBottom": 774,
+    "gapCushionToBottomGroup": 13.5,
+    "bottomMargin": 30.6,
+    "insideStage": true,
+    "hits": [
+      {
+        "el": "#fnKick#fnKick",
+        "text": "邀 请 已 接 受",
+        "rect": [
+          512.4,
+          155.6,
+          927.6,
+          177.6
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnTitle#fnTitle",
+        "text": "12 月 31 日见",
+        "rect": [
+          512.4,
+          194.9,
+          927.6,
+          254.4
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "上海临港凯悦酒店",
+        "rect": [
+          512.4,
+          275.7,
+          927.6,
+          311.1
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnBody .ln",
+        "text": "寻找 Happy",
+        "rect": [
+          512.4,
+          311.1,
+          927.6,
+          346.5
+        ],
+        "overlapPx": 0,
+        "faceHit": true
+      },
+      {
+        "el": "#fnFoot#fnFoot",
+        "text": "CASE OPEN",
+        "rect": [
+          663.4,
+          787.5,
+          776.6,
+          805.5
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      },
+      {
+        "el": "#fnAgain#fnAgain",
+        "text": "再玩一次",
+        "rect": [
+          648.5,
+          822.8,
+          791.5,
+          869.4
+        ],
+        "overlapPx": 0,
+        "faceHit": false
+      }
+    ],
+    "contrast": [
+      {
+        "name": "fnKick",
+        "text": "邀 请 已 接 受",
+        "fontPx": 15.686,
+        "worst": 6.89,
+        "median": 8.71,
+        "bgP95": [
+          47,
+          38,
+          28
+        ],
+        "bgMedian": [
+          21,
+          17,
+          15
+        ],
+        "textColor": "rgb(210, 171, 99)"
+      },
+      {
+        "name": "fnTitle",
+        "text": "12 月 31 日见",
+        "fontPx": 42.504,
+        "worst": 11.82,
+        "median": 16.45,
+        "bgP95": [
+          53,
+          45,
+          35
+        ],
+        "bgMedian": [
+          22,
+          16,
+          14
+        ],
+        "textColor": "rgb(244, 239, 230)"
+      },
+      {
+        "name": "fnBody line 1",
+        "text": "上海临港凯悦酒店",
+        "fontPx": 20.24,
+        "worst": 9.3,
+        "median": 12.22,
+        "bgP95": [
+          57,
+          42,
+          32
+        ],
+        "bgMedian": [
+          15,
+          19,
+          11
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnBody line 2",
+        "text": "寻找 Happy",
+        "fontPx": 20.24,
+        "worst": 7.78,
+        "median": 12.16,
+        "bgP95": [
+          73,
+          55,
+          38
+        ],
+        "bgMedian": [
+          16,
+          20,
+          7
+        ],
+        "textColor": "rgba(244, 239, 230, 0.86)"
+      },
+      {
+        "name": "fnFoot",
+        "text": "CASE OPEN",
+        "fontPx": 15.686,
+        "worst": 13.67,
+        "median": 14.01,
+        "bgP95": [
+          20,
+          16,
+          16
+        ],
+        "bgMedian": [
+          16,
+          13,
+          12
+        ],
+        "textColor": "rgb(240, 217, 168)"
+      },
+      {
+        "name": "fnAgain",
+        "text": "再玩一次",
+        "fontPx": 17.204,
+        "worst": 7.24,
+        "median": 7.27,
+        "bgP95": [
+          14,
+          13,
+          14
+        ],
+        "bgMedian": [
+          12,
+          11,
+          12
+        ],
+        "textColor": "rgba(244, 239, 230, 0.64)"
+      }
+    ]
+  },
+  {
+    "vp": "360x640",
+    "screen": "f02",
+    "happyBox": [
+      95,
+      235,
+      292,
+      456
+    ],
+    "face": [
+      171,
+      288
+    ],
+    "faceR": 86,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 25.2,488.3,334.8,514.6",
+      "#subText .ln 25.2,514.6,334.8,540.8"
+    ]
+  },
+  {
+    "vp": "360x640",
+    "screen": "handshake prompt",
+    "happyBox": [
+      99,
+      236,
+      283,
+      455
+    ],
+    "face": [
+      174,
+      289
+    ],
+    "faceR": 86,
+    "onHappy": [],
+    "sub": [
+      "#prompt#prompt 76.3,560.6,283.7,606.7"
+    ]
+  },
+  {
+    "vp": "360x640",
+    "screen": "f03",
+    "happyBox": [
+      95,
+      213,
+      299,
+      451
+    ],
+    "face": [
+      178,
+      271
+    ],
+    "faceR": 94,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 25.2,488.3,334.8,514.6",
+      "#subText .ln 25.2,514.6,334.8,540.8"
+    ]
+  },
+  {
+    "vp": "360x640",
+    "screen": "f04",
+    "happyBox": [
+      92,
+      212,
+      300,
+      451
+    ],
+    "face": [
+      175,
+      269
+    ],
+    "faceR": 94,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 25.2,509.6,334.8,535.8"
+    ]
+  },
+  {
+    "vp": "390x844",
+    "screen": "f02",
+    "happyBox": [
+      82,
+      309,
+      339,
+      601
+    ],
+    "face": [
+      183,
+      380
+    ],
+    "faceR": 114,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 27.3,656.3,362.7,684.8",
+      "#subText .ln 27.3,684.8,362.7,713.2"
+    ]
+  },
+  {
+    "vp": "390x844",
+    "screen": "handshake prompt",
+    "happyBox": [
+      87,
+      310,
+      335,
+      601
+    ],
+    "face": [
+      187,
+      380
+    ],
+    "faceR": 114,
+    "onHappy": [],
+    "sub": [
+      "#prompt#prompt 82.7,750.4,307.3,800.1"
+    ]
+  },
+  {
+    "vp": "390x844",
+    "screen": "f03",
+    "happyBox": [
+      83,
+      281,
+      353,
+      595
+    ],
+    "face": [
+      193,
+      357
+    ],
+    "faceR": 123,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 27.3,656.3,362.7,684.8",
+      "#subText .ln 27.3,684.8,362.7,713.2"
+    ]
+  },
+  {
+    "vp": "390x844",
+    "screen": "f04",
+    "happyBox": [
+      79,
+      279,
+      357,
+      594
+    ],
+    "face": [
+      188,
+      355
+    ],
+    "faceR": 124,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 27.3,679.4,362.7,707.8"
+    ]
+  },
+  {
+    "vp": "430x932",
+    "screen": "f02",
+    "happyBox": [
+      89,
+      341,
+      374,
+      664
+    ],
+    "face": [
+      202,
+      419
+    ],
+    "faceR": 126,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 30.1,724.9,399.9,756.2",
+      "#subText .ln 30.1,756.2,399.9,787.5"
+    ]
+  },
+  {
+    "vp": "430x932",
+    "screen": "handshake prompt",
+    "happyBox": [
+      94,
+      342,
+      366,
+      663
+    ],
+    "face": [
+      207,
+      420
+    ],
+    "faceR": 126,
+    "onHappy": [],
+    "sub": [
+      "#prompt#prompt 91.3,828.9,338.7,883.5"
+    ]
+  },
+  {
+    "vp": "430x932",
+    "screen": "f03",
+    "happyBox": [
+      90,
+      311,
+      388,
+      657
+    ],
+    "face": [
+      213,
+      395
+    ],
+    "faceR": 136,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 30.1,724.9,399.9,756.2",
+      "#subText .ln 30.1,756.2,399.9,787.5"
+    ]
+  },
+  {
+    "vp": "430x932",
+    "screen": "f04",
+    "happyBox": [
+      85,
+      308,
+      392,
+      656
+    ],
+    "face": [
+      207,
+      391
+    ],
+    "faceR": 136,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 30.1,750.3,399.9,781.6"
+    ]
+  },
+  {
+    "vp": "1440x900",
+    "screen": "f02",
+    "happyBox": [
+      600,
+      330,
+      876,
+      641
+    ],
+    "face": [
+      707,
+      405
+    ],
+    "faceR": 121,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 502.3,686.7,937.7,723.6",
+      "#subText .ln 502.3,723.6,937.7,760.5"
+    ]
+  },
+  {
+    "vp": "1440x900",
+    "screen": "handshake prompt",
+    "happyBox": [
+      605,
+      331,
+      868,
+      640
+    ],
+    "face": [
+      712,
+      406
+    ],
+    "faceR": 121,
+    "onHappy": [],
+    "sub": [
+      "#prompt#prompt 574.7,789.2,865.3,853.2"
+    ]
+  },
+  {
+    "vp": "1440x900",
+    "screen": "f03",
+    "happyBox": [
+      601,
+      300,
+      887,
+      634
+    ],
+    "face": [
+      718,
+      381
+    ],
+    "faceR": 132,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 502.3,686.7,937.7,723.6",
+      "#subText .ln 502.3,723.6,937.7,760.5"
+    ]
+  },
+  {
+    "vp": "1440x900",
+    "screen": "f04",
+    "happyBox": [
+      596,
+      297,
+      891,
+      634
+    ],
+    "face": [
+      712,
+      378
+    ],
+    "faceR": 132,
+    "onHappy": [],
+    "sub": [
+      "#subText .ln 502.3,716.6,937.7,753.5"
+    ]
+  }
+]

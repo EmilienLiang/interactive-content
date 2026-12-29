@@ -1,0 +1,35 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "合成器氛围铺底",
+   "带混响的电子琴/钟琴音色"
+  ],
+  "mood": [
+   "安静",
+   "神秘",
+   "空灵",
+   "深沉",
+   "舒缓"
+  ],
+  "suspense": 5,
+  "liveliness": 1,
+  "horror": "no",
+  "harsh_or_sudden": [],
+  "real_instruments": 3,
+  "under_dialogue": 8,
+  "one_line": "一段缓慢空灵的电子氛围音乐，由深沉的合成器铺底和稀疏的混响琴音构成，整体安静且略带神秘感。"
+ },
+ "meta": {
+  "usage": {
+   "candidatesTokenCount": 117,
+   "promptTokenCount": 2471,
+   "thoughtsTokenCount": 631,
+   "toolUsePromptTokenCount": 0,
+   "totalTokenCount": 3219
+  },
+  "finish": "STOP",
+  "seconds": 12.7
+ }
+}

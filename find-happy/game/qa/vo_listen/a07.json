@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "门锁记录很清楚，八点四十五送完点心，门就没再开过。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 32,
+  "timbre": [
+   "清脆",
+   "沉稳",
+   "干练"
+  ],
+  "pace": "medium",
+  "delivery": "冷静陈述事实，语气肯定。",
+  "emotion_tags": [
+   "冷静",
+   "客观",
+   "肯定"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 830,
+   "candidatesTokenCount": 174,
+   "totalTokenCount": 1483,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 174
+    }
+   ],
+   "thoughtsTokenCount": 479
+  },
+  "finish": "STOP",
+  "seconds": 14.1
+ }
+}

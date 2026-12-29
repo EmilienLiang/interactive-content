@@ -1,0 +1,253 @@
+{
+ "result": {
+  "samples": [
+   {
+    "label": "样本1",
+    "gender": "male",
+    "timbre": [
+     "沉稳",
+     "温和"
+    ],
+    "storyteller": 5.5,
+    "naturalness": 5,
+    "fit": 5,
+    "note": "语调平稳但略带旁白感，亲近感一般。"
+   },
+   {
+    "label": "样本2",
+    "gender": "male",
+    "timbre": [
+     "浑厚",
+     "磁性"
+    ],
+    "storyteller": 6.5,
+    "naturalness": 5.5,
+    "fit": 4.5,
+    "note": "有声书腔调较重，缺乏自然低语感。"
+   },
+   {
+    "label": "样本3",
+    "gender": "male",
+    "timbre": [
+     "低沉",
+     "醇厚"
+    ],
+    "storyteller": 6,
+    "naturalness": 6,
+    "fit": 5,
+    "note": "气口与戏剧感较强，略显厚重。"
+   },
+   {
+    "label": "样本4",
+    "gender": "male",
+    "timbre": [
+     "清朗",
+     "轻快"
+    ],
+    "storyteller": 3.5,
+    "naturalness": 6.5,
+    "fit": 5.5,
+    "note": "口语自然轻松，但语速偏快不够低沉。"
+   },
+   {
+    "label": "样本5",
+    "gender": "male",
+    "timbre": [
+     "洪亮",
+     "爽朗"
+    ],
+    "storyteller": 6.5,
+    "naturalness": 5.5,
+    "fit": 3.5,
+    "note": "音量偏高且偏主持腔，不够平静。"
+   },
+   {
+    "label": "样本6",
+    "gender": "male",
+    "timbre": [
+     "温和",
+     "清亮"
+    ],
+    "storyteller": 4,
+    "naturalness": 6.5,
+    "fit": 6.5,
+    "note": "自然松弛带点悬念，整体较贴合。"
+   },
+   {
+    "label": "样本7",
+    "gender": "female",
+    "timbre": [
+     "清脆",
+     "柔和"
+    ],
+    "storyteller": 4.5,
+    "naturalness": 6.5,
+    "fit": 6,
+    "note": "自然灵动有温度，声音略偏明亮。"
+   },
+   {
+    "label": "样本8",
+    "gender": "male",
+    "timbre": [
+     "低沉",
+     "沙哑"
+    ],
+    "storyteller": 6,
+    "naturalness": 6,
+    "fit": 5.5,
+    "note": "悬疑氛围好，但表演痕迹稍重。"
+   },
+   {
+    "label": "样本9",
+    "gender": "male",
+    "timbre": [
+     "厚实",
+     "平实"
+    ],
+    "storyteller": 4,
+    "naturalness": 5.5,
+    "fit": 5,
+    "note": "语气平淡自然，悬念与温度不足。"
+   },
+   {
+    "label": "样本10",
+    "gender": "male",
+    "timbre": [
+     "明亮",
+     "脆爽"
+    ],
+    "storyteller": 5.5,
+    "naturalness": 6,
+    "fit": 4,
+    "note": "节奏偏快偏解说风，缺少低声质感。"
+   },
+   {
+    "label": "样本11",
+    "gender": "male",
+    "timbre": [
+     "温润",
+     "柔和"
+    ],
+    "storyteller": 3.5,
+    "naturalness": 6.5,
+    "fit": 6.5,
+    "note": "轻柔贴耳且有温度，非常自然。"
+   },
+   {
+    "label": "样本12",
+    "gender": "male",
+    "timbre": [
+     "醇厚",
+     "端庄"
+    ],
+    "storyteller": 7,
+    "naturalness": 4.5,
+    "fit": 3,
+    "note": "朗诵停顿过重，播音腔明显。"
+   },
+   {
+    "label": "样本13",
+    "gender": "male",
+    "timbre": [
+     "沉厚",
+     "稳重"
+    ],
+    "storyteller": 6.5,
+    "naturalness": 5.5,
+    "fit": 4.5,
+    "note": "传统讲故事腔调偏浓，不够随性。"
+   },
+   {
+    "label": "样本14",
+    "gender": "male",
+    "timbre": [
+     "低沉",
+     "轻柔"
+    ],
+    "storyteller": 3,
+    "naturalness": 7,
+    "fit": 7,
+    "note": "低声贴近且平静自然，悬念与温度兼备。"
+   },
+   {
+    "label": "样本15",
+    "gender": "female",
+    "timbre": [
+     "温婉",
+     "清晰"
+    ],
+    "storyteller": 5,
+    "naturalness": 5.5,
+    "fit": 5.5,
+    "note": "温和清晰，略带规整旁白感。"
+   }
+  ],
+  "least_storyteller_order": [
+   "样本14",
+   "样本11",
+   "样本4",
+   "样本6",
+   "样本9",
+   "样本7",
+   "样本15",
+   "样本1",
+   "样本10",
+   "样本8",
+   "样本3",
+   "样本5",
+   "样本2",
+   "样本13",
+   "样本12"
+  ],
+  "best_fit_order": [
+   "样本14",
+   "样本11",
+   "样本6",
+   "样本7",
+   "样本8",
+   "样本15",
+   "样本4",
+   "样本3",
+   "样本1",
+   "样本9",
+   "样本2",
+   "样本13",
+   "样本10",
+   "样本5",
+   "样本12"
+  ]
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 6863,
+   "candidatesTokenCount": 1499,
+   "totalTokenCount": 12824,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1499
+    }
+   ],
+   "thoughtsTokenCount": 4462
+  },
+  "finish": "STOP",
+  "seconds": 51.0
+ },
+ "order": [
+  "narr_11_醇厚低音",
+  "narr_R1_悬疑解说_旧语气",
+  "narr_05_高冷沉稳",
+  "narr_10_悠悠君子",
+  "narr_08_刘飞",
+  "narr_06_温暖阿虎",
+  "narr_12_知性灿灿",
+  "narr_03_儒雅逸辰",
+  "narr_07_儒雅青年",
+  "narr_09_大壹",
+  "narr_02_云舟",
+  "narr_04_磁性解说男声",
+  "narr_R2_悬疑解说_新语气",
+  "narr_01_深夜播客",
+  "narr_13_文静毛毛"
+ ]
+}

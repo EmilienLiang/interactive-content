@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "我也这么想，他每到一个地方都先竖着耳朵听，像是顺着那个声音在一层一层找人。",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 32,
+  "timbre": [
+   "清亮",
+   "温和",
+   "自然"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 510,
+   "candidatesTokenCount": 105,
+   "totalTokenCount": 959,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 105
+    }
+   ],
+   "thoughtsTokenCount": 344
+  },
+  "finish": "STOP",
+  "seconds": 7.2
+ }
+}

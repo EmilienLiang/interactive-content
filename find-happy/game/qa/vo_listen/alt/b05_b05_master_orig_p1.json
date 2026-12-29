@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "苏元的便签，八点五十，闻过香肠没停，进了电梯，旁边还有半块饼干。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "沉稳",
+   "浑厚",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平淡冷静，带有轻微的悬疑叙述感。",
+  "emotion_tags": [
+   "平淡",
+   "冷静",
+   "克制"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 925,
+   "candidatesTokenCount": 186,
+   "totalTokenCount": 1711,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 186
+    }
+   ],
+   "thoughtsTokenCount": 600
+  },
+  "finish": "STOP",
+  "seconds": 15.2
+ }
+}

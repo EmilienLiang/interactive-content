@@ -1,0 +1,44 @@
+{
+ "result": {
+  "transcript": "金大牙叔叔，狼疤切好了，天窗下，他留了点东西。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "沉稳",
+   "浑厚",
+   "略带磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气平缓，带有轻微神秘感。",
+  "emotion_tags": [
+   "平静",
+   "神秘"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 791,
+   "candidatesTokenCount": 173,
+   "totalTokenCount": 1353,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 173
+    }
+   ],
+   "thoughtsTokenCount": 389
+  },
+  "finish": "STOP",
+  "seconds": 12.0
+ }
+}

@@ -1,0 +1,12 @@
+13:51:35 download retry p2 1 IncompleteRead(0 bytes read, 763010 more expected)
+13:51:43 saved p3 .jpg 654840 bytes cost 0.1183 23s
+13:51:43 saved p2 .jpg 763010 bytes cost 0.1478 23s
+13:51:50 saved p1 .jpg 777235 bytes cost 0.0887 30s
+13:51:58 saved p6 .jpg 635676 bytes cost 0.1183 15s
+13:52:13 saved a1 .jpg 603830 bytes cost 0.1478 15s
+13:52:17 saved p5 .jpg 668460 bytes cost 0.0887 34s
+13:52:29 saved a2 .jpg 600804 bytes cost 0.1613 16s
+13:52:39 saved a3 .jpg 713280 bytes cost 0.1183 22s
+13:53:34 saved p7 .jpg 889897 bytes cost 0.0887 104s
+13:53:48 saved glass .jpg 2421384 bytes cost 0.0887 148s
+13:53:48 batch done

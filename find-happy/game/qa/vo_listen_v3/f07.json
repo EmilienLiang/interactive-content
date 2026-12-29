@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "酒店的出口我们都有人看着，他肯定还在楼里，就是我们怎么找都慢他一步。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清晰",
+   "沉稳",
+   "干练"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 512,
+   "candidatesTokenCount": 95,
+   "totalTokenCount": 1163,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 95
+    }
+   ],
+   "thoughtsTokenCount": 556
+  },
+  "finish": "STOP",
+  "seconds": 9.1
+ }
+}

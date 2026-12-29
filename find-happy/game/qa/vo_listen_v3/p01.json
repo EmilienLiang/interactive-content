@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "房里的宠物摄像头留了最后一段回放，我发到您手机上了，您先看看。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "温和",
+   "沉稳",
+   "清晰"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 481,
+   "candidatesTokenCount": 93,
+   "totalTokenCount": 984,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 93
+    }
+   ],
+   "thoughtsTokenCount": 410
+  },
+  "finish": "STOP",
+  "seconds": 8.8
+ }
+}

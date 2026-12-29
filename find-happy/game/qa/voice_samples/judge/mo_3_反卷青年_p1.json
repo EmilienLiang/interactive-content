@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "朗巴切好了，天窗下他留了点东西，香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "干净",
+   "轻快"
+  ],
+  "pace": "medium",
+  "naturalness": 7,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "性别完全不符，角色要求成熟女性声音。"
+   },
+   "B": {
+    "score": 2,
+    "reason": "声线明显偏年轻，缺乏中老年老师傅应有的厚重感与阅历感。"
+   },
+   "C": {
+    "score": 8,
+    "reason": "年轻男声且语调松弛机灵，年龄感与气质都比较贴合调酒师的设定。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 865,
+   "candidatesTokenCount": 232,
+   "totalTokenCount": 1690,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 232
+    }
+   ],
+   "thoughtsTokenCount": 593
+  },
+  "finish": "STOP",
+  "seconds": 11.2
+ }
+}

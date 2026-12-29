@@ -1,0 +1,46 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "拨弦低音提琴",
+   "颤音琴",
+   "弦乐拨奏",
+   "尼龙弦吉他",
+   "钢琴",
+   "爵士刷鼓"
+  ],
+  "tempo_bpm": 116,
+  "key_mode": "minor",
+  "mood": [
+   "俏皮",
+   "悬疑",
+   "好奇",
+   "轻松",
+   "温暖"
+  ],
+  "genre": "轻松俏皮的爵士侦探风休闲游戏配乐",
+  "sudden_loud": [],
+  "dynamics": "steady",
+  "horror": "no",
+  "under_dialogue": 9,
+  "fit": 10,
+  "fit_reason": "拨弦低音与颤音琴营造出经典的查案悬疑与俏皮感，尼龙弦吉他和轻柔爵士鼓增添了温暖轻松的氛围，毫无恐怖感，完美契合轻松侦探解谜小游戏。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 4959,
+   "candidatesTokenCount": 213,
+   "totalTokenCount": 6177,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 213
+    }
+   ],
+   "thoughtsTokenCount": 1005
+  },
+  "finish": "STOP",
+  "seconds": 16.9
+ }
+}

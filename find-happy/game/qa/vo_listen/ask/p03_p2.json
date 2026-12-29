@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "zhua": "zhuǎ"
+  },
+  "evidence": "音频中「右前爪」的「爪」字实际读的是带有介音u的zhuǎ音。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 345,
+   "candidatesTokenCount": 41,
+   "totalTokenCount": 587,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 41
+    }
+   ],
+   "thoughtsTokenCount": 201
+  },
+  "finish": "STOP",
+  "seconds": 7.2
+ }
+}

@@ -1,0 +1,35 @@
+[
+  {
+    "vp": "360x640",
+    "emptyVisible": false,
+    "flashCount": 1,
+    "firstFlashAfterFinalMs": null,
+    "happyTop": 266,
+    "happyBottom": 457,
+    "overlaps": [],
+    "gapAboveHead": 20,
+    "gapBelowHappy": 103
+  },
+  {
+    "vp": "390x844",
+    "emptyVisible": false,
+    "flashCount": 1,
+    "firstFlashAfterFinalMs": null,
+    "happyTop": 352,
+    "happyBottom": 603,
+    "overlaps": [],
+    "gapAboveHead": 27,
+    "gapBelowHappy": 136
+  },
+  {
+    "vp": "1440x900",
+    "emptyVisible": false,
+    "flashCount": 1,
+    "firstFlashAfterFinalMs": null,
+    "happyTop": 375,
+    "happyBottom": 643,
+    "overlaps": [],
+    "gapAboveHead": 28,
+    "gapBelowHappy": 145
+  }
+]

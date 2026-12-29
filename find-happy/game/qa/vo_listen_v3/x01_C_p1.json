@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一段听起来有些遥远且闷闷的人声在说Hello",
+  "is_human_voice": "yes",
+  "transcript": "Hello",
+  "action": "说话",
+  "gender": "female",
+  "gender_confidence": 6,
+  "distance": "far",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 103,
+   "totalTokenCount": 793,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 103
+    }
+   ],
+   "thoughtsTokenCount": 318
+  },
+  "finish": "STOP",
+  "seconds": 8.0
+ }
+}

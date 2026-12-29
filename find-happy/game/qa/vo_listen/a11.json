@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "嗨，是条毛巾，怪不得出门时，脚边钻过一阵风，还蹭掉了我一点果酱。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 40,
+  "age_high": 55,
+  "timbre": [
+   "粗犷",
+   "沙哑",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "恍然大悟且带点调侃。",
+  "emotion_tags": [
+   "恍然大悟",
+   "轻松",
+   "幽默"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 894,
+   "candidatesTokenCount": 203,
+   "totalTokenCount": 1844,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 203
+    }
+   ],
+   "thoughtsTokenCount": 747
+  },
+  "finish": "STOP",
+  "seconds": 16.3
+ }
+}

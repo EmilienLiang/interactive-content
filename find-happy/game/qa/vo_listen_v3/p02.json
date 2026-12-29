@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "这一声我们也听见了，可今晚当班的同事我都问过，没有一个人叫过他。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清晰",
+   "沉稳",
+   "柔和"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 483,
+   "candidatesTokenCount": 94,
+   "totalTokenCount": 964,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 94
+    }
+   ],
+   "thoughtsTokenCount": 387
+  },
+  "finish": "STOP",
+  "seconds": 8.8
+ }
+}

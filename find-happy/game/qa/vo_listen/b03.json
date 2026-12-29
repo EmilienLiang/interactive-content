@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "你擦开水雾，湿鼻印旁按着右爪印，那是他见到熟人的握手。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "醇厚",
+   "温和",
+   "低沉"
+  ],
+  "pace": "medium",
+  "delivery": "温和舒缓，带有叙述感。",
+  "emotion_tags": [
+   "温和",
+   "平静",
+   "叙述"
+  ],
+  "naturalness": 6,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 887,
+   "candidatesTokenCount": 201,
+   "totalTokenCount": 1330,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 201
+    }
+   ],
+   "thoughtsTokenCount": 242
+  },
+  "finish": "STOP",
+  "seconds": 12.0
+ }
+}

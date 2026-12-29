@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "牛排是我特意放在地上给它的，它闻都没闻就往楼梯那边去了。这小家伙，今晚不是出来找吃的。",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 32,
+  "timbre": [
+   "清亮",
+   "自然",
+   "温和"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 543,
+   "candidatesTokenCount": 100,
+   "totalTokenCount": 1161,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 100
+    }
+   ],
+   "thoughtsTokenCount": 518
+  },
+  "finish": "STOP",
+  "seconds": 9.1
+ }
+}

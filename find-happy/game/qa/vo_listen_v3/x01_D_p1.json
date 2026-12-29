@@ -1,0 +1,31 @@
+{
+ "result": {
+  "what": "一个听起来有些遥远且发闷的人声在叫名字，听起来像是“海伦”。",
+  "is_human_voice": "yes",
+  "transcript": "海伦",
+  "action": "叫名字",
+  "gender": "male",
+  "gender_confidence": 6,
+  "distance": "far",
+  "muffled": "yes",
+  "mood": "neutral",
+  "is_shout": "no",
+  "artefacts": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 372,
+   "candidatesTokenCount": 113,
+   "totalTokenCount": 1091,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 113
+    }
+   ],
+   "thoughtsTokenCount": 606
+  },
+  "finish": "STOP",
+  "seconds": 10.3
+ }
+}

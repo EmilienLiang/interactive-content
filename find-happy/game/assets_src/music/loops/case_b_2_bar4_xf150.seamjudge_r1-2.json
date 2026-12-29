@@ -1,0 +1,52 @@
+[
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整体演奏与过渡自然连贯，从拨弦到单簧管进入节奏和音色衔接都很顺滑，未听出剪辑痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 8.0,
+     "what": "约8秒处拨弦刚结束时突然切入完全不同的钟琴/钢片琴段落，配器、空间感与衔接处有明显的跳变和拼接感。",
+     "confidence": 8
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "seam",
+   "片段 2": "natural"
+  }
+ },
+ {
+  "result": {
+   "clips": [
+    {
+     "label": "片段 1",
+     "edit_heard": "no",
+     "when_s": null,
+     "what": "整段节奏稳定、乐器过渡自然连贯，未听出明显剪辑或拼接痕迹。",
+     "confidence": 8
+    },
+    {
+     "label": "片段 2",
+     "edit_heard": "yes",
+     "when_s": 7.8,
+     "what": "约7.8秒处拨弦乐句尾音突然截断并跳接到单簧管段落，伴有明显的突然换段、音色跳变和轻微节奏断开感。",
+     "confidence": 9
+    }
+   ],
+   "more_likely_edited": "片段 2"
+  },
+  "order": {
+   "片段 1": "natural",
+   "片段 2": "seam"
+  }
+ }
+]

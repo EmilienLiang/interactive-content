@@ -1,0 +1,24 @@
+{
+ "result": {
+  "answers": {
+   "zhua": "zhuǎ"
+  },
+  "evidence": "在音频中，‘右爪印’的‘爪’实际读作 zhuǎ。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 388,
+   "candidatesTokenCount": 37,
+   "totalTokenCount": 600,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 37
+    }
+   ],
+   "thoughtsTokenCount": 175
+  },
+  "finish": "STOP",
+  "seconds": 7.4
+ }
+}

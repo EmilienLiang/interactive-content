@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "屋里切了夜灯，巡检手电给您，您最懂它。电子锁我刚复核过，没坏，所以我才头大呢。",
+  "gender": "female",
+  "age_low": 24,
+  "age_high": 32,
+  "timbre": [
+   "清亮",
+   "柔和",
+   "干净"
+  ],
+  "pace": "medium",
+  "naturalness": 8,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 6,
+    "reason": "吐字清晰且语气温和，但声线偏年轻柔和，尾音略带少女感，缺乏32至45岁成熟职业女性的沉稳与干练。"
+   },
+   "B": {
+    "score": 0,
+    "reason": "性别为女声且听感年轻，与48至62岁中老年男性烘焙师傅的设定完全不符。"
+   },
+   "C": {
+    "score": 0,
+    "reason": "性别为女声，不符合年轻青年男性调酒师的角色要求。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 921,
+   "candidatesTokenCount": 235,
+   "totalTokenCount": 1781,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 235
+    }
+   ],
+   "thoughtsTokenCount": 625
+  },
+  "finish": "STOP",
+  "seconds": 15.2
+ }
+}

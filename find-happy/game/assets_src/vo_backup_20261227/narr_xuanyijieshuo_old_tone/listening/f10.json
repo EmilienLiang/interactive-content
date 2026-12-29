@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "案子破了一半，线上解不开另一半。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 30,
+  "age_high": 45,
+  "timbre": [
+   "沉稳",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气平静沉稳，带有叙述感。",
+  "emotion_tags": [
+   "平静",
+   "沉稳",
+   "严肃"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 768,
+   "candidatesTokenCount": 167,
+   "totalTokenCount": 1173,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 167
+    }
+   ],
+   "thoughtsTokenCount": 238
+  },
+  "finish": "STOP",
+  "seconds": 18.0
+ }
+}

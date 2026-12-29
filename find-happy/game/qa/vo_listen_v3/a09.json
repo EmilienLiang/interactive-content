@@ -1,0 +1,33 @@
+{
+ "result": {
+  "transcript": "大概八点五十五那会儿，我在二楼廊吧听见一串小爪子的声音，从吧台前面跑过去了。",
+  "gender": "male",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "自然",
+   "温和"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": [],
+  "time_reading": "八点五十五"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 530,
+   "candidatesTokenCount": 112,
+   "totalTokenCount": 1047,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 112
+    }
+   ],
+   "thoughtsTokenCount": 405
+  },
+  "finish": "STOP",
+  "seconds": 7.4
+ }
+}

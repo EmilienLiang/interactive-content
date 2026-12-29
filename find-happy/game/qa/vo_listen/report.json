@@ -1,0 +1,1877 @@
+[
+ {
+  "id": "o01",
+  "role": "spring",
+  "say": "金大牙叔叔，我是上海临港凯悦酒店的 Spring。今晚得请您帮忙。",
+  "heard": "金大牙叔叔，我是上海临港凯悦酒店的Spring，今晚得请您帮忙。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "明亮",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气礼貌恳切。",
+  "emotion": [
+   "礼貌",
+   "温和",
+   "恳切"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [
+   {
+    "word": "Spring",
+    "sounded_like": "斯普林",
+    "natural": true
+   }
+  ],
+  "error": null
+ },
+ {
+  "id": "o02",
+  "role": "spring",
+  "say": "Happy 在八零八房不见了。门锁得好好的，香肠一口没动。",
+  "heard": "Happy在八零八房不见了，门锁得好好的，香肠一口没动。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气略带担忧和疑惑。",
+  "emotion": [
+   "担忧",
+   "疑惑"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [
+   {
+    "word": "Happy",
+    "sounded_like": "嗨皮",
+    "natural": true
+   }
+  ],
+  "error": null
+ },
+ {
+  "id": "o03",
+  "role": "narr",
+  "say": "贪吃鬼没碰香肠？你觉得不对劲。",
+  "heard": "贪吃鬼没碰香肠，你觉得不对劲。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，略带疑惑。",
+  "emotion": [
+   "平静",
+   "疑惑",
+   "试探"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "p01",
+  "role": "spring",
+  "say": "断讯前，镜头只连过您的手机。回放发您了。",
+  "heard": "断讯前，镜头只连过您的手机，回放发您了。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清晰",
+   "柔和",
+   "沉稳"
+  ],
+  "pace": "medium",
+  "delivery": "语气冷静专业，平稳交代情况。",
+  "emotion": [
+   "冷静",
+   "专业",
+   "平稳"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "p02",
+  "role": "narr",
+  "say": "你丢出蓝球。它黑豆眼滴溜一转，紧盯不放。",
+  "heard": "你丢出篮球，它黑豆眼滴溜一转，紧盯不放。",
+  "sim": 0.941,
+  "diff": [
+   [
+    "replace",
+    "蓝",
+    "篮"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "清亮",
+   "温和",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松生动，带有叙述感。",
+  "emotion": [
+   "轻松",
+   "生动",
+   "专注"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "p03",
+  "role": "narr",
+  "say": "你递出饼干。它抬起右前爪，乖乖跟你握手。",
+  "heard": "你递出饼干，他抬起右前爪，乖乖跟你握手。",
+  "sim": 0.941,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "温润",
+   "清晰",
+   "沉稳"
+  ],
+  "pace": "medium",
+  "delivery": "语气平和温柔，带有自然的叙述感。",
+  "emotion": [
+   "平和",
+   "温柔",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "p04",
+  "role": "narr",
+  "say": "你叫了它一声。它歪着头，直盯镜头后面。",
+  "heard": "你叫了她一声，她歪着头，直盯镜头后面。",
+  "sim": 0.875,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "她"
+   ],
+   [
+    "replace",
+    "它",
+    "她"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平静沉稳，带有轻微的悬疑叙述感。",
+  "emotion": [
+   "平静",
+   "沉稳",
+   "悬疑"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "p05",
+  "role": "narr",
+  "say": "门外滚轮一响，镜头就被撞歪，彻底黑屏。",
+  "heard": "门外滚轮一响，镜头就被撞歪，彻底黑屏。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   30,
+   40
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "厚实"
+  ],
+  "pace": "medium",
+  "delivery": "带有叙事感和轻微紧张感的陈述语气。",
+  "emotion": [
+   "紧张",
+   "严肃",
+   "叙事"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a01",
+  "role": "spring",
+  "say": "屋里切了夜灯。巡检手电给您，您最懂它。",
+  "heard": "屋里切了夜灯，巡检手电给您，您最懂它。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清晰",
+   "温和",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气柔和恭敬，略带体贴。",
+  "emotion": [
+   "温和",
+   "恭敬",
+   "体贴"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a02",
+  "role": "spring",
+  "say": "电子锁我刚复核过，没坏。所以我才头大呢。",
+  "heard": "电子锁我刚复核过，没坏，所以我才头大呢。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清晰",
+   "干练",
+   "略沉"
+  ],
+  "pace": "medium",
+  "delivery": "语气无奈，略带烦恼。",
+  "emotion": [
+   "无奈",
+   "烦恼",
+   "困惑"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a03",
+  "role": "spring",
+  "say": "可不是嘛。这么爱闹的小家伙，居然一声没吭。",
+  "heard": "可不是嘛，这么爱闹的小家伙，居然一声没吭。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "温柔",
+   "清亮",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气柔和，略带惊讶与宠溺。",
+  "emotion": [
+   "惊讶",
+   "宠溺",
+   "温和"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a04",
+  "role": "narr",
+  "say": "你照亮灰色扶手椅。团着条白毛巾，暗处像睡着的它。",
+  "heard": "你照亮灰色扶手椅，团着条白毛巾，暗处像睡着的他。",
+  "sim": 0.952,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "磁性",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气舒缓柔和，带有淡淡的叙事感。",
+  "emotion": [
+   "平静",
+   "温柔",
+   "舒缓"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a05",
+  "role": "narr",
+  "say": "你照到门边。它最爱的蓝球掉在这儿，沾了团杏子果酱。",
+  "heard": "你照到门边，他最爱的篮球掉在这，沾了团杏子果酱。",
+  "sim": 0.884,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ],
+   [
+    "replace",
+    "蓝",
+    "篮"
+   ],
+   [
+    "delete",
+    "儿",
+    ""
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "温和",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，带有讲故事的叙述感。",
+  "emotion": [
+   "平静",
+   "叙述",
+   "温和"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a06",
+  "role": "narr",
+  "say": "酥园纸袋没拆，香肠好好的。门锁小票停在八点四十五。",
+  "heard": "溯源纸袋没拆，香肠好好的，门锁小票停在八点四十五。",
+  "sim": 0.909,
+  "diff": [
+   [
+    "replace",
+    "酥园",
+    "溯源"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "厚实"
+  ],
+  "pace": "medium",
+  "delivery": "语气冷静客观，平铺直叙。",
+  "emotion": [
+   "冷静",
+   "客观",
+   "克制"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a07",
+  "role": "spring",
+  "say": "门锁记录很清楚。八点四十五送完点心，门就没再开过。",
+  "heard": "门锁记录很清楚，八点四十五送完点心，门就没再开过。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   25,
+   32
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "沉稳",
+   "干练"
+  ],
+  "pace": "medium",
+  "delivery": "冷静陈述事实，语气肯定。",
+  "emotion": [
+   "冷静",
+   "客观",
+   "肯定"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a08",
+  "role": "zhou",
+  "say": "屋里是黑，可我看得真真的，它就缩在椅子上睡觉。",
+  "heard": "屋里是黑，可我看得真真的，他就缩在椅子上睡觉。",
+  "sim": 0.95,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   40,
+   55
+  ],
+  "age_expect": "偏老男性 约48到62岁",
+  "timbre": [
+   "浑厚",
+   "沙哑",
+   "粗犷"
+  ],
+  "pace": "medium",
+  "delivery": "语气肯定且略带急切，像在陈述事实。",
+  "emotion": [
+   "肯定",
+   "急切",
+   "陈述"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a09",
+  "role": "mo",
+  "say": "八点五十五，二楼廊吧外一阵小爪子哒哒响，像团白毛飘过去。",
+  "heard": "八点五十五，二楼廊吧外一阵小爪子哒哒响，像团白毛飘过去。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "青年男性 约20到30岁",
+  "timbre": [
+   "温和",
+   "清亮",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，带有轻松的叙述感。",
+  "emotion": [
+   "平静",
+   "轻松",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a10",
+  "role": "narr",
+  "say": "你戳破了这个乌龙。对讲里安静了两秒。",
+  "heard": "你戳破了这个乌龙，对讲里安静了两秒。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "清亮",
+   "平稳",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "平静叙述，略带故事感。",
+  "emotion": [
+   "平静",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a11",
+  "role": "zhou",
+  "say": "嗐，是条毛巾！怪不得出门时脚边钻过一阵风，还蹭掉了我一点果酱。",
+  "heard": "嗨，是条毛巾，怪不得出门时，脚边钻过一阵风，还蹭掉了我一点果酱。",
+  "sim": 0.963,
+  "diff": [
+   [
+    "replace",
+    "嗐",
+    "嗨"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   40,
+   55
+  ],
+  "age_expect": "偏老男性 约48到62岁",
+  "timbre": [
+   "粗犷",
+   "沙哑",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "恍然大悟且带点调侃。",
+  "emotion": [
+   "恍然大悟",
+   "轻松",
+   "幽默"
+  ],
+  "tone_note": "一拍大腿，恍然大悟，有点不好意思",
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "a12",
+  "role": "spring",
+  "say": "还是您眼尖。它撞歪镜头切了夜灯，趁开门溜了，连球都没叼。",
+  "heard": "还是你眼尖，他撞歪镜头切了夜灯，趁开门溜了，连球都没叼。",
+  "sim": 0.917,
+  "diff": [
+   [
+    "replace",
+    "您",
+    "你"
+   ],
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   28
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "柔和",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气自然平缓，略带一丝调侃。",
+  "emotion": [
+   "自然",
+   "平缓",
+   "调侃"
+  ],
+  "tone_note": "松一口气，带着佩服",
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b01",
+  "role": "mo",
+  "say": "金大牙叔叔，廊吧切好了。天窗下，它留了点东西。",
+  "heard": "金大牙叔叔，郎巴切好了，天窗下他留了点东西。",
+  "sim": 0.842,
+  "diff": [
+   [
+    "replace",
+    "廊吧",
+    "郎巴"
+   ],
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   18,
+   25
+  ],
+  "age_expect": "青年男性 约20到30岁",
+  "timbre": [
+   "清亮",
+   "干净",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气平缓，带有告知口吻。",
+  "emotion": [
+   "平静",
+   "自然",
+   "告知"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b02",
+  "role": "narr",
+  "say": "隔壁焰牛排馆的焦香，隔着屏幕都快飘出来了。",
+  "heard": "隔壁宴牛排馆的焦香，隔着屏幕都快飘出来了。",
+  "sim": 0.947,
+  "diff": [
+   [
+    "replace",
+    "焰",
+    "宴"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "醇厚",
+   "清晰",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松自然，略带赞叹。",
+  "emotion": [
+   "轻松",
+   "赞叹",
+   "愉悦"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b03",
+  "role": "narr",
+  "say": "你擦开水雾。湿鼻印旁按着右爪印，那是它见到熟人的握手。",
+  "heard": "你擦开水雾，湿鼻印旁按着右爪印，那是他见到熟人的握手。",
+  "sim": 0.958,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   28,
+   38
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "醇厚",
+   "温和",
+   "低沉"
+  ],
+  "pace": "medium",
+  "delivery": "温和舒缓，带有叙述感。",
+  "emotion": [
+   "温和",
+   "平静",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 6,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b04",
+  "role": "narr",
+  "say": "隔壁要来的干式熟成牛排粒，一口没动。它居然忍住了。",
+  "heard": "隔壁要来的干式熟成牛排粒，一口没动，他居然忍住了。",
+  "sim": 0.955,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   30,
+   40
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气略带惊讶与调侃。",
+  "emotion": [
+   "惊讶",
+   "调侃",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b05",
+  "role": "narr",
+  "say": "酥园的便签：八点五十，闻过香肠没停，进了电梯。旁边还有半块饼干。",
+  "heard": "苏圆的便签，八点五十，闻过香肠没停，进了电梯，旁边还有半块饼干。",
+  "sim": 0.926,
+  "diff": [
+   [
+    "replace",
+    "酥园",
+    "苏圆"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "醇厚"
+  ],
+  "pace": "medium",
+  "delivery": "平静客观地叙述，略带播音感。",
+  "emotion": [
+   "平静",
+   "客观",
+   "叙述"
+  ],
+  "tone_note": null,
+  "natural": 6,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b06",
+  "role": "mo",
+  "say": "香肠不碰，牛排不吃。小馋狗今晚到底图什么？",
+  "heard": "香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "青年男性 约20到30岁",
+  "timbre": [
+   "清亮",
+   "饱满",
+   "年轻"
+  ],
+  "pace": "medium",
+  "delivery": "语气好奇，带有一点调侃。",
+  "emotion": [
+   "好奇",
+   "疑惑",
+   "调侃"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b07",
+  "role": "narr",
+  "say": "它躲开了满楼好吃的。路线连上，你隐约懂了。",
+  "heard": "他躲开了满楼好吃的，路线连上，你隐约懂了。",
+  "sim": 0.944,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，带有悬疑旁白感。",
+  "emotion": [
+   "沉稳",
+   "神秘",
+   "悬疑"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b08",
+  "role": "mo",
+  "say": "不像。它连饼干都丢了半块。它找的，是刚才叫它的人。",
+  "heard": "不像，他连饼干都丢了半块，他找的是刚才叫他的人。",
+  "sim": 0.857,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ],
+   [
+    "replace",
+    "它",
+    "他"
+   ],
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   20,
+   30
+  ],
+  "age_expect": "青年男性 约20到30岁",
+  "timbre": [
+   "清澈",
+   "年轻",
+   "平稳"
+  ],
+  "pace": "medium",
+  "delivery": "语气平静客观，略带分析感。",
+  "emotion": [
+   "平静",
+   "客观",
+   "理性"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b09",
+  "role": "mo",
+  "say": "破案了！它听见您的声音，以为您已经到楼下了。",
+  "heard": "破案了，他听见您的声音，以为您已经到楼下了。",
+  "sim": 0.947,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "青年男性 约20到30岁",
+  "timbre": [
+   "清亮",
+   "饱满",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松自然，带有恍然大悟的口吻。",
+  "emotion": [
+   "恍然大悟",
+   "轻松",
+   "自然"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "b10",
+  "role": "narr",
+  "say": "原来都是你。那一声呼唤，让它一层一层找遍了酒店。",
+  "heard": "原来都是你，那一声呼唤，让他一层一层找遍了酒店。",
+  "sim": 0.952,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "磁性",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "语气深沉，略带感慨，具有叙事感。",
+  "emotion": [
+   "深沉",
+   "感慨",
+   "叙事"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f01",
+  "role": "spring",
+  "say": "找到了！一楼大堂吧，绿植墙边！画面切给您。",
+  "heard": "找到了，一楼大堂吧，绿植墙边，画面切给您。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   23,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "干练",
+   "明亮"
+  ],
+  "pace": "medium",
+  "delivery": "语气干练，带有发现目标时的紧迫感。",
+  "emotion": [
+   "干练",
+   "紧迫",
+   "专注"
+  ],
+  "tone_note": "又惊又喜，压着声音，语速偏快",
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f02",
+  "role": "narr",
+  "say": "它坐在圆坐垫上。一见镜头，尾巴马上扫起来。",
+  "heard": "它坐在圆坐垫上，一见镜头，尾巴马上扫起来。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "温和",
+   "浑厚",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松，带有叙事感。",
+  "emotion": [
+   "轻松",
+   "愉悦",
+   "平缓"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f03",
+  "role": "narr",
+  "say": "你点了一下屏幕。它抬起右前爪，贴向镜头。",
+  "heard": "你点了一下屏幕，他抬起右前爪贴向镜头。",
+  "sim": 0.941,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "温和",
+   "清亮",
+   "干净"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，带有轻微的叙事感。",
+  "emotion": [
+   "平静",
+   "温和",
+   "叙事"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f04",
+  "role": "narr",
+  "say": "可隔着屏幕，你递不过去一只真正的手。",
+  "heard": "可隔着屏幕，你递不过去一只真正的手。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，略带感慨与无奈。",
+  "emotion": [
+   "感慨",
+   "无奈",
+   "深沉"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f05",
+  "role": "spring",
+  "say": "哎，刚走近两步，它尾巴一甩，又溜进大堂深处了。",
+  "heard": "唉，刚走近两步，它尾巴一甩，又溜进大堂深处了。",
+  "sim": 0.947,
+  "diff": [
+   [
+    "replace",
+    "哎",
+    "唉"
+   ]
+  ],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   30
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清亮",
+   "柔和",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "开头的叹气很自然，整体语气略带无奈和轻微的惋惜，像是在轻声叙述一件小事。",
+  "emotion": [
+   "无奈",
+   "惋惜",
+   "轻柔"
+  ],
+  "tone_note": "有点无奈，带着笑意",
+  "natural": 8.5,
+  "clarity": 9,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f06",
+  "role": "narr",
+  "say": "坐垫上留着一圈压痕和几根白毛。旁边的台历卡写着十二月三十一号。",
+  "heard": "坐垫上留着一圈压痕和几根白毛，旁边的台历卡写着十二月三十一号。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   30,
+   40
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "平稳",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "平静沉稳的叙事口吻。",
+  "emotion": [
+   "平静",
+   "沉稳",
+   "叙事"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f07",
+  "role": "spring",
+  "say": "它把酒店当游乐场了。金大牙叔叔，这案子怎么结？",
+  "heard": "他把酒店当游乐场了，金大牙叔叔，这案子怎么结？",
+  "sim": 0.95,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   28
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "明亮",
+   "自然"
+  ],
+  "pace": "medium",
+  "delivery": "语气略带无奈和疑惑，自然地向对方询问。",
+  "emotion": [
+   "无奈",
+   "疑惑",
+   "自然"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f08",
+  "role": "spring",
+  "say": "放心，它安全得很。就是只肯等熟人来接手。",
+  "heard": "放心，他安全得很，就是只肯等熟人来接手。",
+  "sim": 0.941,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   24,
+   32
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "沉稳",
+   "清亮",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳从容，带有安抚意味。",
+  "emotion": [
+   "沉稳",
+   "安抚",
+   "笃定"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f09",
+  "role": "spring",
+  "say": "那太好了。它等了一整晚，就差您推门叫一声。",
+  "heard": "那太好了，她等了一整晚，就差您推门叫一声。",
+  "sim": 0.944,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "她"
+   ]
+  ],
+  "gender": "female",
+  "gender_ok": true,
+  "age": [
+   22,
+   28
+  ],
+  "age_expect": "成熟女性 约32到45岁",
+  "timbre": [
+   "清脆",
+   "温和",
+   "甜美"
+  ],
+  "pace": "medium",
+  "delivery": "语气欣慰温和。",
+  "emotion": [
+   "欣慰",
+   "开心",
+   "温和"
+  ],
+  "tone_note": "高兴",
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f10",
+  "role": "narr",
+  "say": "案子破了一半，线上解不开另一半。",
+  "heard": "案子破了一半，线上解不开另一半。",
+  "sim": 1.0,
+  "diff": [],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   30,
+   40
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "浑厚"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳严肃。",
+  "emotion": [
+   "沉稳",
+   "严肃",
+   "悬疑"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f11",
+  "role": "narr",
+  "say": "剩下的谜底，得你亲自走进去，叫它一声名字。",
+  "heard": "剩下的谜底，得你亲自走进去，叫他一声名字。",
+  "sim": 0.944,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "低沉",
+   "磁性",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，略带神秘感。",
+  "emotion": [
+   "沉稳",
+   "神秘",
+   "引导"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ },
+ {
+  "id": "f12",
+  "role": "narr",
+  "say": "不急。它正玩得开心，邀请一直为你留着。",
+  "heard": "不急，他正玩得开心，邀请一直为你留着。",
+  "sim": 0.938,
+  "diff": [
+   [
+    "replace",
+    "它",
+    "他"
+   ]
+  ],
+  "gender": "male",
+  "gender_ok": true,
+  "age": [
+   25,
+   35
+  ],
+  "age_expect": "低沉男声旁白",
+  "timbre": [
+   "温和",
+   "清亮",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气温和从容，带着友善。",
+  "emotion": [
+   "温和",
+   "从容",
+   "友善"
+  ],
+  "tone_note": null,
+  "natural": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped": [
+   false,
+   false
+  ],
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "english": [],
+  "error": null
+ }
+]

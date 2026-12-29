@@ -1,0 +1,43 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "instruments": [
+   "钢琴",
+   "弦乐",
+   "竖琴"
+  ],
+  "tempo_bpm": 76,
+  "key_mode": "minor",
+  "mood": [
+   "温暖",
+   "感伤",
+   "宁静",
+   "怀旧",
+   "梦幻"
+  ],
+  "genre": "以钢琴与弦乐为主的抒情治愈系管弦配乐",
+  "sudden_loud": [],
+  "dynamics": "varies",
+  "horror": "no",
+  "under_dialogue": 8,
+  "fit": 3,
+  "fit_reason": "虽然曲风温暖且不恐怖，但整体过于抒情忧伤，缺乏侦探解谜游戏所需的俏皮感、好奇心与查案悬疑氛围。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2323,
+   "candidatesTokenCount": 175,
+   "totalTokenCount": 3462,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 175
+    }
+   ],
+   "thoughtsTokenCount": 964
+  },
+  "finish": "STOP",
+  "seconds": 16.0
+ }
+}

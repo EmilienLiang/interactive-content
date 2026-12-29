@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "贪吃鬼没碰香肠，你觉得不对劲。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "温和"
+  ],
+  "pace": "medium",
+  "delivery": "语气平稳，略带疑惑。",
+  "emotion_tags": [
+   "平静",
+   "疑惑",
+   "试探"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 4
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 807,
+   "candidatesTokenCount": 172,
+   "totalTokenCount": 1356,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 172
+    }
+   ],
+   "thoughtsTokenCount": 377
+  },
+  "finish": "STOP",
+  "seconds": 13.1
+ }
+}

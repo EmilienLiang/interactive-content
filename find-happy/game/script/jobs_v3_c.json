@@ -1,0 +1,32 @@
+[
+ {
+  "id": "s3c",
+  "out": "assets_src/plates/s3_bar_v3c",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/plates/s3_bar_v3_comp_ref.jpg"
+  ],
+  "prompt": "Edit the reference photo and keep it exactly the same everywhere except two spots: same camera, framing, skylight, bar counter, bar stools, bottle shelves, lighting, colours and film grain; the small monitor on the side table at lower left stays exactly as it is. Change 1: remove the small white porcelain dish with the two steak cubes from the near right corner of the dark polished bar top, and restore a clean, empty, polished stone bar top there with its natural reflections. Change 2: put that same small white porcelain dish with two tiny neat cubes of seared aged steak, untouched, on the dark herringbone wood floor in front of the bar, at a small dog's height, just beside the base ring of the nearest bar stool in the lower centre of the frame, fully visible and not cut by any edge, well above the bottom edge of the image, softly lit by the warm amber glow of the bar base so it is easy to notice. Keep the dish small and realistic in scale. Do not add, move or remove anything else."
+ },
+ {
+  "id": "p5c",
+  "out": "assets_src/props/p5_steak_floor_v3",
+  "ar": "1:1",
+  "size": "1K",
+  "refs": [
+   "assets_src/props/p5_steak.jpg"
+  ],
+  "prompt": "Use the reference photo for the dish, the steak and the lighting style. Create a NEW square photorealistic close-up food-evidence photo, low camera close to the floor: the same small delicate white porcelain dish holding two tiny neat cubes of seared dry-aged steak, plain, glistening, perfectly intact and untouched, no bite marks, now sitting on a dark herringbone wood floor of a hotel cocktail bar. Behind it, softly out of focus: the warm amber-lit wooden base of the bar with a brass foot rail and the dark metal legs and base ring of a bar stool. Warm amber light from the side, deep blue-brown shadows, cinematic, shallow depth of field. No people, no animals, no text, no logos, no watermark."
+ },
+ {
+  "id": "s3c2",
+  "out": "assets_src/plates/s3_bar_v3c2",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/plates/s3_bar_v3_comp_ref.jpg"
+  ],
+  "prompt": "Edit the reference photo and keep it exactly the same everywhere except two spots: same camera, framing, skylight, bar counter, bar stools, bottle shelves, lighting, colours and film grain; the small monitor on the side table at lower left stays exactly as it is. Change 1: remove the small white porcelain dish with the two steak cubes from the near right corner of the dark polished bar top, and restore a clean, empty, polished stone bar top there with its natural reflections. Change 2: put that same small white porcelain dish with two tiny neat cubes of seared aged steak, untouched, on the dark herringbone wood floor directly underneath the seat of the nearest (front) bar stool, between its dark metal legs, inside the area enclosed by its round foot ring, so in the image the dish appears clearly ABOVE the bottom of that stool's base ring and well away from the bottom edge of the image, fully visible between the legs and not hidden by them, softly lit by the warm amber glow of the bar base so it is easy to notice. Keep the dish small and realistic in scale. Do not add, move or remove anything else."
+ }
+]

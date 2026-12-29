@@ -1,0 +1,33 @@
+{
+ "result": {
+  "transcript": "查过了，今晚这扇门只在八点四十五开过一次，是李冰原上来送外卖。",
+  "gender": "female",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "清脆",
+   "干练",
+   "沉稳"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": [],
+  "time_reading": "八点四十五"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 524,
+   "candidatesTokenCount": 118,
+   "totalTokenCount": 1225,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 118
+    }
+   ],
+   "thoughtsTokenCount": 583
+  },
+  "finish": "STOP",
+  "seconds": 8.7
+ }
+}

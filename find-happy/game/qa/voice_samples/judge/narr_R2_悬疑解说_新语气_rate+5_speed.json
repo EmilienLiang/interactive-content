@@ -1,0 +1,28 @@
+{
+ "result": {
+  "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，它抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫它一声名字。",
+  "pace": "medium",
+  "rushed": "no",
+  "artefacts": [],
+  "misread": [],
+  "de_reading": "děi",
+  "de_evidence": "实际读的是带三声变调的 děi 音，表示“需要、必须”的意思。",
+  "zhua_reading": "zhuǎ"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 765,
+   "candidatesTokenCount": 141,
+   "totalTokenCount": 1189,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 141
+    }
+   ],
+   "thoughtsTokenCount": 283
+  },
+  "finish": "STOP",
+  "seconds": 10.3
+ }
+}

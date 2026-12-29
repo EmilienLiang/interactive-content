@@ -1,0 +1,230 @@
+{
+ "spring_1_知性女声": {
+  "ok": true,
+  "dur": 7.36,
+  "chars": 33,
+  "cps": 4.48,
+  "f0_median": 230.8,
+  "f0_p10_p90": [
+   175.9,
+   295.6
+  ],
+  "voiced_frac": 0.63
+ },
+ "spring_2_成熟姐姐": {
+  "ok": true,
+  "dur": 9.61,
+  "chars": 33,
+  "cps": 3.43,
+  "f0_median": 204.2,
+  "f0_p10_p90": [
+   170.1,
+   264.5
+  ],
+  "voiced_frac": 0.54
+ },
+ "spring_3_知性温婉": {
+  "ok": true,
+  "dur": 9.31,
+  "chars": 33,
+  "cps": 3.55,
+  "f0_median": 215.4,
+  "f0_p10_p90": [
+   153.4,
+   281.8
+  ],
+  "voiced_frac": 0.46
+ },
+ "spring_4_成熟温柔": {
+  "ok": true,
+  "dur": 9.67,
+  "chars": 33,
+  "cps": 3.41,
+  "f0_median": 204.3,
+  "f0_p10_p90": [
+   171.3,
+   249.0
+  ],
+  "voiced_frac": 0.47
+ },
+ "spring_5_高冷御姐": {
+  "ok": true,
+  "dur": 8.96,
+  "chars": 33,
+  "cps": 3.68,
+  "f0_median": 207.9,
+  "f0_p10_p90": [
+   141.4,
+   277.5
+  ],
+  "voiced_frac": 0.46
+ },
+ "spring_6_开朗姐姐": {
+  "ok": true,
+  "dur": 8.17,
+  "chars": 33,
+  "cps": 4.04,
+  "f0_median": 253.8,
+  "f0_p10_p90": [
+   177.4,
+   352.1
+  ],
+  "voiced_frac": 0.54
+ },
+ "zhou_1_胡子叔叔": {
+  "ok": true,
+  "dur": 14.35,
+  "chars": 47,
+  "cps": 3.27,
+  "f0_median": 104.7,
+  "f0_p10_p90": [
+   88.0,
+   187.2
+  ],
+  "voiced_frac": 0.27
+ },
+ "zhou_2_幽默叔叔": {
+  "ok": true,
+  "dur": 10.45,
+  "chars": 47,
+  "cps": 4.5,
+  "f0_median": 157.3,
+  "f0_p10_p90": [
+   114.1,
+   229.5
+  ],
+  "voiced_frac": 0.46
+ },
+ "zhou_3_渊博小叔": {
+  "ok": true,
+  "dur": 10.58,
+  "chars": 47,
+  "cps": 4.44,
+  "f0_median": 113.7,
+  "f0_p10_p90": [
+   87.1,
+   141.7
+  ],
+  "voiced_frac": 0.26
+ },
+ "zhou_4_霸气青叔": {
+  "ok": true,
+  "dur": 12.02,
+  "chars": 47,
+  "cps": 3.91,
+  "f0_median": 140.6,
+  "f0_p10_p90": [
+   104.3,
+   192.2
+  ],
+  "voiced_frac": 0.39
+ },
+ "zhou_5_幽默大爷": {
+  "ok": true,
+  "dur": 13.7,
+  "chars": 47,
+  "cps": 3.43,
+  "f0_median": 168.3,
+  "f0_p10_p90": [
+   136.1,
+   205.4
+  ],
+  "voiced_frac": 0.59
+ },
+ "zhou_6_憨厚敦实": {
+  "ok": true,
+  "dur": 11.26,
+  "chars": 47,
+  "cps": 4.17,
+  "f0_median": 278.8,
+  "f0_p10_p90": [
+   210.3,
+   384.7
+  ],
+  "voiced_frac": 0.53
+ },
+ "mo_1_清爽男大": {
+  "ok": true,
+  "dur": 7.87,
+  "chars": 32,
+  "cps": 4.07,
+  "f0_median": 156.7,
+  "f0_p10_p90": [
+   117.7,
+   210.3
+  ],
+  "voiced_frac": 0.38
+ },
+ "mo_2_阳光青年": {
+  "ok": true,
+  "dur": 6.85,
+  "chars": 32,
+  "cps": 4.67,
+  "f0_median": 195.5,
+  "f0_p10_p90": [
+   129.2,
+   272.6
+  ],
+  "voiced_frac": 0.48
+ },
+ "mo_3_反卷青年": {
+  "ok": true,
+  "dur": 7.93,
+  "chars": 32,
+  "cps": 4.03,
+  "f0_median": 142.0,
+  "f0_p10_p90": [
+   111.6,
+   199.4
+  ],
+  "voiced_frac": 0.52
+ },
+ "mo_4_温柔小哥": {
+  "ok": true,
+  "dur": 10.32,
+  "chars": 32,
+  "cps": 3.1,
+  "f0_median": 191.7,
+  "f0_p10_p90": [
+   118.2,
+   260.3
+  ],
+  "voiced_frac": 0.42
+ },
+ "mo_5_机灵小伙": {
+  "ok": true,
+  "dur": 10.23,
+  "chars": 32,
+  "cps": 3.13,
+  "f0_median": 148.5,
+  "f0_p10_p90": [
+   108.2,
+   219.9
+  ],
+  "voiced_frac": 0.32
+ },
+ "mo_6_洒脱青年": {
+  "ok": true,
+  "dur": 9.08,
+  "chars": 32,
+  "cps": 3.52,
+  "f0_median": 176.2,
+  "f0_p10_p90": [
+   122.3,
+   210.2
+  ],
+  "voiced_frac": 0.45
+ },
+ "narr_ref_悬疑解说": {
+  "ok": true,
+  "dur": 10.55,
+  "chars": 32,
+  "cps": 3.03,
+  "f0_median": 143.8,
+  "f0_p10_p90": [
+   102.4,
+   197.6
+  ],
+  "voiced_frac": 0.34
+ }
+}

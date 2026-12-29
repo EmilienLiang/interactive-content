@@ -1,0 +1,368 @@
+{
+  "out": [
+    {
+      "vp": "360x640",
+      "name": "start",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "call",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply1-ask",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply1-reply",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply2-ask",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply2-reply",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply3-ask",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "reply3-reply",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "replay-frozen",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "narr-n01",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "sys-call",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "sys-end",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "lobby-zoom",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "testimony-bell",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "testimony-mo",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "b01-call",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz1",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz1-wrong-spring",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz1-wrong-mo",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz1-ok",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz2",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz2-hint1",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz2-hint2",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "pz2-ok",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "invite",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "decline-line",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "decline-prompt",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "invite-again",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "final",
+      "bad": []
+    },
+    {
+      "vp": "360x640",
+      "name": "notebook",
+      "bad": [],
+      "entries": 7
+    },
+    {
+      "vp": "390x844",
+      "name": "start",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "call",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply1-ask",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply1-reply",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply2-ask",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply2-reply",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply3-ask",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "reply3-reply",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "replay-frozen",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "narr-n01",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "sys-call",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "sys-end",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "lobby-zoom",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "testimony-bell",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "testimony-mo",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "b01-call",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz1",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz1-wrong-spring",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz1-wrong-mo",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz1-ok",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz2",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz2-hint1",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz2-hint2",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "pz2-ok",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "invite",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "decline-line",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "decline-prompt",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "invite-again",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "final",
+      "bad": []
+    },
+    {
+      "vp": "390x844",
+      "name": "notebook",
+      "bad": [],
+      "entries": 7
+    }
+  ],
+  "shots": [
+    ".playwright-mcp/v3L-360x640-start.jpg",
+    ".playwright-mcp/v3L-360x640-call.jpg",
+    ".playwright-mcp/v3L-360x640-reply1-ask.jpg",
+    ".playwright-mcp/v3L-360x640-reply1-reply.jpg",
+    ".playwright-mcp/v3L-360x640-reply2-ask.jpg",
+    ".playwright-mcp/v3L-360x640-reply2-reply.jpg",
+    ".playwright-mcp/v3L-360x640-reply3-ask.jpg",
+    ".playwright-mcp/v3L-360x640-reply3-reply.jpg",
+    ".playwright-mcp/v3L-360x640-replay-frozen.jpg",
+    ".playwright-mcp/v3L-360x640-narr-n01.jpg",
+    ".playwright-mcp/v3L-360x640-sys-call.jpg",
+    ".playwright-mcp/v3L-360x640-sys-end.jpg",
+    ".playwright-mcp/v3L-360x640-lobby-zoom.jpg",
+    ".playwright-mcp/v3L-360x640-testimony-bell.jpg",
+    ".playwright-mcp/v3L-360x640-testimony-mo.jpg",
+    ".playwright-mcp/v3L-360x640-b01-call.jpg",
+    ".playwright-mcp/v3L-360x640-pz1.jpg",
+    ".playwright-mcp/v3L-360x640-pz1-wrong-spring.jpg",
+    ".playwright-mcp/v3L-360x640-pz1-wrong-mo.jpg",
+    ".playwright-mcp/v3L-360x640-pz1-ok.jpg",
+    ".playwright-mcp/v3L-360x640-pz2.jpg",
+    ".playwright-mcp/v3L-360x640-pz2-hint1.jpg",
+    ".playwright-mcp/v3L-360x640-pz2-hint2.jpg",
+    ".playwright-mcp/v3L-360x640-pz2-ok.jpg",
+    ".playwright-mcp/v3L-360x640-invite.jpg",
+    ".playwright-mcp/v3L-360x640-decline-line.jpg",
+    ".playwright-mcp/v3L-360x640-decline-prompt.jpg",
+    ".playwright-mcp/v3L-360x640-invite-again.jpg",
+    ".playwright-mcp/v3L-360x640-final.jpg",
+    ".playwright-mcp/v3L-360x640-notebook.jpg",
+    ".playwright-mcp/v3L-390x844-start.jpg",
+    ".playwright-mcp/v3L-390x844-call.jpg",
+    ".playwright-mcp/v3L-390x844-reply1-ask.jpg",
+    ".playwright-mcp/v3L-390x844-reply1-reply.jpg",
+    ".playwright-mcp/v3L-390x844-reply2-ask.jpg",
+    ".playwright-mcp/v3L-390x844-reply2-reply.jpg",
+    ".playwright-mcp/v3L-390x844-reply3-ask.jpg",
+    ".playwright-mcp/v3L-390x844-reply3-reply.jpg",
+    ".playwright-mcp/v3L-390x844-replay-frozen.jpg",
+    ".playwright-mcp/v3L-390x844-narr-n01.jpg",
+    ".playwright-mcp/v3L-390x844-sys-call.jpg",
+    ".playwright-mcp/v3L-390x844-sys-end.jpg",
+    ".playwright-mcp/v3L-390x844-lobby-zoom.jpg",
+    ".playwright-mcp/v3L-390x844-testimony-bell.jpg",
+    ".playwright-mcp/v3L-390x844-testimony-mo.jpg",
+    ".playwright-mcp/v3L-390x844-b01-call.jpg",
+    ".playwright-mcp/v3L-390x844-pz1.jpg",
+    ".playwright-mcp/v3L-390x844-pz1-wrong-spring.jpg",
+    ".playwright-mcp/v3L-390x844-pz1-wrong-mo.jpg",
+    ".playwright-mcp/v3L-390x844-pz1-ok.jpg",
+    ".playwright-mcp/v3L-390x844-pz2.jpg",
+    ".playwright-mcp/v3L-390x844-pz2-hint1.jpg",
+    ".playwright-mcp/v3L-390x844-pz2-hint2.jpg",
+    ".playwright-mcp/v3L-390x844-pz2-ok.jpg",
+    ".playwright-mcp/v3L-390x844-invite.jpg",
+    ".playwright-mcp/v3L-390x844-decline-line.jpg",
+    ".playwright-mcp/v3L-390x844-decline-prompt.jpg",
+    ".playwright-mcp/v3L-390x844-invite-again.jpg",
+    ".playwright-mcp/v3L-390x844-final.jpg",
+    ".playwright-mcp/v3L-390x844-notebook.jpg"
+  ]
+}

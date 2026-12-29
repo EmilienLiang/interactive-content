@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "金大牙先生，一楼大堂的摄像头刚刚拍到他了，我马上把画面发给您。",
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清脆",
+   "明亮",
+   "干练"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 467,
+   "candidatesTokenCount": 97,
+   "totalTokenCount": 943,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 97
+    }
+   ],
+   "thoughtsTokenCount": 379
+  },
+  "finish": "STOP",
+  "seconds": 8.9
+ }
+}

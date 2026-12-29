@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "找到了，一楼大堂吧，绿植墙边，画面切给您。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 28,
+  "timbre": [
+   "清亮",
+   "干练",
+   "自然"
+  ],
+  "pace": "fast",
+  "delivery": "语气急促且专业。",
+  "emotion_tags": [
+   "急切",
+   "专业",
+   "认真"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 778,
+   "candidatesTokenCount": 150,
+   "totalTokenCount": 1567,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 150
+    }
+   ],
+   "thoughtsTokenCount": 639
+  },
+  "finish": "STOP",
+  "seconds": 13.9
+ }
+}

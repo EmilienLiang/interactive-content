@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "那太好了，她等了一整晚，就差您推门叫一声。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 28,
+  "timbre": [
+   "清脆",
+   "温和",
+   "甜美"
+  ],
+  "pace": "medium",
+  "delivery": "语气欣慰温和。",
+  "emotion_tags": [
+   "欣慰",
+   "开心",
+   "温和"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 805,
+   "candidatesTokenCount": 169,
+   "totalTokenCount": 1630,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 169
+    }
+   ],
+   "thoughtsTokenCount": 656
+  },
+  "finish": "STOP",
+  "seconds": 14.4
+ }
+}

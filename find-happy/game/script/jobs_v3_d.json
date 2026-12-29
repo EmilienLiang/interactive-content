@@ -1,0 +1,24 @@
+[
+ {
+  "id": "p6d",
+  "out": "assets_src/props/p6_cctv_v3d",
+  "ar": "1:1",
+  "size": "1K",
+  "refs": [
+   "assets_src/props/p6_cctv_v3.jpg",
+   "assets_src/happy/happy_ref_from_qa.jpg"
+  ],
+  "prompt": "Edit the first reference image, a hotel security camera still. Keep exactly the same high-angle wide-lens camera view, the same stair landing, staircase, wooden handrails, carpet and walls, the same grainy low-light CCTV look, and the overlay texts \"CAM 2F\" (top left) and \"20:56:14\" (top right) exactly as they are. Replace the small white dog with the dog from the second reference image (the same white Maltese), now seen from directly BEHIND: we see its back and the back of its head, standing at the top of the stairs and looking down the staircase, away from the camera. Its big soft ears hang DOWN beside its head, covered in long silky white fur, not pricked up. NO collar, no harness, nothing around its neck. Its coat is long, fluffy and silky exactly like in the second reference, hanging down over its legs, and its fluffy plume tail curls up over its back. Same small size and same position in the frame as the dog in the first image. Ignore the scan lines and the background of the second reference. No people, no other text, no logos, no watermark."
+ },
+ {
+  "id": "p6e",
+  "out": "assets_src/props/p6_cctv_v3e",
+  "ar": "1:1",
+  "size": "1K",
+  "refs": [
+   "assets_src/props/p6_cctv_v3d.jpg",
+   "assets_src/happy/happy_ref_from_qa.jpg"
+  ],
+  "prompt": "Edit the first reference image, a hotel security camera still, and keep everything exactly the same: the same camera view, stair landing, staircase, handrails, carpet, walls, grainy CCTV look, and the overlay texts \"CAM 2F\" and \"20:56:14\" exactly as they are, and the same small white dog in the same place and the same pose, seen from behind, looking down the stairs. Only change the dog's coat so that it matches the dog in the second reference image: a thick, long, silky, fluffy white Maltese coat that hangs down almost to the floor and hides most of its legs, so from behind it looks like a soft fluffy white puffball; long white fur on its drooping ears hanging down beside its head; a big fluffy plume tail curled over its back. Ears hang down, not pricked up. No collar, no harness, nothing around its neck. Ignore the scan lines and the background of the second reference. No people, no other text, no logos, no watermark."
+ }
+]

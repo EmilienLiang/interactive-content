@@ -1,0 +1,17 @@
+{
+ "name": "dark",
+ "task_id": 294864365,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 61.1,
+ "prompt": "Dark, quiet suspense underscore for a late night mystery investigation in an empty hotel. Very slow, around 60 BPM, sparse and minimal with long rests. Low sustained cello and double bass drones, a few soft muted piano notes, a distant low pulse like a slow heartbeat, faint high string harmonics holding the tension, a very soft ticking clock. Minor key with unresolved dissonance, restrained and patient, like someone quietly studying clues at night. No melody hooks, no groove, no bounce, no percussion except the soft pulse. Instrumental only, no vocals, no choir, no humming, no spoken words. Not horror, no jump scares, no big hits, no risers, no heavy drums. Steady, even dynamics from start to end so it can sit under spoken dialogue; loopable.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "dark_1.mp3",
+  "dark_2.mp3"
+ ],
+ "error": null
+}

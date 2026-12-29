@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "可隔着屏幕，你递不过去一只真正的手。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，略带感慨与无奈。",
+  "emotion_tags": [
+   "感慨",
+   "无奈",
+   "深沉"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 817,
+   "candidatesTokenCount": 176,
+   "totalTokenCount": 1299,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 176
+    }
+   ],
+   "thoughtsTokenCount": 306
+  },
+  "finish": "STOP",
+  "seconds": 16.9
+ }
+}

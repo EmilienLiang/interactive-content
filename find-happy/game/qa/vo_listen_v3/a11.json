@@ -1,0 +1,32 @@
+{
+ "result": {
+  "transcript": "哎呀，原来那是条毛巾，怪不得我关门的时候觉得脚边有东西蹭过去，还以为是风。",
+  "gender": "male",
+  "age_low": 45,
+  "age_high": 60,
+  "timbre": [
+   "浑厚",
+   "略带沙哑",
+   "洪亮"
+  ],
+  "pace": "medium",
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 568,
+   "candidatesTokenCount": 103,
+   "totalTokenCount": 1043,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 103
+    }
+   ],
+   "thoughtsTokenCount": 372
+  },
+  "finish": "STOP",
+  "seconds": 7.7
+ }
+}

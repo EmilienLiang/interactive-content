@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "剩下的谜底，得你亲自走进去，叫他一声名字。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "低沉",
+   "磁性",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气沉稳，略带神秘感。",
+  "emotion_tags": [
+   "沉稳",
+   "神秘",
+   "引导"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 6
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 844,
+   "candidatesTokenCount": 176,
+   "totalTokenCount": 1788,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 176
+    }
+   ],
+   "thoughtsTokenCount": 768
+  },
+  "finish": "STOP",
+  "seconds": 15.4
+ }
+}

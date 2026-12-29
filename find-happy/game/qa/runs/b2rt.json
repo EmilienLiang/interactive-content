@@ -1,0 +1,1586 @@
+{
+  "seconds": 313,
+  "final": true,
+  "clues": 7,
+  "problems": [],
+  "shots": [
+    ".playwright-mcp/b2rt-01-start.jpg",
+    ".playwright-mcp/b2rt-02-call.jpg",
+    ".playwright-mcp/b2rt-03-call-answered.jpg",
+    ".playwright-mcp/b2rt-04-witness.jpg",
+    ".playwright-mcp/b2rt-05-line-o01.jpg",
+    ".playwright-mcp/b2rt-06-witness.jpg",
+    ".playwright-mcp/b2rt-07-line-o02.jpg",
+    ".playwright-mcp/b2rt-08-witness.jpg",
+    ".playwright-mcp/b2rt-09-line-o03.jpg",
+    ".playwright-mcp/b2rt-10-card.jpg",
+    ".playwright-mcp/b2rt-11-scene-s1.jpg",
+    ".playwright-mcp/b2rt-12-line-p01.jpg",
+    ".playwright-mcp/b2rt-13-witness.jpg",
+    ".playwright-mcp/b2rt-14-prompt.jpg",
+    ".playwright-mcp/b2rt-15-after-tap.jpg",
+    ".playwright-mcp/b2rt-16-line-p02.jpg",
+    ".playwright-mcp/b2rt-17-prompt.jpg",
+    ".playwright-mcp/b2rt-18-after-swipe_up.jpg",
+    ".playwright-mcp/b2rt-19-line-p03.jpg",
+    ".playwright-mcp/b2rt-20-prompt.jpg",
+    ".playwright-mcp/b2rt-21-after-hold.jpg",
+    ".playwright-mcp/b2rt-22-line-p04.jpg",
+    ".playwright-mcp/b2rt-23-nosignal.jpg",
+    ".playwright-mcp/b2rt-24-line-p05.jpg",
+    ".playwright-mcp/b2rt-25-card.jpg",
+    ".playwright-mcp/b2rt-26-scene-s2.jpg",
+    ".playwright-mcp/b2rt-27-line-a01.jpg",
+    ".playwright-mcp/b2rt-28-witness.jpg",
+    ".playwright-mcp/b2rt-29-choice.jpg",
+    ".playwright-mcp/b2rt-30-witness.jpg",
+    ".playwright-mcp/b2rt-31-line-a03.jpg",
+    ".playwright-mcp/b2rt-32-witness.jpg",
+    ".playwright-mcp/b2rt-33-explore.jpg",
+    ".playwright-mcp/b2rt-34-hotspot-lit.jpg",
+    ".playwright-mcp/b2rt-35-line-a04.jpg",
+    ".playwright-mcp/b2rt-36-closeup.jpg",
+    ".playwright-mcp/b2rt-37-closeup.jpg",
+    ".playwright-mcp/b2rt-38-explore.jpg",
+    ".playwright-mcp/b2rt-39-hotspot-lit.jpg",
+    ".playwright-mcp/b2rt-40-line-a05.jpg",
+    ".playwright-mcp/b2rt-41-closeup.jpg",
+    ".playwright-mcp/b2rt-42-closeup.jpg",
+    ".playwright-mcp/b2rt-43-explore.jpg",
+    ".playwright-mcp/b2rt-44-hotspot-lit.jpg",
+    ".playwright-mcp/b2rt-45-line-a06.jpg",
+    ".playwright-mcp/b2rt-46-closeup.jpg",
+    ".playwright-mcp/b2rt-47-closeup.jpg",
+    ".playwright-mcp/b2rt-48-explore.jpg",
+    ".playwright-mcp/b2rt-49-witness.jpg",
+    ".playwright-mcp/b2rt-50-line-a07.jpg",
+    ".playwright-mcp/b2rt-51-witness.jpg",
+    ".playwright-mcp/b2rt-52-witness.jpg",
+    ".playwright-mcp/b2rt-53-line-a08.jpg",
+    ".playwright-mcp/b2rt-54-witness.jpg",
+    ".playwright-mcp/b2rt-55-witness.jpg",
+    ".playwright-mcp/b2rt-56-line-a09.jpg",
+    ".playwright-mcp/b2rt-57-witness.jpg",
+    ".playwright-mcp/b2rt-58-puzzle-pick.jpg",
+    ".playwright-mcp/b2rt-59-puzzle-ok.jpg",
+    ".playwright-mcp/b2rt-60-line-a10.jpg",
+    ".playwright-mcp/b2rt-61-witness.jpg",
+    ".playwright-mcp/b2rt-62-line-a11.jpg",
+    ".playwright-mcp/b2rt-63-witness.jpg",
+    ".playwright-mcp/b2rt-64-witness.jpg",
+    ".playwright-mcp/b2rt-65-line-a12.jpg",
+    ".playwright-mcp/b2rt-66-witness.jpg",
+    ".playwright-mcp/b2rt-67-card.jpg",
+    ".playwright-mcp/b2rt-68-scene-s3.jpg",
+    ".playwright-mcp/b2rt-69-witness.jpg",
+    ".playwright-mcp/b2rt-70-line-b01.jpg",
+    ".playwright-mcp/b2rt-71-witness.jpg",
+    ".playwright-mcp/b2rt-72-line-b02.jpg",
+    ".playwright-mcp/b2rt-73-scene-s3g.jpg",
+    ".playwright-mcp/b2rt-74-fog.jpg",
+    ".playwright-mcp/b2rt-75-fog-half.jpg",
+    ".playwright-mcp/b2rt-76-fog-clear.jpg",
+    ".playwright-mcp/b2rt-77-line-b03.jpg",
+    ".playwright-mcp/b2rt-78-scene-s3.jpg",
+    ".playwright-mcp/b2rt-79-explore.jpg",
+    ".playwright-mcp/b2rt-80-line-b04.jpg",
+    ".playwright-mcp/b2rt-81-closeup.jpg",
+    ".playwright-mcp/b2rt-82-closeup.jpg",
+    ".playwright-mcp/b2rt-83-explore.jpg",
+    ".playwright-mcp/b2rt-84-line-b05.jpg",
+    ".playwright-mcp/b2rt-85-closeup.jpg",
+    ".playwright-mcp/b2rt-86-closeup.jpg",
+    ".playwright-mcp/b2rt-87-explore.jpg",
+    ".playwright-mcp/b2rt-88-line-b06.jpg",
+    ".playwright-mcp/b2rt-89-witness.jpg",
+    ".playwright-mcp/b2rt-90-puzzle-order.jpg",
+    ".playwright-mcp/b2rt-91-puzzle-ok.jpg",
+    ".playwright-mcp/b2rt-92-line-b07.jpg",
+    ".playwright-mcp/b2rt-93-choice.jpg",
+    ".playwright-mcp/b2rt-94-witness.jpg",
+    ".playwright-mcp/b2rt-95-line-b09.jpg",
+    ".playwright-mcp/b2rt-96-witness.jpg",
+    ".playwright-mcp/b2rt-97-line-b10.jpg",
+    ".playwright-mcp/b2rt-98-call.jpg",
+    ".playwright-mcp/b2rt-99-call-answered.jpg",
+    ".playwright-mcp/b2rt-100-witness.jpg",
+    ".playwright-mcp/b2rt-101-line-f01.jpg",
+    ".playwright-mcp/b2rt-102-witness.jpg",
+    ".playwright-mcp/b2rt-103-card.jpg",
+    ".playwright-mcp/b2rt-104-scene-s4.jpg",
+    ".playwright-mcp/b2rt-105-line-f02.jpg",
+    ".playwright-mcp/b2rt-106-prompt.jpg",
+    ".playwright-mcp/b2rt-107-after-tap.jpg",
+    ".playwright-mcp/b2rt-108-line-f03.jpg",
+    ".playwright-mcp/b2rt-109-line-f04.jpg",
+    ".playwright-mcp/b2rt-110-witness.jpg",
+    ".playwright-mcp/b2rt-111-line-f05.jpg",
+    ".playwright-mcp/b2rt-112-witness.jpg",
+    ".playwright-mcp/b2rt-113-hotspot-lit.jpg",
+    ".playwright-mcp/b2rt-114-line-f06.jpg",
+    ".playwright-mcp/b2rt-115-closeup.jpg",
+    ".playwright-mcp/b2rt-116-closeup.jpg",
+    ".playwright-mcp/b2rt-117-explore.jpg",
+    ".playwright-mcp/b2rt-118-line-f07.jpg",
+    ".playwright-mcp/b2rt-119-witness.jpg",
+    ".playwright-mcp/b2rt-120-choice.jpg",
+    ".playwright-mcp/b2rt-121-witness.jpg",
+    ".playwright-mcp/b2rt-122-line-f09.jpg",
+    ".playwright-mcp/b2rt-123-witness.jpg",
+    ".playwright-mcp/b2rt-124-line-f10.jpg",
+    ".playwright-mcp/b2rt-125-line-f11.jpg",
+    ".playwright-mcp/b2rt-126-invite.jpg",
+    ".playwright-mcp/b2rt-127-line-f12.jpg",
+    ".playwright-mcp/b2rt-128-prompt.jpg",
+    ".playwright-mcp/b2rt-129-after-tap.jpg",
+    ".playwright-mcp/b2rt-130-invite.jpg",
+    ".playwright-mcp/b2rt-131-accepted.jpg",
+    ".playwright-mcp/b2rt-132-final.jpg",
+    ".playwright-mcp/b2rt-133-notebook.jpg"
+  ],
+  "events": [
+    "0.0s label opening",
+    "0.5s scene s0",
+    "0.5s call 上海临港凯悦酒店",
+    "4.1s line o01 金大牙叔叔，我是上海临港凯悦酒店",
+    "9.9s line o02 Happy 在 808 房不见了",
+    "15.6s line o03 贪吃鬼没碰香肠？你觉得不对劲。",
+    "19.7s label prologue",
+    "19.7s card 十五分钟前",
+    "23.2s scene s1",
+    "25.0s line p01 断讯前，镜头只连过您的手机。回放",
+    "29.4s act tap 轻点，丢出蓝球",
+    "31.5s line p02 你丢出蓝球。它黑豆眼滴溜一转，紧",
+    "37.1s act swipe_up 上滑，递一块爪印饼干",
+    "41.8s line p03 你递出饼干。它抬起右前爪，乖乖跟",
+    "47.2s act hold 按住，隔着镜头叫它一声",
+    "50.4s line p04 你叫了它一声。它歪着头，直盯镜头",
+    "60.1s line p05 门外滚轮一响，镜头就被撞歪，彻底",
+    "65.2s label ch1",
+    "65.2s card 锁着的 808",
+    "68.9s scene s2",
+    "70.7s line a01 屋里切了夜灯。巡检手电给您，您最",
+    "75.5s label reply1",
+    "75.5s choice",
+    "78.0s line a03 可不是嘛。这么爱闹的小家伙，居然",
+    "83.0s label torch",
+    "84.7s hotspot h_towel",
+    "84.7s line a04 你照亮灰色扶手椅。团着条白毛巾，",
+    "90.5s clue c1",
+    "94.6s hotspot h_ball",
+    "94.6s line a05 你照到门边。它最爱的蓝球掉在这儿",
+    "99.7s clue c2",
+    "103.8s hotspot h_bag",
+    "103.8s line a06 酥园纸袋没拆，香肠好好的。门锁小",
+    "109.3s clue c3",
+    "112.1s label testimony",
+    "113.1s line a07 门锁记录很清楚。20:45 送完",
+    "119.4s line a08 屋里是黑，可我看得真真的，它就缩",
+    "125.4s line a09 20:55，二楼廊吧外一阵小爪子",
+    "130.2s label puzzle1",
+    "130.2s puzzle pick",
+    "132.8s line a10 你戳破了这个乌龙。对讲里安静了两",
+    "138.6s line a11 嗐，是条毛巾！怪不得出门时脚边钻",
+    "146.7s line a12 还是您眼尖。它撞歪镜头切了夜灯，",
+    "154.1s label ch2",
+    "154.1s card 天窗下的记号",
+    "157.6s scene s3",
+    "160.3s line b01 金大牙叔叔，廊吧切好了。天窗下，",
+    "164.1s line b02 隔壁焰牛排馆的焦香，隔着屏幕都快",
+    "168.6s label glass",
+    "169.2s scene s3g",
+    "170.9s wipe",
+    "175.0s clue c4",
+    "175.0s line b03 你擦开水雾。湿鼻印旁按着右爪印，",
+    "180.9s scene s3",
+    "182.7s label bar",
+    "185.2s hotspot h_steak",
+    "185.2s line b04 隔壁要来的干式熟成牛排粒，一口没",
+    "190.7s clue c5",
+    "194.6s hotspot h_note",
+    "194.6s line b05 酥园的便签：20:50，闻过香肠",
+    "203.0s clue c6",
+    "205.5s line b06 香肠不碰，牛排不吃。小馋狗今晚到",
+    "209.8s label puzzle2",
+    "209.8s puzzle order",
+    "213.1s line b07 它躲开了满楼好吃的。路线连上，你",
+    "217.6s label reply2",
+    "217.6s choice",
+    "220.1s line b09 破案了。它听见您的声音，以为您已",
+    "223.9s line b10 原来都是你。那一声呼唤，让它一层",
+    "230.4s label finale",
+    "231.2s call 上海临港凯悦酒店",
+    "234.7s line f01 找到了！一楼大堂吧，绿植墙边！画",
+    "239.5s card 未完的握手",
+    "243.0s scene s4",
+    "245.3s line f02 它坐在圆坐垫上。一见镜头，尾巴马",
+    "249.9s act tap 轻点屏幕，跟它握手",
+    "252.0s line f03 你点了一下屏幕。它抬起右前爪，贴",
+    "256.3s line f04 可隔着屏幕，你递不过去一只真正的",
+    "260.8s label gone",
+    "263.9s line f05 哎，刚走近两步，它尾巴一甩，又溜",
+    "269.2s label cushion",
+    "270.1s hotspot h_cushion",
+    "270.1s line f06 坐垫上留着一圈压痕和几根白毛。旁",
+    "276.7s clue c7",
+    "279.2s line f07 它把酒店当游乐场了。金大牙叔叔，",
+    "284.3s label reply3",
+    "284.3s choice",
+    "286.7s line f09 那太好了。它等了一整晚，就差您推",
+    "291.2s line f10 案子破了一半，线上解不开另一半。",
+    "295.0s line f11 剩下的谜底，得你亲自走进去，叫它",
+    "301.1s label invite",
+    "301.1s invite",
+    "303.0s line f12 不急。它正玩得开心，邀请一直为你",
+    "306.8s act tap 轻点，重新打开邀请",
+    "310.8s final"
+  ],
+  "texts": [
+    [
+      "REC",
+      "SPAN"
+    ],
+    [
+      "PET CAM 808",
+      "feedLabel"
+    ],
+    [
+      "20:44:12",
+      "feedTime"
+    ],
+    [
+      "一 桩 室 内 失 踪 案",
+      "stKick"
+    ],
+    [
+      "寻找 Happy",
+      "stTitle"
+    ],
+    [
+      "一只小白狗，从锁着的客房里消失了",
+      "stSub"
+    ],
+    [
+      "轻触开始",
+      "stGoText"
+    ],
+    [
+      "建议打开声音，约 5 分钟",
+      "tip"
+    ],
+    [
+      "正在调取案卷",
+      "loadText"
+    ],
+    [
+      "来电",
+      "callKick"
+    ],
+    [
+      "上海临港凯悦酒店",
+      "callFrom"
+    ],
+    [
+      "大堂经理 Spring",
+      "callSub"
+    ],
+    [
+      "右滑接听",
+      "callHint"
+    ],
+    [
+      "已接通",
+      "callHint"
+    ],
+    [
+      "Spring",
+      "witName"
+    ],
+    [
+      "通话中　大堂经理",
+      "witRole"
+    ],
+    [
+      "金大牙叔叔，我是上海临港凯悦酒店的 Spring。",
+      "subText"
+    ],
+    [
+      "今晚得请您帮忙。",
+      "subText"
+    ],
+    [
+      "Happy 在 808 房不见了。",
+      "subText"
+    ],
+    [
+      "门锁得好好的，香肠一口没动。",
+      "subText"
+    ],
+    [
+      "贪吃鬼没碰香肠？你觉得不对劲。",
+      "subText"
+    ],
+    [
+      "序 章",
+      "cardKick"
+    ],
+    [
+      "十五分钟前",
+      "cardTitle"
+    ],
+    [
+      "808 客房　20:44",
+      "cardSub"
+    ],
+    [
+      "序章　十五分钟前",
+      "chapter"
+    ],
+    [
+      "0",
+      "clueCount"
+    ],
+    [
+      "断讯前，镜头只连过您的手机。\n回放发您了。",
+      "subText"
+    ],
+    [
+      "20:44:13",
+      "feedTime"
+    ],
+    [
+      "20:44:14",
+      "feedTime"
+    ],
+    [
+      "20:44:15",
+      "feedTime"
+    ],
+    [
+      "20:44:16",
+      "feedTime"
+    ],
+    [
+      "20:44:17",
+      "feedTime"
+    ],
+    [
+      "20:44:18",
+      "feedTime"
+    ],
+    [
+      "轻点，丢出蓝球",
+      "promptText"
+    ],
+    [
+      "20:44:19",
+      "feedTime"
+    ],
+    [
+      "你丢出蓝球。\n它黑豆眼滴溜一转，紧盯不放。",
+      "subText"
+    ],
+    [
+      "20:44:20",
+      "feedTime"
+    ],
+    [
+      "20:44:21",
+      "feedTime"
+    ],
+    [
+      "20:44:22",
+      "feedTime"
+    ],
+    [
+      "20:44:23",
+      "feedTime"
+    ],
+    [
+      "20:44:24",
+      "feedTime"
+    ],
+    [
+      "20:44:25",
+      "feedTime"
+    ],
+    [
+      "上滑，递一块爪印饼干",
+      "promptText"
+    ],
+    [
+      "20:44:26",
+      "feedTime"
+    ],
+    [
+      "20:44:27",
+      "feedTime"
+    ],
+    [
+      "20:44:28",
+      "feedTime"
+    ],
+    [
+      "20:44:29",
+      "feedTime"
+    ],
+    [
+      "你递出饼干。它抬起右前爪，\n乖乖跟你握手。",
+      "subText"
+    ],
+    [
+      "20:44:30",
+      "feedTime"
+    ],
+    [
+      "20:44:31",
+      "feedTime"
+    ],
+    [
+      "20:44:32",
+      "feedTime"
+    ],
+    [
+      "20:44:33",
+      "feedTime"
+    ],
+    [
+      "20:44:34",
+      "feedTime"
+    ],
+    [
+      "按住，隔着镜头叫它一声",
+      "promptText"
+    ],
+    [
+      "20:44:35",
+      "feedTime"
+    ],
+    [
+      "你叫了它一声。\n它歪着头，直盯镜头后面。",
+      "subText"
+    ],
+    [
+      "20:44:36",
+      "feedTime"
+    ],
+    [
+      "20:44:37",
+      "feedTime"
+    ],
+    [
+      "20:44:38",
+      "feedTime"
+    ],
+    [
+      "20:44:39",
+      "feedTime"
+    ],
+    [
+      "20:44:52",
+      "feedTime"
+    ],
+    [
+      "20:44:53",
+      "feedTime"
+    ],
+    [
+      "20:44:54",
+      "feedTime"
+    ],
+    [
+      "20:44:55",
+      "feedTime"
+    ],
+    [
+      "20:44:56",
+      "feedTime"
+    ],
+    [
+      "NO SIGNAL",
+      "feedLost"
+    ],
+    [
+      "20:45:00",
+      "feedTime"
+    ],
+    [
+      "门外滚轮一响，\n镜头就被撞歪，彻底黑屏。",
+      "subText"
+    ],
+    [
+      "第 一 章",
+      "cardKick"
+    ],
+    [
+      "锁着的 808",
+      "cardTitle"
+    ],
+    [
+      "808 客房　21:00",
+      "cardSub"
+    ],
+    [
+      "第一章　808 客房",
+      "chapter"
+    ],
+    [
+      "屋里切了夜灯。\n巡检手电给您，您最懂它。",
+      "subText"
+    ],
+    [
+      "先问哪一句？",
+      "q"
+    ],
+    [
+      "门锁真没坏吗",
+      "BUTTON"
+    ],
+    [
+      "它平时不这样",
+      "BUTTON"
+    ],
+    [
+      "可不是嘛。这么爱闹的小家伙，\n居然一声没吭。",
+      "subText"
+    ],
+    [
+      "扶手椅",
+      "SPAN"
+    ],
+    [
+      "门边",
+      "SPAN"
+    ],
+    [
+      "玄关柜",
+      "SPAN"
+    ],
+    [
+      "拖动手电，照亮可疑的地方",
+      "toast"
+    ],
+    [
+      "扶手椅上的白毛巾",
+      "cuTitle"
+    ],
+    [
+      "轻触继续",
+      "tapmore"
+    ],
+    [
+      "你照亮灰色扶手椅。团着条白毛巾，暗处像睡着的它。",
+      "cuText"
+    ],
+    [
+      "1",
+      "clueCount"
+    ],
+    [
+      "线索",
+      "cuStamp"
+    ],
+    [
+      "沾了果酱的蓝球",
+      "cuTitle"
+    ],
+    [
+      "你照到门边。它最爱的蓝球掉在这儿，沾了团杏子果酱。",
+      "cuText"
+    ],
+    [
+      "2",
+      "clueCount"
+    ],
+    [
+      "没拆封的酥园纸袋",
+      "cuTitle"
+    ],
+    [
+      "酥园纸袋没拆，香肠好好的。门锁小票停在 20:45。",
+      "cuText"
+    ],
+    [
+      "3",
+      "clueCount"
+    ],
+    [
+      "证词　大堂经理",
+      "witRole"
+    ],
+    [
+      "门锁记录很清楚。\n20:45 送完点心，门就没再开过。",
+      "subText"
+    ],
+    [
+      "周师傅",
+      "witName"
+    ],
+    [
+      "证词　酥园烘焙师",
+      "witRole"
+    ],
+    [
+      "屋里是黑，可我看得真真的，\n它就缩在椅子上睡觉。",
+      "subText"
+    ],
+    [
+      "陈墨",
+      "witName"
+    ],
+    [
+      "证词　廊吧调酒师",
+      "witRole"
+    ],
+    [
+      "20:55，二楼廊吧外一阵小爪子哒哒响，像团白毛飘过去。",
+      "subText"
+    ],
+    [
+      "指认破绽",
+      "pzTab"
+    ],
+    [
+      "密室破绽",
+      "pzTitle"
+    ],
+    [
+      "门没再开过，它怎么出去的？点出和线索对不上的那一句。",
+      "pzAsk"
+    ],
+    [
+      "Spring　大堂经理",
+      "SMALL"
+    ],
+    [
+      "20:45 送完点心，门就没再开过。",
+      "SPAN"
+    ],
+    [
+      "周师傅　酥园烘焙师",
+      "SMALL"
+    ],
+    [
+      "看得真真的，它就缩在椅子上睡觉。",
+      "SPAN"
+    ],
+    [
+      "陈墨　廊吧调酒师",
+      "SMALL"
+    ],
+    [
+      "20:55，廊吧外一阵小爪子响。",
+      "SPAN"
+    ],
+    [
+      "周师傅看错的，是那条白毛巾。",
+      "pzFb"
+    ],
+    [
+      "你戳破了这个乌龙。\n对讲里安静了两秒。",
+      "subText"
+    ],
+    [
+      "通话中　酥园烘焙师",
+      "witRole"
+    ],
+    [
+      "嗐，是条毛巾！",
+      "subText"
+    ],
+    [
+      "怪不得出门时脚边钻过一阵风，\n还蹭掉了我一点果酱。",
+      "subText"
+    ],
+    [
+      "还是您眼尖。它撞歪镜头切了夜灯，\n趁开门溜了，连球都没叼。",
+      "subText"
+    ],
+    [
+      "第 二 章",
+      "cardKick"
+    ],
+    [
+      "天窗下的记号",
+      "cardTitle"
+    ],
+    [
+      "二楼廊吧　21:04",
+      "cardSub"
+    ],
+    [
+      "第二章　二楼廊吧",
+      "chapter"
+    ],
+    [
+      "通话中　廊吧调酒师",
+      "witRole"
+    ],
+    [
+      "金大牙叔叔，廊吧切好了。\n天窗下，它留了点东西。",
+      "subText"
+    ],
+    [
+      "隔壁焰牛排馆的焦香，\n隔着屏幕都快飘出来了。",
+      "subText"
+    ],
+    [
+      "来回擦拭，抹开玻璃上的水雾",
+      "promptText"
+    ],
+    [
+      "4",
+      "clueCount"
+    ],
+    [
+      "线索：玻璃上的右爪印",
+      "toast"
+    ],
+    [
+      "你擦开水雾。湿鼻印旁按着右爪印，\n那是它见到熟人的握手。",
+      "subText"
+    ],
+    [
+      "吧台",
+      "SPAN"
+    ],
+    [
+      "留言夹",
+      "SPAN"
+    ],
+    [
+      "点按发光处，看看它还留下了什么",
+      "toast"
+    ],
+    [
+      "一口没动的牛排粒",
+      "cuTitle"
+    ],
+    [
+      "隔壁要来的干式熟成牛排粒，一口没动。它居然忍住了。",
+      "cuText"
+    ],
+    [
+      "5",
+      "clueCount"
+    ],
+    [
+      "酥园捎来的便签",
+      "cuTitle"
+    ],
+    [
+      "酥园的便签：20:50，闻过香肠没停，进了电梯。旁边还有半块饼干。",
+      "cuText"
+    ],
+    [
+      "6",
+      "clueCount"
+    ],
+    [
+      "香肠不碰，牛排不吃。\n小馋狗今晚到底图什么？",
+      "subText"
+    ],
+    [
+      "还原路线",
+      "pzTab"
+    ],
+    [
+      "还原它的路线",
+      "pzTitle"
+    ],
+    [
+      "按时间先后，依次点出 Happy 今晚的脚印。",
+      "pzAsk"
+    ],
+    [
+      "一楼酥园",
+      "SMALL"
+    ],
+    [
+      "闻过香肠没停，进了电梯",
+      "SPAN"
+    ],
+    [
+      "808 镜头前",
+      "SMALL"
+    ],
+    [
+      "听见你的声音，撞歪镜头",
+      "SPAN"
+    ],
+    [
+      "二楼廊吧",
+      "SMALL"
+    ],
+    [
+      "没碰牛排，在玻璃上按了爪印",
+      "SPAN"
+    ],
+    [
+      "808 房门边",
+      "SMALL"
+    ],
+    [
+      "趁送点心溜走，落下蓝球",
+      "SPAN"
+    ],
+    [
+      "路线连上了，你心里咯噔一下。",
+      "pzFb"
+    ],
+    [
+      "它躲开了满楼好吃的。\n路线连上，你隐约懂了。",
+      "subText"
+    ],
+    [
+      "你觉得它满楼乱跑，在找什么？",
+      "q"
+    ],
+    [
+      "藏得更深的零食",
+      "BUTTON"
+    ],
+    [
+      "刚才叫它的那个人",
+      "BUTTON"
+    ],
+    [
+      "破案了。它听见您的声音，\n以为您已经到楼下了。",
+      "subText"
+    ],
+    [
+      "原来都是你。那一声呼唤，\n让它一层一层找遍了酒店。",
+      "subText"
+    ],
+    [
+      "找到了！一楼大堂吧，\n绿植墙边！画面切给您。",
+      "subText"
+    ],
+    [
+      "终 章",
+      "cardKick"
+    ],
+    [
+      "未完的握手",
+      "cardTitle"
+    ],
+    [
+      "一楼大堂吧　21:08",
+      "cardSub"
+    ],
+    [
+      "LIVE 大堂吧",
+      "feedLabel"
+    ],
+    [
+      "21:08:12",
+      "feedTime"
+    ],
+    [
+      "终章　一楼大堂吧",
+      "chapter"
+    ],
+    [
+      "21:08:13",
+      "feedTime"
+    ],
+    [
+      "21:08:14",
+      "feedTime"
+    ],
+    [
+      "它坐在圆坐垫上。\n一见镜头，尾巴马上扫起来。",
+      "subText"
+    ],
+    [
+      "21:08:15",
+      "feedTime"
+    ],
+    [
+      "21:08:16",
+      "feedTime"
+    ],
+    [
+      "21:08:17",
+      "feedTime"
+    ],
+    [
+      "21:08:18",
+      "feedTime"
+    ],
+    [
+      "轻点屏幕，跟它握手",
+      "promptText"
+    ],
+    [
+      "21:08:19",
+      "feedTime"
+    ],
+    [
+      "21:08:20",
+      "feedTime"
+    ],
+    [
+      "你点了一下屏幕。\n它抬起右前爪，贴向镜头。",
+      "subText"
+    ],
+    [
+      "21:08:21",
+      "feedTime"
+    ],
+    [
+      "21:08:22",
+      "feedTime"
+    ],
+    [
+      "21:08:23",
+      "feedTime"
+    ],
+    [
+      "21:08:24",
+      "feedTime"
+    ],
+    [
+      "21:08:25",
+      "feedTime"
+    ],
+    [
+      "可隔着屏幕，\n你递不过去一只真正的手。",
+      "subText"
+    ],
+    [
+      "21:08:26",
+      "feedTime"
+    ],
+    [
+      "21:08:27",
+      "feedTime"
+    ],
+    [
+      "21:08:28",
+      "feedTime"
+    ],
+    [
+      "21:08:29",
+      "feedTime"
+    ],
+    [
+      "21:10:05",
+      "feedTime"
+    ],
+    [
+      "21:10:06",
+      "feedTime"
+    ],
+    [
+      "21:10:07",
+      "feedTime"
+    ],
+    [
+      "哎，刚走近两步，它尾巴一甩，\n又溜进大堂深处了。",
+      "subText"
+    ],
+    [
+      "21:10:08",
+      "feedTime"
+    ],
+    [
+      "21:10:09",
+      "feedTime"
+    ],
+    [
+      "21:10:10",
+      "feedTime"
+    ],
+    [
+      "21:10:11",
+      "feedTime"
+    ],
+    [
+      "21:10:12",
+      "feedTime"
+    ],
+    [
+      "21:10:13",
+      "feedTime"
+    ],
+    [
+      "坐垫",
+      "SPAN"
+    ],
+    [
+      "还有余温的坐垫",
+      "cuTitle"
+    ],
+    [
+      "坐垫上留着一圈压痕和几根白毛。旁边的台历卡写着 12.31。",
+      "cuText"
+    ],
+    [
+      "21:10:14",
+      "feedTime"
+    ],
+    [
+      "21:10:15",
+      "feedTime"
+    ],
+    [
+      "21:10:16",
+      "feedTime"
+    ],
+    [
+      "21:10:17",
+      "feedTime"
+    ],
+    [
+      "21:10:18",
+      "feedTime"
+    ],
+    [
+      "21:10:19",
+      "feedTime"
+    ],
+    [
+      "21:10:20",
+      "feedTime"
+    ],
+    [
+      "7",
+      "clueCount"
+    ],
+    [
+      "21:10:21",
+      "feedTime"
+    ],
+    [
+      "21:10:22",
+      "feedTime"
+    ],
+    [
+      "它把酒店当游乐场了。\n金大牙叔叔，这案子怎么结？",
+      "subText"
+    ],
+    [
+      "21:10:23",
+      "feedTime"
+    ],
+    [
+      "21:10:24",
+      "feedTime"
+    ],
+    [
+      "21:10:25",
+      "feedTime"
+    ],
+    [
+      "21:10:26",
+      "feedTime"
+    ],
+    [
+      "21:10:27",
+      "feedTime"
+    ],
+    [
+      "21:10:28",
+      "feedTime"
+    ],
+    [
+      "你打算怎么回 Spring？",
+      "q"
+    ],
+    [
+      "先帮着照看它",
+      "BUTTON"
+    ],
+    [
+      "亲自去走一趟",
+      "BUTTON"
+    ],
+    [
+      "21:10:29",
+      "feedTime"
+    ],
+    [
+      "21:10:30",
+      "feedTime"
+    ],
+    [
+      "那太好了。它等了一整晚，\n就差您推门叫一声。",
+      "subText"
+    ],
+    [
+      "21:10:31",
+      "feedTime"
+    ],
+    [
+      "21:10:32",
+      "feedTime"
+    ],
+    [
+      "21:10:33",
+      "feedTime"
+    ],
+    [
+      "21:10:34",
+      "feedTime"
+    ],
+    [
+      "21:10:35",
+      "feedTime"
+    ],
+    [
+      "案子破了一半，\n线上解不开另一半。",
+      "subText"
+    ],
+    [
+      "剩下的谜底，得你亲自走进去，\n叫它一声名字。",
+      "subText"
+    ],
+    [
+      "未 结 案 件",
+      "ivKick"
+    ],
+    [
+      "等你推门进来",
+      "ivTitle"
+    ],
+    [
+      "12.31",
+      "ivDate"
+    ],
+    [
+      "线上的脚印停在大堂吧。12 月 31 日，走进上海临港凯悦酒店，亲手接住那只抬起的右前爪，继续寻找 Happy。",
+      "ivBody"
+    ],
+    [
+      "接受邀请，赴约握手",
+      "ivYes"
+    ],
+    [
+      "再想想",
+      "ivNo"
+    ],
+    [
+      "不急。它正玩得开心，\n邀请一直为你留着。",
+      "subText"
+    ],
+    [
+      "轻点，重新打开邀请",
+      "promptText"
+    ],
+    [
+      "还是再想想",
+      "ivNo"
+    ],
+    [
+      "邀 请 已 接 受",
+      "fnKick"
+    ],
+    [
+      "12 月 31 日见",
+      "fnTitle"
+    ],
+    [
+      "上海临港凯悦酒店的绿植墙边，\n有只小白狗，在等你推门进来。",
+      "fnBody"
+    ],
+    [
+      "CASE OPEN",
+      "fnFoot"
+    ],
+    [
+      "再玩一次",
+      "fnAgain"
+    ],
+    [
+      "线索簿",
+      "H3"
+    ],
+    [
+      "×",
+      "nbClose"
+    ],
+    [
+      "暗处团在扶手椅上，活像蜷着睡觉的 Happy。",
+      "SPAN"
+    ],
+    [
+      "沾果酱的蓝球",
+      "B"
+    ],
+    [
+      "它最爱的球落在门边，沾着一小团杏子果酱。",
+      "SPAN"
+    ],
+    [
+      "面包香肠原封未动，门锁小票停在 20:45。",
+      "SPAN"
+    ],
+    [
+      "玻璃上的右爪印",
+      "B"
+    ],
+    [
+      "水雾后的湿鼻印和右前爪印，是见到熟人的握手。",
+      "SPAN"
+    ],
+    [
+      "没动的熟成牛排粒",
+      "B"
+    ],
+    [
+      "白瓷碟里两粒熟成牛排，贪吃鬼一口没碰。",
+      "SPAN"
+    ],
+    [
+      "酥园便签和半块饼干",
+      "B"
+    ],
+    [
+      "20:50 闻过香肠没停，进了电梯，落款酥园。",
+      "SPAN"
+    ],
+    [
+      "有压痕的圆坐垫",
+      "B"
+    ],
+    [
+      "大堂吧的空坐垫上有白毛，旁边立着 12.31 的台历卡。",
+      "SPAN"
+    ]
+  ],
+  "tl": [
+    [
+      328,
+      "start"
+    ],
+    [
+      738,
+      "ring"
+    ],
+    [
+      2149,
+      "answer"
+    ],
+    [
+      3568,
+      "vo o01 5.81"
+    ],
+    [
+      9696,
+      "voend o01"
+    ],
+    [
+      9987,
+      "vo o02 5.18"
+    ],
+    [
+      15484,
+      "voend o02"
+    ],
+    [
+      15772,
+      "vo o03 3.41"
+    ],
+    [
+      19507,
+      "voend o03"
+    ],
+    [
+      24303,
+      "vo p01 4.61"
+    ],
+    [
+      29235,
+      "voend p01"
+    ],
+    [
+      31282,
+      "vo p02 4.60"
+    ],
+    [
+      36203,
+      "voend p02"
+    ],
+    [
+      42065,
+      "vo p03 4.16"
+    ],
+    [
+      46544,
+      "voend p03"
+    ],
+    [
+      49585,
+      "vo p04 4.15"
+    ],
+    [
+      54053,
+      "voend p04"
+    ],
+    [
+      60309,
+      "vo p05 4.17"
+    ],
+    [
+      64802,
+      "voend p05"
+    ],
+    [
+      70891,
+      "vo a01 4.14"
+    ],
+    [
+      75353,
+      "voend a01"
+    ],
+    [
+      77375,
+      "vo a03 4.63"
+    ],
+    [
+      82323,
+      "voend a03"
+    ],
+    [
+      84446,
+      "vo a04 5.82"
+    ],
+    [
+      90589,
+      "voend a04"
+    ],
+    [
+      94378,
+      "vo a05 5.18"
+    ],
+    [
+      99877,
+      "voend a05"
+    ],
+    [
+      103611,
+      "vo a06 5.60"
+    ],
+    [
+      109535,
+      "voend a06"
+    ],
+    [
+      112743,
+      "vo a07 5.35"
+    ],
+    [
+      118416,
+      "voend a07"
+    ],
+    [
+      119057,
+      "vo a08 5.03"
+    ],
+    [
+      124409,
+      "voend a08"
+    ],
+    [
+      125051,
+      "vo a09 4.83"
+    ],
+    [
+      130202,
+      "voend a09"
+    ],
+    [
+      132678,
+      "vo a10 3.94"
+    ],
+    [
+      136942,
+      "voend a10"
+    ],
+    [
+      138066,
+      "vo a11 7.31"
+    ],
+    [
+      145696,
+      "voend a11"
+    ],
+    [
+      146339,
+      "vo a12 6.40"
+    ],
+    [
+      153063,
+      "voend a12"
+    ],
+    [
+      159675,
+      "vo b01 4.01"
+    ],
+    [
+      164006,
+      "voend b01"
+    ],
+    [
+      164297,
+      "vo b02 3.96"
+    ],
+    [
+      168574,
+      "voend b02"
+    ],
+    [
+      173337,
+      "vo b03 6.57"
+    ],
+    [
+      180226,
+      "voend b03"
+    ],
+    [
+      184961,
+      "vo b04 5.55"
+    ],
+    [
+      190832,
+      "voend b04"
+    ],
+    [
+      194437,
+      "vo b05 8.24"
+    ],
+    [
+      203000,
+      "voend b05"
+    ],
+    [
+      205285,
+      "vo b06 4.06"
+    ],
+    [
+      209669,
+      "voend b06"
+    ],
+    [
+      212802,
+      "vo b07 4.59"
+    ],
+    [
+      217709,
+      "voend b07"
+    ],
+    [
+      219530,
+      "vo b09 3.18"
+    ],
+    [
+      223032,
+      "voend b09"
+    ],
+    [
+      224128,
+      "vo b10 5.57"
+    ],
+    [
+      230018,
+      "voend b10"
+    ],
+    [
+      231483,
+      "ring"
+    ],
+    [
+      232823,
+      "answer"
+    ],
+    [
+      234237,
+      "vo f01 4.98"
+    ],
+    [
+      239533,
+      "voend f01"
+    ],
+    [
+      245395,
+      "vo f02 4.19"
+    ],
+    [
+      249910,
+      "voend f02"
+    ],
+    [
+      251657,
+      "vo f03 4.32"
+    ],
+    [
+      256300,
+      "voend f03"
+    ],
+    [
+      256466,
+      "vo f04 3.41"
+    ],
+    [
+      260195,
+      "voend f04"
+    ],
+    [
+      263378,
+      "vo f05 5.42"
+    ],
+    [
+      269115,
+      "voend f05"
+    ],
+    [
+      269906,
+      "vo f06 6.61"
+    ],
+    [
+      276834,
+      "voend f06"
+    ],
+    [
+      278989,
+      "vo f07 4.97"
+    ],
+    [
+      284282,
+      "voend f07"
+    ],
+    [
+      286162,
+      "vo f09 4.62"
+    ],
+    [
+      291103,
+      "voend f09"
+    ],
+    [
+      291392,
+      "vo f10 3.40"
+    ],
+    [
+      295108,
+      "voend f10"
+    ],
+    [
+      295275,
+      "vo f11 4.60"
+    ],
+    [
+      300198,
+      "voend f11"
+    ],
+    [
+      302810,
+      "vo f12 3.79"
+    ],
+    [
+      306917,
+      "voend f12"
+    ]
+  ]
+}

@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "贪吃鬼没碰香肠，你觉得不对劲。你递出饼干，它抬起右前爪，乖乖跟你握手。剩下的谜底，得你亲自走进去，叫它一声名字。",
+  "gender": "male",
+  "age_low": 28,
+  "age_high": 38,
+  "timbre": [
+   "低沉",
+   "沉稳",
+   "磁性"
+  ],
+  "pace": "medium",
+  "storyteller": {
+   "score": 6,
+   "reason": "带有较明显的播音和讲故事腔调。"
+  },
+  "naturalness": {
+   "score": 7,
+   "reason": "整体语调自然，接近真人演绎。"
+  },
+  "fit": {
+   "score": 6,
+   "reason": "有悬念感和温度，但旁白腔略重。"
+  },
+  "clarity": 7,
+  "artefacts": [],
+  "misread": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 1167,
+   "candidatesTokenCount": 217,
+   "totalTokenCount": 2183,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 217
+    }
+   ],
+   "thoughtsTokenCount": 799
+  },
+  "finish": "STOP",
+  "seconds": 14.6
+ }
+}

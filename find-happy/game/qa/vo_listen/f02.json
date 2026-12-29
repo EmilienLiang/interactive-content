@@ -1,0 +1,46 @@
+{
+ "result": {
+  "transcript": "它坐在圆坐垫上，一见镜头，尾巴马上扫起来。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 25,
+  "age_high": 35,
+  "timbre": [
+   "温和",
+   "浑厚",
+   "清晰"
+  ],
+  "pace": "medium",
+  "delivery": "语气轻松，带有叙事感。",
+  "emotion_tags": [
+   "轻松",
+   "愉悦",
+   "平缓"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": [],
+  "storyteller": 5
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 842,
+   "candidatesTokenCount": 177,
+   "totalTokenCount": 1580,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 177
+    }
+   ],
+   "thoughtsTokenCount": 561
+  },
+  "finish": "STOP",
+  "seconds": 19.6
+ }
+}

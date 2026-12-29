@@ -1,0 +1,37 @@
+{
+ "result": {
+  "instrumental": "yes",
+  "vocals": [],
+  "key_mode": "minor",
+  "mood": [
+   "温暖",
+   "惆怅",
+   "神秘",
+   "柔和",
+   "期待"
+  ],
+  "sad": 5,
+  "hopeful": 6,
+  "warm": 7,
+  "suspense": 5,
+  "sudden_loud": [],
+  "fit_end": 8,
+  "fit_reason": "柔和的钢琴与弦乐营造出温暖又略带惆怅的氛围，小调旋律恰到好处地保留了侦探解谜的悬念与对后续的期待，非常适合作为结尾循环配乐。"
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 2340,
+   "candidatesTokenCount": 108,
+   "totalTokenCount": 3389,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 108
+    }
+   ],
+   "thoughtsTokenCount": 941
+  },
+  "finish": "STOP",
+  "seconds": 14.1
+ }
+}

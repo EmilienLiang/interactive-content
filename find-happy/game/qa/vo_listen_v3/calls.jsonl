@@ -1,0 +1,74 @@
+{"t": "2026-12-27 20:02:11", "kind": "tts", "id": "x01_src", "voice": "zh_female_wenjingmaomao_uranus_bigtts", "attempt": 1, "seconds": 1.8, "ok": true, "http": 200, "logid": "20261227200212255D5D1CDD8556C1AD16", "code": 20000000, "message": "OK", "text_words": 6, "bytes": 10413}
+{"t": "2026-12-27 20:02:11", "kind": "tts", "id": "x01_src", "voice": "zh_male_m191_uranus_bigtts", "attempt": 1, "seconds": 1.9, "ok": true, "http": 200, "logid": "20261227200212F08FDDC4FCCFA53D3D87", "code": 20000000, "message": "OK", "text_words": 6, "bytes": 13485}
+{"t": "2026-12-27 20:02:11", "kind": "tts", "id": "x01_src", "voice": "zh_female_cancan_uranus_bigtts", "attempt": 1, "seconds": 1.9, "ok": true, "http": 200, "logid": "20261227200212376BA7CCA5ADFDD76537", "code": 20000000, "message": "OK", "text_words": 6, "bytes": 13485}
+{"t": "2026-12-27 20:02:11", "kind": "tts", "id": "x01_src", "voice": "zh_male_wennuanahu_uranus_bigtts", "attempt": 1, "seconds": 1.9, "ok": true, "http": 200, "logid": "202612272002122A931D7BFB92DEFD33B2", "code": 20000000, "message": "OK", "text_words": 6, "bytes": 10797}
+{"t": "2026-12-27 20:02:12", "kind": "tts", "id": "o02", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.3, "ok": true, "http": 200, "logid": "20261227200211B1471310AB4C1AABD6F9", "code": 20000000, "message": "OK", "text_words": 36, "bytes": 100269}
+{"t": "2026-12-27 20:02:12", "kind": "tts", "id": "o03", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.5, "ok": true, "http": 200, "logid": "20261227200211D0460320DF69BECB00A7", "code": 20000000, "message": "OK", "text_words": 37, "bytes": 109485}
+{"t": "2026-12-27 20:02:12", "kind": "tts", "id": "o01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.8, "ok": true, "http": 200, "logid": "20261227200212EEE8D518863B473CA991", "code": 20000000, "message": "OK", "text_words": 35, "bytes": 96813}
+{"t": "2026-12-27 20:02:13", "kind": "tts", "id": "p01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.2, "ok": true, "http": 200, "logid": "20261227200212609F58E4869780BB5535", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 100269}
+{"t": "2026-12-27 20:02:15", "kind": "tts", "id": "p02", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.8, "ok": true, "http": 200, "logid": "202612272002144FE56D41299748C6773D", "code": 20000000, "message": "OK", "text_words": 32, "bytes": 96813}
+{"t": "2026-12-27 20:02:15", "kind": "tts", "id": "a01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.7, "ok": true, "http": 200, "logid": "2026122720021488F14A55F31C164731E9", "code": 20000000, "message": "OK", "text_words": 35, "bytes": 115629}
+{"t": "2026-12-27 20:02:15", "kind": "tts", "id": "a03", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.2, "ok": true, "http": 200, "logid": "2026122720021492DED6E6A514E7457494", "code": 20000000, "message": "OK", "text_words": 29, "bytes": 96813}
+{"t": "2026-12-27 20:02:16", "kind": "tts", "id": "a02", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.3, "ok": true, "http": 200, "logid": "2026122720021405F6096B26A9773C868E", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 103341}
+{"t": "2026-12-27 20:02:18", "kind": "tts", "id": "a09", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.0, "ok": true, "http": 200, "logid": "2026122720021860076E18EE54B3B47A40", "code": 20000000, "message": "OK", "text_words": 38, "bytes": 109485}
+{"t": "2026-12-27 20:02:19", "kind": "tts", "id": "a08", "voice": "ICL_uranus_zh_male_youmodaye_tob", "rate": 10, "attempt": 1, "seconds": 3.4, "ok": true, "http": 200, "logid": "20261227200217047630D96FB4CAB22080", "code": 20000000, "message": "OK", "text_words": 38, "bytes": 149037}
+{"t": "2026-12-27 20:02:19", "kind": "tts", "id": "a07", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.5, "ok": true, "http": 200, "logid": "20261227200217A1657F60B0B176E03205", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 96813}
+{"t": "2026-12-27 20:02:19", "kind": "tts", "id": "a11", "voice": "ICL_uranus_zh_male_youmodaye_tob", "rate": 10, "attempt": 1, "seconds": 3.3, "ok": true, "http": 200, "logid": "20261227200218284018AB98255F475CFF", "code": 20000000, "message": "OK", "text_words": 37, "bytes": 144045}
+{"t": "2026-12-27 20:02:21", "kind": "tts", "id": "b01", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.5, "ok": true, "http": 200, "logid": "2026122720022009B28C0FE6D929C1C2A7", "code": 20000000, "message": "OK", "text_words": 39, "bytes": 113325}
+{"t": "2026-12-27 20:02:22", "kind": "tts", "id": "b06", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.0, "ok": true, "http": 200, "logid": "202612272002215B28B4B10DFC27EE3F0B", "code": 20000000, "message": "OK", "text_words": 39, "bytes": 122157}
+{"t": "2026-12-27 20:02:22", "kind": "tts", "id": "a12", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.4, "ok": true, "http": 200, "logid": "2026122720022137CB576405339891A773", "code": 20000000, "message": "OK", "text_words": 30, "bytes": 94125}
+{"t": "2026-12-27 20:02:22", "kind": "tts", "id": "b08", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.9, "ok": true, "http": 200, "logid": "202612272002227C909F4D5904AF67B8F8", "code": 20000000, "message": "OK", "text_words": 29, "bytes": 90285}
+{"t": "2026-12-27 20:02:24", "kind": "tts", "id": "f01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 15, "attempt": 1, "seconds": 2.0, "ok": true, "http": 200, "logid": "202612272002235592A2FEE100D5452345", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 84141}
+{"t": "2026-12-27 20:02:24", "kind": "tts", "id": "f05", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.0, "ok": true, "http": 200, "logid": "2026122720022404DB4B44F364E24CBE8A", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 90669}
+{"t": "2026-12-27 20:02:24", "kind": "judge", "id": "x01_A", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:24", "kind": "judge", "id": "x01_A", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:24", "kind": "judge", "id": "x01_C", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:25", "kind": "tts", "id": "b09", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 4.0, "ok": true, "http": 200, "logid": "202612272002230A211DBE7EAEDBD0A2CC", "code": 20000000, "message": "OK", "text_words": 37, "bytes": 113325}
+{"t": "2026-12-27 20:02:25", "kind": "tts", "id": "f07", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.7, "ok": true, "http": 200, "logid": "20261227200225D3D2F9E3516829F0FCDE", "code": 20000000, "message": "OK", "text_words": 34, "bytes": 109485}
+{"t": "2026-12-27 20:02:26", "kind": "judge", "id": "x01_C", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:26", "kind": "tts", "id": "f09", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.2, "ok": true, "http": 200, "logid": "202612272002263228CAF3C30A603B76E8", "code": 20000000, "message": "OK", "text_words": 26, "bytes": 83757}
+{"t": "2026-12-27 20:02:27", "kind": "tts", "id": "f08", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.6, "ok": true, "http": 200, "logid": "20261227200226BD66D2F3A99F43AE6CF2", "code": 20000000, "message": "OK", "text_words": 32, "bytes": 109101}
+{"t": "2026-12-27 20:02:27", "kind": "judge", "id": "x01_B", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:28", "kind": "judge", "id": "x01_B", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:56", "kind": "judge", "id": "o03", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:57", "kind": "judge", "id": "p01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:58", "kind": "judge", "id": "p02", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:58", "kind": "judge", "id": "o01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:02:58", "kind": "judge", "id": "a01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:03", "kind": "judge", "id": "o02", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:04", "kind": "judge", "id": "a07", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:04", "kind": "judge", "id": "a03", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:05", "kind": "judge", "id": "a02", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:05", "kind": "judge", "id": "a08", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:06", "kind": "judge", "id": "a09", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:10", "kind": "judge", "id": "a11", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:11", "kind": "judge", "id": "a12", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:13", "kind": "judge", "id": "b09", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:13", "kind": "judge", "id": "b01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:14", "kind": "judge", "id": "b08", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:14", "kind": "judge", "id": "b06", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:18", "kind": "judge", "id": "f01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:18", "kind": "judge", "id": "f05", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:22", "kind": "judge", "id": "f09", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:22", "kind": "judge", "id": "f08", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:22", "kind": "judge", "id": "f07", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:26", "kind": "judge", "id": "x01_D", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:26", "kind": "judge", "id": "x01_E", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:26", "kind": "judge", "id": "x01_F", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:27", "kind": "judge", "id": "x01_E", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:27", "kind": "judge", "id": "x01_F", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:03:28", "kind": "judge", "id": "x01_D", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:04:18", "kind": "tts", "id": "p01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.1, "ok": true, "http": 200, "logid": "202612272004175C3065D798AF04BAD664", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 100269}
+{"t": "2026-12-27 20:04:27", "kind": "judge", "id": "x01_final", "pass": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:04:28", "kind": "judge", "id": "p01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:04:36", "kind": "judge", "id": "x01_final", "pass": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:05:11", "kind": "tts", "id": "p01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 2.3, "ok": true, "http": 200, "logid": "20261227200510D8463508D755673B376B", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 96813}
+{"t": "2026-12-27 20:05:20", "kind": "judge", "id": "p01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:49:32", "kind": "tts", "id": "f01", "voice": "zh_female_gaolengyujie_uranus_bigtts", "rate": 15, "attempt": 1, "seconds": 3.1, "ok": true, "http": 200, "logid": "20261227204931FF84A8FFACB70D8A12D7", "code": 20000000, "message": "OK", "text_words": 31, "bytes": 84525}
+{"t": "2026-12-27 20:49:32", "kind": "tts", "id": "b01", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.2, "ok": true, "http": 200, "logid": "20261227204931C0B8A68766F889483143", "code": 20000000, "message": "OK", "text_words": 39, "bytes": 115629}
+{"t": "2026-12-27 20:49:32", "kind": "tts", "id": "b06", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.5, "ok": true, "http": 200, "logid": "2026122720493185FA576D24160E487B46", "code": 20000000, "message": "OK", "text_words": 42, "bytes": 128685}
+{"t": "2026-12-27 20:49:41", "kind": "judge", "id": "f01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:49:41", "kind": "judge", "id": "b06", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:49:43", "kind": "judge", "id": "b01", "attempt": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:49:58", "kind": "tts", "id": "b09", "voice": "zh_male_fanjuanqingnian_uranus_bigtts", "rate": 0, "attempt": 1, "seconds": 3.4, "ok": true, "http": 200, "logid": "202612272049573FA9D232FC391ED533D9", "code": 20000000, "message": "OK", "text_words": 38, "bytes": 115629}
+{"t": "2026-12-27 20:50:07", "kind": "judge", "id": "b09", "attempt": 1, "ok": true, "error": ""}

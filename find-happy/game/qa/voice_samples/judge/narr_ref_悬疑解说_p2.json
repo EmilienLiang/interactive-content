@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "狼爸切好了，天窗下，他留了点东西，香肠不碰，牛排不吃，小馋狗今晚到底图什么？",
+  "gender": "male",
+  "age_low": 38,
+  "age_high": 50,
+  "timbre": [
+   "低沉",
+   "浑厚",
+   "磁性"
+  ],
+  "pace": "slow",
+  "naturalness": 8.5,
+  "clarity": 9.5,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 0,
+    "reason": "性别完全不符，样本为低沉的成熟男声，无法胜任成熟女性大堂经理。"
+   },
+   "B": {
+    "score": 4,
+    "reason": "虽为成熟男声且中气较足，但语速偏慢且带有较重的有声书及悬疑叙事腔调，缺乏老师傅的干练利落感。"
+   },
+   "C": {
+    "score": 2,
+    "reason": "声音年龄感偏大且音色过于低沉，悬疑解说旁白感明显，与年轻松弛的调酒师设定严重不符。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 950,
+   "candidatesTokenCount": 299,
+   "totalTokenCount": 2253,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 299
+    }
+   ],
+   "thoughtsTokenCount": 1004
+  },
+  "finish": "STOP",
+  "seconds": 13.3
+ }
+}

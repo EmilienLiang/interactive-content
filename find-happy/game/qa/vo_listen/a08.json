@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "屋里是黑，可我看得真真的，他就缩在椅子上睡觉。",
+  "english_words": [],
+  "gender": "male",
+  "age_low": 40,
+  "age_high": 55,
+  "timbre": [
+   "浑厚",
+   "沙哑",
+   "粗犷"
+  ],
+  "pace": "medium",
+  "delivery": "语气肯定且略带急切，像在陈述事实。",
+  "emotion_tags": [
+   "肯定",
+   "急切",
+   "陈述"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 822,
+   "candidatesTokenCount": 178,
+   "totalTokenCount": 1421,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 178
+    }
+   ],
+   "thoughtsTokenCount": 421
+  },
+  "finish": "STOP",
+  "seconds": 14.3
+ }
+}

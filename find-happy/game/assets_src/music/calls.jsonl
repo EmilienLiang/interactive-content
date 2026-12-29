@@ -1,0 +1,41 @@
+{"t": "2026-12-27 20:51:45", "kind": "music_submit", "name": "end", "http": 200, "code": 200, "task_id": 294785266, "msg": "任务创建成功"}
+{"t": "2026-12-27 20:51:45", "kind": "music_submit", "name": "case_a", "http": 200, "code": 200, "task_id": 294785267, "msg": "任务创建成功"}
+{"t": "2026-12-27 20:51:45", "kind": "music_submit", "name": "case_b", "http": 200, "code": 200, "task_id": 294785270, "msg": "任务创建成功"}
+{"t": "2026-12-27 20:52:22", "kind": "music_result", "name": "end", "task_id": 294785266, "state": "success", "cost": 0.4973, "seconds": 38.6}
+{"t": "2026-12-27 20:52:31", "kind": "music_result", "name": "case_b", "task_id": 294785270, "state": "success", "cost": 0.4973, "seconds": 47.8}
+{"t": "2026-12-27 20:52:39", "kind": "music_result", "name": "case_a", "task_id": 294785267, "state": "success", "cost": 0.4973, "seconds": 55.5}
+{"t": "2026-12-27 20:53:13", "kind": "judge", "file": "case_a_2.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:53:15", "kind": "judge", "file": "case_b_2.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:53:16", "kind": "judge", "file": "end_1.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:53:17", "kind": "judge", "file": "case_b_1.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:53:17", "kind": "judge", "file": "case_a_1.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:53:17", "kind": "judge", "file": "end_2.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 20:55:53", "kind": "judge_compare", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 20:56:19", "kind": "judge_compare", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 20:56:33", "kind": "judge_end", "file": "end_1", "ok": true, "error": ""}
+{"t": "2026-12-27 20:56:48", "kind": "judge_end", "file": "end_2", "ok": true, "error": ""}
+{"t": "2026-12-27 21:00:20", "kind": "judge_seam", "file": "end_1_loop.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:00:37", "kind": "judge_seam", "file": "end_1_loop.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:00:45", "kind": "judge_seam", "file": "case_b_2_loop.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:01:05", "kind": "judge_seam", "file": "case_b_2_loop.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:04:13", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:04:35", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:06:25", "kind": "judge_seam", "file": "case_b_2_bar4_xf050.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:07:00", "kind": "judge_seam", "file": "case_b_2_bar4_xf050.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:07:19", "kind": "music_submit", "name": "end_b", "http": 200, "code": 200, "task_id": 294807749, "msg": "任务创建成功"}
+{"t": "2026-12-27 21:08:11", "kind": "music_result", "name": "end_b", "task_id": 294807749, "state": "success", "cost": 0.4973, "seconds": 53.6}
+{"t": "2026-12-27 21:09:02", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:09", "kind": "judge", "file": "end_b_2.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:11", "kind": "judge", "file": "end_b_1.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:25", "kind": "judge_end", "file": "end_b_1", "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:30", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:34", "kind": "judge_seam", "file": "end_b_2_bar8_xf150.mp3", "run": 1, "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:40", "kind": "judge_end", "file": "end_b_2", "ok": true, "error": ""}
+{"t": "2026-12-27 21:09:48", "kind": "judge_seam", "file": "end_b_2_bar8_xf150.mp3", "run": 2, "ok": true, "error": ""}
+{"t": "2026-12-27 21:10:01", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 3, "ok": true, "error": ""}
+{"t": "2026-12-27 21:10:09", "kind": "judge_seam", "file": "end_b_2_bar8_xf150.mp3", "run": 3, "ok": true, "error": ""}
+{"t": "2026-12-27 21:10:17", "kind": "judge_seam", "file": "case_b_2_bar4_xf150.mp3", "run": 4, "ok": true, "error": ""}
+{"t": "2026-12-27 21:10:23", "kind": "judge_seam", "file": "end_b_2_bar8_xf150.mp3", "run": 4, "ok": true, "error": ""}
+{"t": "2026-12-27 21:13:26", "kind": "judge", "file": "assets/music/m_case.mp3", "ok": true, "error": ""}
+{"t": "2026-12-27 21:43:48", "kind": "music_submit", "name": "dark", "http": 200, "code": 200, "task_id": 294864365, "msg": "任务创建成功"}
+{"t": "2026-12-27 21:44:47", "kind": "music_result", "name": "dark", "task_id": 294864365, "state": "success", "cost": 0.4973, "seconds": 61.1}

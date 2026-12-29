@@ -1,0 +1,253 @@
+{
+ "result": {
+  "samples": [
+   {
+    "label": "样本1",
+    "gender": "male",
+    "timbre": [
+     "低沉",
+     "干脆"
+    ],
+    "storyteller": 5.5,
+    "naturalness": 5.5,
+    "fit": 4.5,
+    "note": "语速略快，语气偏平淡。"
+   },
+   {
+    "label": "样本2",
+    "gender": "male",
+    "timbre": [
+     "浑厚",
+     "温和"
+    ],
+    "storyteller": 5.5,
+    "naturalness": 6.5,
+    "fit": 6.5,
+    "note": "沉稳有悬念，略带讲述感。"
+   },
+   {
+    "label": "样本3",
+    "gender": "male",
+    "timbre": [
+     "清朗",
+     "温和"
+    ],
+    "storyteller": 4,
+    "naturalness": 7,
+    "fit": 6.5,
+    "note": "自然亲切，兼具轻松悬念。"
+   },
+   {
+    "label": "样本4",
+    "gender": "female",
+    "timbre": [
+     "清脆",
+     "明亮"
+    ],
+    "storyteller": 5,
+    "naturalness": 6.5,
+    "fit": 5.5,
+    "note": "清晰自然，声线略偏明亮。"
+   },
+   {
+    "label": "样本5",
+    "gender": "male",
+    "timbre": [
+     "醇厚",
+     "低沉"
+    ],
+    "storyteller": 6,
+    "naturalness": 6,
+    "fit": 6,
+    "note": "悬念感足，演绎稍显戏剧化。"
+   },
+   {
+    "label": "样本6",
+    "gender": "male",
+    "timbre": [
+     "轻柔",
+     "低沉"
+    ],
+    "storyteller": 3,
+    "naturalness": 7,
+    "fit": 7,
+    "note": "低声耳语，自然贴耳有温度。"
+   },
+   {
+    "label": "样本7",
+    "gender": "female",
+    "timbre": [
+     "柔美",
+     "甜润"
+    ],
+    "storyteller": 4.5,
+    "naturalness": 6.5,
+    "fit": 6,
+    "note": "温柔自然，略带轻松悬念。"
+   },
+   {
+    "label": "样本8",
+    "gender": "male",
+    "timbre": [
+     "清爽",
+     "明快"
+    ],
+    "storyteller": 4,
+    "naturalness": 6.5,
+    "fit": 5,
+    "note": "口语自然，但缺少低语悬念。"
+   },
+   {
+    "label": "样本9",
+    "gender": "male",
+    "timbre": [
+     "浑厚",
+     "磁性"
+    ],
+    "storyteller": 6.5,
+    "naturalness": 5.5,
+    "fit": 4,
+    "note": "播音感较重，缺乏贴近感。"
+   },
+   {
+    "label": "样本10",
+    "gender": "male",
+    "timbre": [
+     "沉稳",
+     "平实"
+    ],
+    "storyteller": 5,
+    "naturalness": 5.5,
+    "fit": 5,
+    "note": "平稳克制，情感温度偏低。"
+   },
+   {
+    "label": "样本11",
+    "gender": "male",
+    "timbre": [
+     "厚重",
+     "饱满"
+    ],
+    "storyteller": 7,
+    "naturalness": 5,
+    "fit": 3.5,
+    "note": "有声书腔明显，略显厚重。"
+   },
+   {
+    "label": "样本12",
+    "gender": "male",
+    "timbre": [
+     "端正",
+     "沉稳"
+    ],
+    "storyteller": 7,
+    "naturalness": 4,
+    "fit": 3,
+    "note": "停顿生硬，播音腔过重。"
+   },
+   {
+    "label": "样本13",
+    "gender": "male",
+    "timbre": [
+     "温和",
+     "松弛"
+    ],
+    "storyteller": 3.5,
+    "naturalness": 7,
+    "fit": 7,
+    "note": "松弛自然，贴近旁白需求。"
+   },
+   {
+    "label": "样本14",
+    "gender": "male",
+    "timbre": [
+     "明亮",
+     "爽利"
+    ],
+    "storyteller": 4.5,
+    "naturalness": 6,
+    "fit": 4,
+    "note": "口语偏快，缺乏平静悬念。"
+   },
+   {
+    "label": "样本15",
+    "gender": "male",
+    "timbre": [
+     "洪亮",
+     "利落"
+    ],
+    "storyteller": 6.5,
+    "naturalness": 6,
+    "fit": 3.5,
+    "note": "语调偏扬，缺少低沉感。"
+   }
+  ],
+  "least_storyteller_order": [
+   "样本6",
+   "样本13",
+   "样本3",
+   "样本8",
+   "样本7",
+   "样本14",
+   "样本4",
+   "样本10",
+   "样本2",
+   "样本1",
+   "样本5",
+   "样本15",
+   "样本9",
+   "样本11",
+   "样本12"
+  ],
+  "best_fit_order": [
+   "样本6",
+   "样本13",
+   "样本3",
+   "样本2",
+   "样本7",
+   "样本5",
+   "样本4",
+   "样本8",
+   "样本10",
+   "样本1",
+   "样本9",
+   "样本14",
+   "样本11",
+   "样本15",
+   "样本12"
+  ]
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 6863,
+   "candidatesTokenCount": 1458,
+   "totalTokenCount": 12537,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 1458
+    }
+   ],
+   "thoughtsTokenCount": 4216
+  },
+  "finish": "STOP",
+  "seconds": 52.7
+ },
+ "order": [
+  "narr_07_儒雅青年",
+  "narr_05_高冷沉稳",
+  "narr_02_云舟",
+  "narr_13_文静毛毛",
+  "narr_03_儒雅逸辰",
+  "narr_01_深夜播客",
+  "narr_12_知性灿灿",
+  "narr_10_悠悠君子",
+  "narr_R1_悬疑解说_旧语气",
+  "narr_11_醇厚低音",
+  "narr_R2_悬疑解说_新语气",
+  "narr_04_磁性解说男声",
+  "narr_06_温暖阿虎",
+  "narr_09_大壹",
+  "narr_08_刘飞"
+ ]
+}

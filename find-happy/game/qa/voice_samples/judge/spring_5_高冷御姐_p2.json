@@ -1,0 +1,48 @@
+{
+ "result": {
+  "transcript": "屋里切了夜灯，巡检手电给您，您最懂它。电子锁我刚复核过，没坏，所以我才头大呢。",
+  "gender": "female",
+  "age_low": 30,
+  "age_high": 40,
+  "timbre": [
+   "沉稳",
+   "清晰",
+   "干练"
+  ],
+  "pace": "medium",
+  "naturalness": 8.5,
+  "clarity": 9,
+  "artefacts": [],
+  "misread": [],
+  "fit": {
+   "A": {
+    "score": 9,
+    "reason": "成熟女声，音色沉稳清晰、自然专业，非常符合高档酒店大堂经理的设定。"
+   },
+   "B": {
+    "score": 0,
+    "reason": "性别与年龄完全不符，该声音为成熟女声，而非偏老的成熟男声。"
+   },
+   "C": {
+    "score": 0,
+    "reason": "性别与年龄完全不符，该声音为成熟女声，而非年轻青年男声。"
+   }
+  }
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 898,
+   "candidatesTokenCount": 246,
+   "totalTokenCount": 1707,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 246
+    }
+   ],
+   "thoughtsTokenCount": 563
+  },
+  "finish": "STOP",
+  "seconds": 12.2
+ }
+}

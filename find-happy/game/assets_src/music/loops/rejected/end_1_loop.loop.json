@@ -1,0 +1,61 @@
+{
+ "file": "end_1_loop.mp3",
+ "source": "end_1.mp3",
+ "sample_rate": 44100,
+ "channels": 2,
+ "kbps": 96,
+ "bpm_est": 83.85,
+ "beat_s": 0.7156,
+ "loop_len_s": 37.281338,
+ "loop_len_samples": 1644107,
+ "loop_beats": 52.1,
+ "loop_bars_4_4": 13.02,
+ "src_loop_start_s": 10.8659,
+ "src_loop_end_s": 48.1473,
+ "loopStart": 2.862381,
+ "loopEnd": 40.143719,
+ "preroll_s": 2.8624,
+ "postroll_s": 0.5,
+ "fade_in_s": 1.2,
+ "crossfade_s": 0.7156,
+ "seam_corr": 0.024,
+ "file_dur_s": 40.6437,
+ "lufs": -23.6,
+ "lra": 4.5,
+ "true_peak_dbfs": -9.0,
+ "sample_peak_dbfs": -8.81,
+ "gain_db": -8.2,
+ "bytes": 488430,
+ "seam_spec_change": 4.808,
+ "inloop_spec_change_median": 4.919,
+ "inloop_spec_change_p90": 7.228,
+ "ac_peak_lag_s": 37.28133,
+ "ac_runner_up": [
+  0.24763559346639996,
+  37.0794
+ ],
+ "seam_rhythm_residual_ms": 0.9,
+ "seam_rhythm_corr": 0.132,
+ "candidate": {
+  "score": 0.4896,
+  "start_s": 10.08,
+  "len_s": 37.291
+ },
+ "all_candidates": [
+  {
+   "score": 0.4896,
+   "start_s": 10.08,
+   "len_s": 37.291
+  },
+  {
+   "score": 0.4651,
+   "start_s": 16.07,
+   "len_s": 31.904
+  },
+  {
+   "score": 0.4342,
+   "start_s": 10.17,
+   "len_s": 34.737
+  }
+ ]
+}

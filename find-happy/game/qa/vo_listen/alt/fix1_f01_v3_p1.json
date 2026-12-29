@@ -1,0 +1,45 @@
+{
+ "result": {
+  "transcript": "找到了，一楼大堂吧，绿植墙边，画面切给您。",
+  "english_words": [],
+  "gender": "female",
+  "age_low": 22,
+  "age_high": 30,
+  "timbre": [
+   "清亮",
+   "干练",
+   "柔和"
+  ],
+  "pace": "medium",
+  "delivery": "语气专业干练，带有汇报时的轻微紧迫感。",
+  "emotion_tags": [
+   "专注",
+   "干练",
+   "紧迫"
+  ],
+  "naturalness": 7,
+  "clarity": 7,
+  "robotic": false,
+  "clipped_start": false,
+  "clipped_end": false,
+  "artefacts": [],
+  "misread": [],
+  "long_pauses": []
+ },
+ "meta": {
+  "usage": {
+   "promptTokenCount": 791,
+   "candidatesTokenCount": 195,
+   "totalTokenCount": 1654,
+   "candidatesTokensDetails": [
+    {
+     "modality": "TEXT",
+     "tokenCount": 195
+    }
+   ],
+   "thoughtsTokenCount": 668
+  },
+  "finish": "STOP",
+  "seconds": 14.7
+ }
+}

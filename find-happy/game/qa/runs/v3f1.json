@@ -1,0 +1,2169 @@
+{
+  "seconds": 146,
+  "final": true,
+  "clues": 7,
+  "problems": [],
+  "shots": [
+    ".playwright-mcp/v3f1-01-start.jpg",
+    ".playwright-mcp/v3f1-02-call.jpg",
+    ".playwright-mcp/v3f1-03-call-answered.jpg",
+    ".playwright-mcp/v3f1-04-witness.jpg",
+    ".playwright-mcp/v3f1-05-witness.jpg",
+    ".playwright-mcp/v3f1-06-witness.jpg",
+    ".playwright-mcp/v3f1-07-witness.jpg",
+    ".playwright-mcp/v3f1-08-card.jpg",
+    ".playwright-mcp/v3f1-09-scene-s1.jpg",
+    ".playwright-mcp/v3f1-10-witness.jpg",
+    ".playwright-mcp/v3f1-11-prompt.jpg",
+    ".playwright-mcp/v3f1-12-after-tap.jpg",
+    ".playwright-mcp/v3f1-13-prompt.jpg",
+    ".playwright-mcp/v3f1-14-after-hold.jpg",
+    ".playwright-mcp/v3f1-15-witness.jpg",
+    ".playwright-mcp/v3f1-16-witness.jpg",
+    ".playwright-mcp/v3f1-17-card.jpg",
+    ".playwright-mcp/v3f1-18-scene-s2.jpg",
+    ".playwright-mcp/v3f1-19-witness.jpg",
+    ".playwright-mcp/v3f1-20-witness.jpg",
+    ".playwright-mcp/v3f1-21-choice.jpg",
+    ".playwright-mcp/v3f1-22-witness.jpg",
+    ".playwright-mcp/v3f1-23-witness.jpg",
+    ".playwright-mcp/v3f1-24-explore.jpg",
+    ".playwright-mcp/v3f1-25-hotspot-lit.jpg",
+    ".playwright-mcp/v3f1-26-closeup.jpg",
+    ".playwright-mcp/v3f1-27-closeup.jpg",
+    ".playwright-mcp/v3f1-28-explore.jpg",
+    ".playwright-mcp/v3f1-29-hotspot-lit.jpg",
+    ".playwright-mcp/v3f1-30-closeup.jpg",
+    ".playwright-mcp/v3f1-31-closeup.jpg",
+    ".playwright-mcp/v3f1-32-explore.jpg",
+    ".playwright-mcp/v3f1-33-hotspot-lit.jpg",
+    ".playwright-mcp/v3f1-34-closeup.jpg",
+    ".playwright-mcp/v3f1-35-closeup.jpg",
+    ".playwright-mcp/v3f1-36-explore.jpg",
+    ".playwright-mcp/v3f1-37-witness.jpg",
+    ".playwright-mcp/v3f1-38-witness.jpg",
+    ".playwright-mcp/v3f1-39-witness.jpg",
+    ".playwright-mcp/v3f1-40-witness.jpg",
+    ".playwright-mcp/v3f1-41-witness.jpg",
+    ".playwright-mcp/v3f1-42-witness.jpg",
+    ".playwright-mcp/v3f1-43-puzzle-pick.jpg",
+    ".playwright-mcp/v3f1-44-puzzle-wrong-spring.jpg",
+    ".playwright-mcp/v3f1-45-puzzle-wrong-mo.jpg",
+    ".playwright-mcp/v3f1-46-puzzle-ok.jpg",
+    ".playwright-mcp/v3f1-47-witness.jpg",
+    ".playwright-mcp/v3f1-48-witness.jpg",
+    ".playwright-mcp/v3f1-49-witness.jpg",
+    ".playwright-mcp/v3f1-50-card.jpg",
+    ".playwright-mcp/v3f1-51-scene-s3.jpg",
+    ".playwright-mcp/v3f1-52-witness.jpg",
+    ".playwright-mcp/v3f1-53-witness.jpg",
+    ".playwright-mcp/v3f1-54-scene-s3g.jpg",
+    ".playwright-mcp/v3f1-55-fog.jpg",
+    ".playwright-mcp/v3f1-56-fog-half.jpg",
+    ".playwright-mcp/v3f1-57-fog-clear.jpg",
+    ".playwright-mcp/v3f1-58-scene-s3.jpg",
+    ".playwright-mcp/v3f1-59-explore.jpg",
+    ".playwright-mcp/v3f1-60-closeup.jpg",
+    ".playwright-mcp/v3f1-61-closeup.jpg",
+    ".playwright-mcp/v3f1-62-explore.jpg",
+    ".playwright-mcp/v3f1-63-closeup.jpg",
+    ".playwright-mcp/v3f1-64-closeup.jpg",
+    ".playwright-mcp/v3f1-65-explore.jpg",
+    ".playwright-mcp/v3f1-66-witness.jpg",
+    ".playwright-mcp/v3f1-67-puzzle-order.jpg",
+    ".playwright-mcp/v3f1-68-puzzle-wrong1.jpg",
+    ".playwright-mcp/v3f1-69-puzzle-wrong2.jpg",
+    ".playwright-mcp/v3f1-70-puzzle-ok.jpg",
+    ".playwright-mcp/v3f1-71-choice.jpg",
+    ".playwright-mcp/v3f1-72-witness.jpg",
+    ".playwright-mcp/v3f1-73-witness.jpg",
+    ".playwright-mcp/v3f1-74-call.jpg",
+    ".playwright-mcp/v3f1-75-call-answered.jpg",
+    ".playwright-mcp/v3f1-76-witness.jpg",
+    ".playwright-mcp/v3f1-77-witness.jpg",
+    ".playwright-mcp/v3f1-78-card.jpg",
+    ".playwright-mcp/v3f1-79-scene-s4.jpg",
+    ".playwright-mcp/v3f1-80-prompt.jpg",
+    ".playwright-mcp/v3f1-81-after-tap.jpg",
+    ".playwright-mcp/v3f1-82-witness.jpg",
+    ".playwright-mcp/v3f1-83-witness.jpg",
+    ".playwright-mcp/v3f1-84-hotspot-lit.jpg",
+    ".playwright-mcp/v3f1-85-closeup.jpg",
+    ".playwright-mcp/v3f1-86-closeup.jpg",
+    ".playwright-mcp/v3f1-87-explore.jpg",
+    ".playwright-mcp/v3f1-88-witness.jpg",
+    ".playwright-mcp/v3f1-89-choice.jpg",
+    ".playwright-mcp/v3f1-90-witness.jpg",
+    ".playwright-mcp/v3f1-91-witness.jpg",
+    ".playwright-mcp/v3f1-92-invite.jpg",
+    ".playwright-mcp/v3f1-93-prompt.jpg",
+    ".playwright-mcp/v3f1-94-after-tap.jpg",
+    ".playwright-mcp/v3f1-95-invite.jpg",
+    ".playwright-mcp/v3f1-96-accepted.jpg",
+    ".playwright-mcp/v3f1-97-final.jpg",
+    ".playwright-mcp/v3f1-98-notebook.jpg"
+  ],
+  "events": [
+    "2.7s label opening",
+    "3.2s scene s0",
+    "3.2s call 上海临港凯悦酒店",
+    "6.7s line o01 金大牙先生您好，我是上海临港凯悦",
+    "7.8s line o02 Happy 从 808 房里不见",
+    "9.0s line o03 入住的客人电话一直没人接，登记单",
+    "10.3s label prologue",
+    "10.3s card 最后的画面",
+    "12.3s freeze happy stage",
+    "12.3s scene s1",
+    "14.1s line p01 房里的宠物摄像头留了最后一段回放",
+    "15.2s label replay",
+    "15.2s act tap 点一下，播放回放",
+    "17.3s freeze  ",
+    "17.3s line n01 20:44 的回放里，它乖乖坐在",
+    "17.4s label call",
+    "17.4s act hold 按住，把回放的声音调大",
+    "20.6s sys 回放里有人喊了一声：Happy",
+    "21.1s line n02 你把声音调大，听见有人叫了一声 ",
+    "21.4s label tear",
+    "21.4s freeze happy ",
+    "23.7s freeze  ",
+    "24.2s sys 回放结束",
+    "24.7s line n03 画面卡了几秒，等恢复的时候地毯上",
+    "26.0s line p02 这一声我们也听见了，可今晚当班的",
+    "27.4s label ch1",
+    "27.4s card 锁着的 808",
+    "29.6s scene s2",
+    "32.4s line a01 我现在就在 808，屋里没人以后",
+    "33.5s label reply1",
+    "33.5s choice",
+    "35.9s line a03 客房的同事说它特别黏人，住进来这",
+    "37.6s label torch",
+    "39.2s hotspot h_towel",
+    "39.2s line n04 扶手椅上团着一条白毛巾，夜灯底下",
+    "40.7s clue c1",
+    "44.7s hotspot h_toy",
+    "44.7s line n05 门边的地上掉着它的小金毛玩偶，它",
+    "46.2s clue c2",
+    "50.2s hotspot h_bag",
+    "50.2s line n06 玄关柜上放着一只美团外卖袋，里面",
+    "51.7s clue c3",
+    "54.4s label testimony",
+    "55.4s line a07 门锁记录我核对过，今晚只在 20",
+    "57.5s line a08 订单备注写着放进玄关就行，我放好",
+    "59.6s line a09 大概 20:55 那会儿，我在二",
+    "60.7s label puzzle1",
+    "60.7s puzzle pick",
+    "64.8s line a11 哎呀，原来那是条毛巾，怪不得我关",
+    "66.9s line a12 那它就是趁开门溜出去的，走得太急",
+    "68.0s line n07 可它平时连房门口都不肯去，今晚到",
+    "69.0s label ch2",
+    "69.0s card 二楼的小爪印",
+    "71.2s scene s3",
+    "74.0s line b01 金大牙先生您好，我是二楼廊吧的调",
+    "75.1s label glass",
+    "75.6s scene s3g",
+    "77.4s wipe",
+    "81.5s line n08 你擦掉水汽，玻璃上露出一个湿鼻印",
+    "81.6s clue c4",
+    "82.1s scene s3",
+    "83.9s label bar",
+    "86.4s hotspot h_steak",
+    "86.4s line n09 吧台上这碟熟成牛排粒是调酒师特意",
+    "87.9s clue c5",
+    "91.8s hotspot h_monitor",
+    "91.8s line n10 吧台边的监控屏停在 20:56，",
+    "93.3s clue c6",
+    "95.8s line b06 牛排是我特意给它留的，它闻都没闻",
+    "96.9s label puzzle2",
+    "96.9s puzzle order",
+    "103.7s label reply2",
+    "103.7s choice",
+    "106.2s line b09 我也这么想，它每到一个地方都先竖",
+    "107.3s line n11 可叫它的那个人到底是谁，从八楼查",
+    "108.0s label finale",
+    "108.8s call 上海临港凯悦酒店",
+    "112.3s line f01 金大牙先生，一楼大堂的摄像头刚刚",
+    "113.4s card 一闪而过",
+    "115.6s scene s4",
+    "118.7s label zoom",
+    "118.7s act tap 点一下，放大画面",
+    "120.7s line n12 你放大画面，看见它坐在大堂吧的圆",
+    "120.9s label gone",
+    "122.4s line n13 画面晃了一下，再看清的时候，坐垫",
+    "123.8s line f05 我们同事看到监控就赶过去了，还是",
+    "124.9s label cushion",
+    "125.8s hotspot h_cushion",
+    "125.8s line n14 坐垫中间有一圈浅浅的压痕，上面还",
+    "127.3s clue c7",
+    "129.8s line f07 酒店的出口我们都有人看着，它肯定",
+    "130.9s label reply3",
+    "130.9s choice",
+    "133.3s line f09 那太好了，它认得您，说不定您一到",
+    "134.5s line n15 线上能调出来的画面只到这里，Ha",
+    "134.7s line n16 它一晚上不吃不喝，尾巴却一直在摇",
+    "135.8s label invite",
+    "135.8s invite",
+    "138.2s line n17 不着急，12 月 31 日之前想",
+    "138.3s act tap 点一下，重新打开邀请",
+    "142.4s final"
+  ],
+  "texts": [
+    [
+      "回放",
+      "feedRec"
+    ],
+    [
+      "PET CAM 808",
+      "feedLabel"
+    ],
+    [
+      "20:44:31",
+      "feedTime"
+    ],
+    [
+      "一 桩 室 内 失 踪 案",
+      "stKick"
+    ],
+    [
+      "寻找 Happy",
+      "stTitle"
+    ],
+    [
+      "一只小白狗，从锁着的客房里消失了",
+      "stSub"
+    ],
+    [
+      "轻触开始",
+      "stGoText"
+    ],
+    [
+      "建议打开声音，约 5 分钟",
+      "tip"
+    ],
+    [
+      "正在调取案卷",
+      "loadText"
+    ],
+    [
+      "来电",
+      "callKick"
+    ],
+    [
+      "上海临港凯悦酒店",
+      "callFrom"
+    ],
+    [
+      "大堂经理 Spring",
+      "callSub"
+    ],
+    [
+      "右滑接听",
+      "callHint"
+    ],
+    [
+      "已接通",
+      "callHint"
+    ],
+    [
+      "Spring",
+      "witName"
+    ],
+    [
+      "通话中　大堂经理",
+      "witRole"
+    ],
+    [
+      "金大牙先生您好，我是上海临港凯悦酒店的 Spring，",
+      "subText"
+    ],
+    [
+      "Happy 从 808 房里不见了，门是锁着的，",
+      "subText"
+    ],
+    [
+      "入住的客人电话一直没人接，登记单上的紧急联系人是您，",
+      "subText"
+    ],
+    [
+      "序 章",
+      "cardKick"
+    ],
+    [
+      "最后的画面",
+      "cardTitle"
+    ],
+    [
+      "808 客房　20:44",
+      "cardSub"
+    ],
+    [
+      "序章　808 回放",
+      "chapter"
+    ],
+    [
+      "0",
+      "clueCount"
+    ],
+    [
+      "房里的宠物摄像头留了最后一段回放，我发到您手机上了，您先看看。",
+      "subText"
+    ],
+    [
+      "点一下，播放回放",
+      "promptText"
+    ],
+    [
+      "20:44:32",
+      "feedTime"
+    ],
+    [
+      "20:44 的回放里，它乖乖坐在地毯上冲着镜头摇尾巴，屋里什么动静也没有。",
+      "subText"
+    ],
+    [
+      "按住，把回放的声音调大",
+      "promptText"
+    ],
+    [
+      "20:44:33",
+      "feedTime"
+    ],
+    [
+      "回放里有人喊了一声：Happy",
+      "feedSys"
+    ],
+    [
+      "20:44:34",
+      "feedTime"
+    ],
+    [
+      "你把声音调大，听见有人叫了一声 Happy，它歪着头盯着镜头，尾巴摇得更快了。",
+      "subText"
+    ],
+    [
+      "20:44:35",
+      "feedTime"
+    ],
+    [
+      "20:45:07",
+      "feedTime"
+    ],
+    [
+      "回放结束",
+      "feedSys"
+    ],
+    [
+      "20:45:08",
+      "feedTime"
+    ],
+    [
+      "画面卡了几秒，等恢复的时候地毯上已经空了，时间停在 20:45。",
+      "subText"
+    ],
+    [
+      "这一声我们也听见了，可今晚当班的同事我都问过，没有一个人叫过它。",
+      "subText"
+    ],
+    [
+      "20:45:09",
+      "feedTime"
+    ],
+    [
+      "20:45:10",
+      "feedTime"
+    ],
+    [
+      "第 一 章",
+      "cardKick"
+    ],
+    [
+      "锁着的 808",
+      "cardTitle"
+    ],
+    [
+      "808 客房　21:00",
+      "cardSub"
+    ],
+    [
+      "20:45:11",
+      "feedTime"
+    ],
+    [
+      "20:45:12",
+      "feedTime"
+    ],
+    [
+      "20:45:13",
+      "feedTime"
+    ],
+    [
+      "第一章　808 客房",
+      "chapter"
+    ],
+    [
+      "我现在就在 808，屋里没人以后灯自动转成了夜灯，",
+      "subText"
+    ],
+    [
+      "先问哪一句？",
+      "q"
+    ],
+    [
+      "门锁查过了吗",
+      "BUTTON"
+    ],
+    [
+      "它平时爱往外跑吗",
+      "BUTTON"
+    ],
+    [
+      "客房的同事说它特别黏人，住进来这几天连房门口都不肯自己去。",
+      "subText"
+    ],
+    [
+      "扶手椅",
+      "SPAN"
+    ],
+    [
+      "门边",
+      "SPAN"
+    ],
+    [
+      "玄关柜",
+      "SPAN"
+    ],
+    [
+      "拖动手电，照一照屋里可疑的地方",
+      "toast"
+    ],
+    [
+      "扶手椅上的白毛巾",
+      "cuTitle"
+    ],
+    [
+      "扶手椅上团着一条白毛巾，夜灯底下看过去，很像一只蜷着睡觉的小白狗。",
+      "cuText"
+    ],
+    [
+      "轻触继续",
+      "tapmore"
+    ],
+    [
+      "1",
+      "clueCount"
+    ],
+    [
+      "线索",
+      "cuStamp"
+    ],
+    [
+      "门边的小金毛玩偶",
+      "cuTitle"
+    ],
+    [
+      "门边的地上掉着它的小金毛玩偶，它平时走到哪儿都要叼着，今晚却丢在了这儿。",
+      "cuText"
+    ],
+    [
+      "2",
+      "clueCount"
+    ],
+    [
+      "玄关柜上的外卖袋",
+      "cuTitle"
+    ],
+    [
+      "玄关柜上放着一只美团外卖袋，里面的三文鱼罐头还没开封，小票上印着 20:45 送达。",
+      "cuText"
+    ],
+    [
+      "3",
+      "clueCount"
+    ],
+    [
+      "证词　大堂经理",
+      "witRole"
+    ],
+    [
+      "门锁记录我核对过，今晚只在 20:45 开过一次，之后就再没动过。",
+      "subText"
+    ],
+    [
+      "礼宾员",
+      "witName"
+    ],
+    [
+      "证词　礼宾部",
+      "witRole"
+    ],
+    [
+      "订单备注写着放进玄关就行，我放好就带上门走了，",
+      "subText"
+    ],
+    [
+      "调酒师",
+      "witName"
+    ],
+    [
+      "证词　二楼廊吧",
+      "witRole"
+    ],
+    [
+      "大概 20:55 那会儿，",
+      "subText"
+    ],
+    [
+      "指认破绽",
+      "pzTab"
+    ],
+    [
+      "哪一句对不上",
+      "pzTitle"
+    ],
+    [
+      "门整晚只开过一次，它是怎么出去的？点出和线索对不上的那句话。",
+      "pzAsk"
+    ],
+    [
+      "Spring　大堂经理",
+      "SMALL"
+    ],
+    [
+      "门锁今晚只在 20:45 开过一次。",
+      "SPAN"
+    ],
+    [
+      "礼宾员　礼宾部",
+      "SMALL"
+    ],
+    [
+      "放外卖的时候，它在扶手椅上睡觉。",
+      "SPAN"
+    ],
+    [
+      "调酒师　二楼廊吧",
+      "SMALL"
+    ],
+    [
+      "20:55，有小爪子从吧台前跑过。",
+      "SPAN"
+    ],
+    [
+      "门锁记录和外卖小票的时间对得上，再想想扶手椅上放的是什么。",
+      "pzFb"
+    ],
+    [
+      "调酒师只是听见了动静，再想想扶手椅上放的是什么。",
+      "pzFb"
+    ],
+    [
+      "礼宾员在暗处看到的，其实是那条白毛巾。",
+      "pzFb"
+    ],
+    [
+      "通话中　礼宾部",
+      "witRole"
+    ],
+    [
+      "哎呀，原来那是条毛巾，",
+      "subText"
+    ],
+    [
+      "那它就是趁开门溜出去的，走得太急，连最宝贝的玩偶都没顾上叼。",
+      "subText"
+    ],
+    [
+      "可它平时连房门口都不肯去，今晚到底是谁把它叫出去的？",
+      "subText"
+    ],
+    [
+      "第 二 章",
+      "cardKick"
+    ],
+    [
+      "二楼的小爪印",
+      "cardTitle"
+    ],
+    [
+      "二楼廊吧　21:04",
+      "cardSub"
+    ],
+    [
+      "第二章　二楼廊吧",
+      "chapter"
+    ],
+    [
+      "通话中　二楼廊吧",
+      "witRole"
+    ],
+    [
+      "金大牙先生您好，我是二楼廊吧的调酒师，它刚才来过我这儿，",
+      "subText"
+    ],
+    [
+      "来回擦，抹掉玻璃上的水汽",
+      "promptText"
+    ],
+    [
+      "你擦掉水汽，玻璃上露出一个湿鼻印和一个小爪印，它刚才就扒在这儿往楼下看。",
+      "subText"
+    ],
+    [
+      "4",
+      "clueCount"
+    ],
+    [
+      "线索：玻璃上的鼻印",
+      "toast"
+    ],
+    [
+      "吧台",
+      "SPAN"
+    ],
+    [
+      "监控屏",
+      "SPAN"
+    ],
+    [
+      "点一点发亮的地方",
+      "toast"
+    ],
+    [
+      "一口没动的牛排粒",
+      "cuTitle"
+    ],
+    [
+      "吧台上这碟熟成牛排粒是调酒师特意留给它的，盘子里的肉一口都没少。",
+      "cuText"
+    ],
+    [
+      "5",
+      "clueCount"
+    ],
+    [
+      "吧台边的监控屏",
+      "cuTitle"
+    ],
+    [
+      "吧台边的监控屏停在 20:56，画面里它竖着耳朵站在楼梯口，下一帧就看不见了。",
+      "cuText"
+    ],
+    [
+      "6",
+      "clueCount"
+    ],
+    [
+      "牛排是我特意给它留的，它闻都没闻就往楼梯那边去了，",
+      "subText"
+    ],
+    [
+      "还原路线",
+      "pzTab"
+    ],
+    [
+      "它今晚的路线",
+      "pzTitle"
+    ],
+    [
+      "按时间先后，依次点出它今晚到过的地方。",
+      "pzAsk"
+    ],
+    [
+      "二楼廊吧",
+      "SMALL"
+    ],
+    [
+      "没碰牛排，扒着玻璃往楼下看",
+      "SPAN"
+    ],
+    [
+      "808 镜头前",
+      "SMALL"
+    ],
+    [
+      "有人叫它，它歪着头听",
+      "SPAN"
+    ],
+    [
+      "808 房门口",
+      "SMALL"
+    ],
+    [
+      "趁送外卖开门溜了出去",
+      "SPAN"
+    ],
+    [
+      "顺序不对，想想它是先听见有人叫它，还是先跑出了门。",
+      "pzFb"
+    ],
+    [
+      "先是 808 镜头前，再是房门口，最后才到二楼廊吧。",
+      "pzFb"
+    ],
+    [
+      "从 808 到二楼廊吧，它今晚的路线连上了。",
+      "pzFb"
+    ],
+    [
+      "它不吃不喝满楼跑，是在找什么？",
+      "q"
+    ],
+    [
+      "找更好吃的",
+      "BUTTON"
+    ],
+    [
+      "找叫它的那个人",
+      "BUTTON"
+    ],
+    [
+      "我也这么想，它每到一个地方都先竖着耳朵听，",
+      "subText"
+    ],
+    [
+      "可叫它的那个人到底是谁，从八楼查到二楼，没有一个镜头拍到过。",
+      "subText"
+    ],
+    [
+      "金大牙先生，一楼大堂的摄像头刚刚拍到它了，我马上把画面切给您。",
+      "subText"
+    ],
+    [
+      "终 章",
+      "cardKick"
+    ],
+    [
+      "一闪而过",
+      "cardTitle"
+    ],
+    [
+      "一楼大堂吧　21:08",
+      "cardSub"
+    ],
+    [
+      "REC",
+      "feedRec"
+    ],
+    [
+      "LIVE 大堂吧",
+      "feedLabel"
+    ],
+    [
+      "21:08:12",
+      "feedTime"
+    ],
+    [
+      "终章　一楼大堂吧",
+      "chapter"
+    ],
+    [
+      "21:08:13",
+      "feedTime"
+    ],
+    [
+      "21:08:14",
+      "feedTime"
+    ],
+    [
+      "点一下，放大画面",
+      "promptText"
+    ],
+    [
+      "21:08:15",
+      "feedTime"
+    ],
+    [
+      "你放大画面，看见它坐在大堂吧的圆坐垫上东张西望，尾巴摇个不停，像是在等谁。",
+      "subText"
+    ],
+    [
+      "21:08:16",
+      "feedTime"
+    ],
+    [
+      "21:08:20",
+      "feedTime"
+    ],
+    [
+      "21:08:21",
+      "feedTime"
+    ],
+    [
+      "画面晃了一下，再看清的时候，坐垫上已经空了。",
+      "subText"
+    ],
+    [
+      "21:08:22",
+      "feedTime"
+    ],
+    [
+      "我们同事看到监控就赶过去了，还是晚了一步，坐垫摸着都还是热的。",
+      "subText"
+    ],
+    [
+      "21:08:23",
+      "feedTime"
+    ],
+    [
+      "坐垫",
+      "SPAN"
+    ],
+    [
+      "点一点坐垫，看看它留下了什么",
+      "toast"
+    ],
+    [
+      "21:08:24",
+      "feedTime"
+    ],
+    [
+      "坐垫上的白毛",
+      "cuTitle"
+    ],
+    [
+      "坐垫中间有一圈浅浅的压痕，上面还沾着一小撮白毛。",
+      "cuText"
+    ],
+    [
+      "21:08:25",
+      "feedTime"
+    ],
+    [
+      "7",
+      "clueCount"
+    ],
+    [
+      "21:08:26",
+      "feedTime"
+    ],
+    [
+      "21:08:27",
+      "feedTime"
+    ],
+    [
+      "21:08:28",
+      "feedTime"
+    ],
+    [
+      "酒店的出口我们都有人看着，它肯定还在楼里，就是我们怎么找都慢它一步。",
+      "subText"
+    ],
+    [
+      "21:08:29",
+      "feedTime"
+    ],
+    [
+      "接下来怎么办？",
+      "q"
+    ],
+    [
+      "请酒店接着找",
+      "BUTTON"
+    ],
+    [
+      "亲自去一趟",
+      "BUTTON"
+    ],
+    [
+      "21:08:30",
+      "feedTime"
+    ],
+    [
+      "21:08:31",
+      "feedTime"
+    ],
+    [
+      "那太好了，它认得您，说不定您一到，它自己就跑出来了。",
+      "subText"
+    ],
+    [
+      "21:08:32",
+      "feedTime"
+    ],
+    [
+      "21:08:33",
+      "feedTime"
+    ],
+    [
+      "线上能调出来的画面只到这里，Happy 还在酒店里，叫它的那个人也没有找到。",
+      "subText"
+    ],
+    [
+      "它一晚上不吃不喝，尾巴却一直在摇，剩下的，得你亲自去酒店里找了。",
+      "subText"
+    ],
+    [
+      "未 结 案 件",
+      "ivKick"
+    ],
+    [
+      "Happy 还没找到",
+      "ivTitle"
+    ],
+    [
+      "12.31",
+      "ivDate"
+    ],
+    [
+      "线上能查的都查完了，Happy 还没找到。12 月 31 日，请你来上海临港凯悦酒店，接着找它。",
+      "ivBody"
+    ],
+    [
+      "接受邀请",
+      "ivYes"
+    ],
+    [
+      "再想想",
+      "ivNo"
+    ],
+    [
+      "不着急，12 月 31 日之前想好了，随时可以再打开这份邀请。",
+      "subText"
+    ],
+    [
+      "点一下，重新打开邀请",
+      "promptText"
+    ],
+    [
+      "还是再想想",
+      "ivNo"
+    ],
+    [
+      "邀 请 已 接 受",
+      "fnKick"
+    ],
+    [
+      "12 月 31 日见",
+      "fnTitle"
+    ],
+    [
+      "上海临港凯悦酒店\n寻找 Happy",
+      "fnBody"
+    ],
+    [
+      "CASE OPEN",
+      "fnFoot"
+    ],
+    [
+      "再玩一次",
+      "fnAgain"
+    ],
+    [
+      "线索簿",
+      "H3"
+    ],
+    [
+      "×",
+      "nbClose"
+    ],
+    [
+      "团在扶手椅上，暗处看着像睡着的 Happy。",
+      "SPAN"
+    ],
+    [
+      "它平时走到哪儿叼到哪儿，今晚掉在了门边。",
+      "SPAN"
+    ],
+    [
+      "没开封的外卖",
+      "B"
+    ],
+    [
+      "美团送来的三文鱼罐头没开封，20:45 送达。",
+      "SPAN"
+    ],
+    [
+      "玻璃上的鼻印",
+      "B"
+    ],
+    [
+      "廊吧玻璃上的鼻印和爪印，正对着楼下。",
+      "SPAN"
+    ],
+    [
+      "没动过的牛排粒",
+      "B"
+    ],
+    [
+      "调酒师特意留的熟成牛排粒，它一口没碰。",
+      "SPAN"
+    ],
+    [
+      "楼梯口的监控",
+      "B"
+    ],
+    [
+      "20:56 它竖着耳朵站在楼梯口，转眼就不见了。",
+      "SPAN"
+    ],
+    [
+      "大堂吧的圆坐垫上有压痕，还沾着一小撮白毛。",
+      "SPAN"
+    ]
+  ],
+  "tl": [
+    [
+      828,
+      "veil transitionend"
+    ],
+    [
+      2914,
+      "start"
+    ],
+    [
+      3332,
+      "ring"
+    ],
+    [
+      4745,
+      "answer"
+    ],
+    [
+      6168,
+      "vo o01 5.85"
+    ],
+    [
+      7718,
+      "voskip o01"
+    ],
+    [
+      7905,
+      "vo o02 6.07"
+    ],
+    [
+      8828,
+      "voskip o02"
+    ],
+    [
+      9021,
+      "vo o03 6.71"
+    ],
+    [
+      9947,
+      "voskip o03"
+    ],
+    [
+      13457,
+      "vo p01 5.75"
+    ],
+    [
+      15079,
+      "voskip p01"
+    ],
+    [
+      17182,
+      "narr n01 5.14"
+    ],
+    [
+      17516,
+      "voskip n01"
+    ],
+    [
+      19043,
+      "clip x01"
+    ],
+    [
+      21147,
+      "narr n02 5.43"
+    ],
+    [
+      21494,
+      "voskip n02"
+    ],
+    [
+      24838,
+      "narr n03 4.43"
+    ],
+    [
+      25175,
+      "voskip n03"
+    ],
+    [
+      25594,
+      "vo p02 5.78"
+    ],
+    [
+      27020,
+      "voskip p02"
+    ],
+    [
+      31709,
+      "vo a01 6.93"
+    ],
+    [
+      33355,
+      "voskip a01"
+    ],
+    [
+      35289,
+      "vo a03 5.90"
+    ],
+    [
+      36931,
+      "voskip a03"
+    ],
+    [
+      38921,
+      "narr n04 4.71"
+    ],
+    [
+      40554,
+      "voskip n04"
+    ],
+    [
+      44429,
+      "narr n05 5.14"
+    ],
+    [
+      46065,
+      "voskip n05"
+    ],
+    [
+      49940,
+      "narr n06 5.71"
+    ],
+    [
+      51571,
+      "voskip n06"
+    ],
+    [
+      55012,
+      "vo a07 5.78"
+    ],
+    [
+      56403,
+      "voskip a07"
+    ],
+    [
+      56948,
+      "vo a08 8.71"
+    ],
+    [
+      58489,
+      "voskip a08"
+    ],
+    [
+      59031,
+      "vo a09 6.43"
+    ],
+    [
+      60579,
+      "voskip a09"
+    ],
+    [
+      64958,
+      "vo a11 8.38"
+    ],
+    [
+      65749,
+      "voskip a11"
+    ],
+    [
+      66290,
+      "vo a12 5.63"
+    ],
+    [
+      67837,
+      "voskip a12"
+    ],
+    [
+      68020,
+      "narr n07 3.71"
+    ],
+    [
+      68340,
+      "voskip n07"
+    ],
+    [
+      73287,
+      "vo b01 6.75"
+    ],
+    [
+      74981,
+      "voskip b01"
+    ],
+    [
+      79745,
+      "narr n08 5.14"
+    ],
+    [
+      81740,
+      "voskip n08"
+    ],
+    [
+      86128,
+      "narr n09 4.57"
+    ],
+    [
+      87763,
+      "voskip n09"
+    ],
+    [
+      91563,
+      "narr n10 5.43"
+    ],
+    [
+      93204,
+      "voskip n10"
+    ],
+    [
+      95551,
+      "vo b06 7.28"
+    ],
+    [
+      96804,
+      "voskip b06"
+    ],
+    [
+      105541,
+      "vo b09 6.61"
+    ],
+    [
+      107144,
+      "voskip b09"
+    ],
+    [
+      107328,
+      "narr n11 4.29"
+    ],
+    [
+      107649,
+      "voskip n11"
+    ],
+    [
+      109013,
+      "ring"
+    ],
+    [
+      110333,
+      "answer"
+    ],
+    [
+      111746,
+      "vo f01 5.10"
+    ],
+    [
+      113280,
+      "voskip f01"
+    ],
+    [
+      120368,
+      "narr n12 5.29"
+    ],
+    [
+      121004,
+      "voskip n12"
+    ],
+    [
+      122619,
+      "narr n13 3.14"
+    ],
+    [
+      122904,
+      "voskip n13"
+    ],
+    [
+      123324,
+      "vo f05 5.42"
+    ],
+    [
+      124753,
+      "voskip f05"
+    ],
+    [
+      125522,
+      "narr n14 3.43"
+    ],
+    [
+      127170,
+      "voskip n14"
+    ],
+    [
+      129526,
+      "vo f07 6.66"
+    ],
+    [
+      130793,
+      "voskip f07"
+    ],
+    [
+      132719,
+      "vo f09 5.11"
+    ],
+    [
+      134333,
+      "voskip f09"
+    ],
+    [
+      134516,
+      "narr n15 5.29"
+    ],
+    [
+      134836,
+      "voskip n15"
+    ],
+    [
+      134898,
+      "narr n16 4.57"
+    ],
+    [
+      135207,
+      "voskip n16"
+    ],
+    [
+      137951,
+      "narr n17 4.00"
+    ],
+    [
+      138466,
+      "voskip n17"
+    ]
+  ],
+  "wrap": [
+    {
+      "vp": "390x844",
+      "target": "#stSub",
+      "text": "一只小白狗，从锁着的客房里消失了",
+      "lines": [
+        "一只小白狗，从锁着的客房里消失了"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#stSub",
+      "text": "一只小白狗，从锁着的客房里消失了",
+      "lines": [
+        "一只小白狗，从锁着的客房里消失了"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#stSub",
+      "text": "一只小白狗，从锁着的客房里消失了",
+      "lines": [
+        "一只小白狗，从锁着的客房里消失了"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#stSub",
+      "text": "一只小白狗，从锁着的客房里消失了",
+      "lines": [
+        "一只小白狗，从锁着的客房里消失了"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "金大牙先生您好，我是上海临港凯悦酒店的 Spring，",
+      "lines": [
+        "金大牙先生您好，",
+        "我是上海临港凯悦酒店的 Spring，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "Happy 从 808 房里不见了，门是锁着的，",
+      "lines": [
+        "Happy 从 808 房里不见了，",
+        "门是锁着的，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "入住的客人电话一直没人接，登记单上的紧急联系人是您，",
+      "lines": [
+        "入住的客人电话一直没人接，",
+        "登记单上的紧急联系人是您，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "房里的宠物摄像头留了最后一段回放，我发到您手机上了，您先看看。",
+      "lines": [
+        "房里的宠物摄像头留了最后一段回放，",
+        "我发到您手机上了，您先看看。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "20:44 的回放里，它乖乖坐在地毯上冲着镜头摇尾巴，屋里什么动静也没有。",
+      "lines": [
+        "20:44 的回放里，",
+        "它乖乖坐在地毯上冲着镜头摇尾巴，",
+        "屋里什么动静也没有。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "你把声音调大，听见有人叫了一声 Happy，它歪着头盯着镜头，尾巴摇得更快了。",
+      "lines": [
+        "你把声音调大，",
+        "听见有人叫了一声 Happy，",
+        "它歪着头盯着镜头，尾巴摇得更快了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "画面卡了几秒，等恢复的时候地毯上已经空了，时间停在 20:45。",
+      "lines": [
+        "画面卡了几秒，",
+        "等恢复的时候地毯上已经空了，",
+        "时间停在 20:45。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "这一声我们也听见了，可今晚当班的同事我都问过，没有一个人叫过它。",
+      "lines": [
+        "这一声我们也听见了，",
+        "可今晚当班的同事我都问过，",
+        "没有一个人叫过它。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "我现在就在 808，屋里没人以后灯自动转成了夜灯，",
+      "lines": [
+        "我现在就在 808，",
+        "屋里没人以后灯自动转成了夜灯，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#choice .q",
+      "text": "先问哪一句？",
+      "lines": [
+        "先问哪一句？"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "客房的同事说它特别黏人，住进来这几天连房门口都不肯自己去。",
+      "lines": [
+        "客房的同事说它特别黏人，",
+        "住进来这几天连房门口都不肯自己去。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "扶手椅上团着一条白毛巾，夜灯底下看过去，很像一只蜷着睡觉的小白狗。",
+      "lines": [
+        "扶手椅上团着一条白毛巾，",
+        "夜灯底下看过去，",
+        "很像一只蜷着睡觉的小白狗。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "门边的地上掉着它的小金毛玩偶，它平时走到哪儿都要叼着，今晚却丢在了这儿。",
+      "lines": [
+        "门边的地上掉着它的小金毛玩偶，",
+        "它平时走到哪儿都要叼着，",
+        "今晚却丢在了这儿。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "玄关柜上放着一只美团外卖袋，里面的三文鱼罐头还没开封，小票上印着 20:45 送达。",
+      "lines": [
+        "玄关柜上放着一只美团外卖袋，",
+        "里面的三文鱼罐头还没开封，",
+        "小票上印着 20:45 送达。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "门锁记录我核对过，今晚只在 20:45 开过一次，之后就再没动过。",
+      "lines": [
+        "门锁记录我核对过，",
+        "今晚只在 20:45 开过一次，",
+        "之后就再没动过。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "订单备注写着放进玄关就行，我放好就带上门走了，",
+      "lines": [
+        "订单备注写着放进玄关就行，",
+        "我放好就带上门走了，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "大概 20:55 那会儿，",
+      "lines": [
+        "大概 20:55 那会儿，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzAsk",
+      "text": "门整晚只开过一次，它是怎么出去的？点出和线索对不上的那句话。",
+      "lines": [
+        "门整晚只开过一次，它是怎么出去的？",
+        "点出和线索对不上的那句话。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "门锁记录和外卖小票的时间对得上，再想想扶手椅上放的是什么。",
+      "lines": [
+        "门锁记录和外卖小票的时间对得上，",
+        "再想想扶手椅上放的是什么。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "调酒师只是听见了动静，再想想扶手椅上放的是什么。",
+      "lines": [
+        "调酒师只是听见了动静，",
+        "再想想扶手椅上放的是什么。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "礼宾员在暗处看到的，其实是那条白毛巾。",
+      "lines": [
+        "礼宾员在暗处看到的，其实是那条白毛巾。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "哎呀，原来那是条毛巾，",
+      "lines": [
+        "哎呀，原来那是条毛巾，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "那它就是趁开门溜出去的，走得太急，连最宝贝的玩偶都没顾上叼。",
+      "lines": [
+        "那它就是趁开门溜出去的，走得太急，",
+        "连最宝贝的玩偶都没顾上叼。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "可它平时连房门口都不肯去，今晚到底是谁把它叫出去的？",
+      "lines": [
+        "可它平时连房门口都不肯去，",
+        "今晚到底是谁把它叫出去的？"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "金大牙先生您好，我是二楼廊吧的调酒师，它刚才来过我这儿，",
+      "lines": [
+        "金大牙先生您好，",
+        "我是二楼廊吧的调酒师，",
+        "它刚才来过我这儿，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "你擦掉水汽，玻璃上露出一个湿鼻印和一个小爪印，它刚才就扒在这儿往楼下看。",
+      "lines": [
+        "你擦掉水汽，",
+        "玻璃上露出一个湿鼻印和一个小爪印，",
+        "它刚才就扒在这儿往楼下看。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "吧台上这碟熟成牛排粒是调酒师特意留给它的，盘子里的肉一口都没少。",
+      "lines": [
+        "吧台上这碟熟成牛排粒是调酒师特意",
+        "留给它的，盘子里的肉一口都没少。"
+      ],
+      "mid": [
+        {
+          "line": "吧台上这碟熟成牛排粒是调酒师特意",
+          "next": "留给它的，盘子里的肉一口都没少。",
+          "phrase": "吧台上这碟熟成牛排粒是调酒师特意留给它的，",
+          "phraseW": 319,
+          "lineW": 289,
+          "wide": true
+        }
+      ],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "吧台边的监控屏停在 20:56，画面里它竖着耳朵站在楼梯口，下一帧就看不见了。",
+      "lines": [
+        "吧台边的监控屏停在 20:56，",
+        "画面里它竖着耳朵站在楼梯口，",
+        "下一帧就看不见了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "牛排是我特意给它留的，它闻都没闻就往楼梯那边去了，",
+      "lines": [
+        "牛排是我特意给它留的，",
+        "它闻都没闻就往楼梯那边去了，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzAsk",
+      "text": "按时间先后，依次点出它今晚到过的地方。",
+      "lines": [
+        "按时间先后，依次点出它今晚到过的地方。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "顺序不对，想想它是先听见有人叫它，还是先跑出了门。",
+      "lines": [
+        "顺序不对，想想它是先听见有人叫它，",
+        "还是先跑出了门。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "先是 808 镜头前，再是房门口，最后才到二楼廊吧。",
+      "lines": [
+        "先是 808 镜头前，再是房门口，",
+        "最后才到二楼廊吧。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#pzFb",
+      "text": "从 808 到二楼廊吧，它今晚的路线连上了。",
+      "lines": [
+        "从 808 到二楼廊吧，它今晚的路线连上了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#choice .q",
+      "text": "它不吃不喝满楼跑，是在找什么？",
+      "lines": [
+        "它不吃不喝满楼跑，是在找什么？"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "我也这么想，它每到一个地方都先竖着耳朵听，",
+      "lines": [
+        "我也这么想，",
+        "它每到一个地方都先竖着耳朵听，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "可叫它的那个人到底是谁，从八楼查到二楼，没有一个镜头拍到过。",
+      "lines": [
+        "可叫它的那个人到底是谁，",
+        "从八楼查到二楼，",
+        "没有一个镜头拍到过。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "金大牙先生，一楼大堂的摄像头刚刚拍到它了，我马上把画面切给您。",
+      "lines": [
+        "金大牙先生，",
+        "一楼大堂的摄像头刚刚拍到它了，",
+        "我马上把画面切给您。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "你放大画面，看见它坐在大堂吧的圆坐垫上东张西望，尾巴摇个不停，像是在等谁。",
+      "lines": [
+        "你放大画面，看见它坐在大堂",
+        "吧的圆坐垫上东张西望，",
+        "尾巴摇个不停，像是在等谁。"
+      ],
+      "mid": [
+        {
+          "line": "你放大画面，看见它坐在大堂",
+          "next": "吧的圆坐垫上东张西望，",
+          "phrase": "看见它坐在大堂吧的圆坐垫上东张西望，",
+          "phraseW": 320,
+          "lineW": 305,
+          "wide": true
+        }
+      ],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "画面晃了一下，再看清的时候，坐垫上已经空了。",
+      "lines": [
+        "画面晃了一下，再看清的时候，",
+        "坐垫上已经空了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "我们同事看到监控就赶过去了，还是晚了一步，坐垫摸着都还是热的。",
+      "lines": [
+        "我们同事看到监控就赶过去了，",
+        "还是晚了一步，坐垫摸着都还是热的。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#cuText",
+      "text": "坐垫中间有一圈浅浅的压痕，上面还沾着一小撮白毛。",
+      "lines": [
+        "坐垫中间有一圈浅浅的压痕，",
+        "上面还沾着一小撮白毛。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "酒店的出口我们都有人看着，它肯定还在楼里，就是我们怎么找都慢它一步。",
+      "lines": [
+        "酒店的出口我们都有人看着，",
+        "它肯定还在楼里，",
+        "就是我们怎么找都慢它一步。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#choice .q",
+      "text": "接下来怎么办？",
+      "lines": [
+        "接下来怎么办？"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "那太好了，它认得您，说不定您一到，它自己就跑出来了。",
+      "lines": [
+        "那太好了，它认得您，",
+        "说不定您一到，它自己就跑出来了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "线上能调出来的画面只到这里，Happy 还在酒店里，叫它的那个人也没有找到。",
+      "lines": [
+        "线上能调出来的画面只到这里，",
+        "Happy 还在酒店里，",
+        "叫它的那个人也没有找到。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "它一晚上不吃不喝，尾巴却一直在摇，剩下的，得你亲自去酒店里找了。",
+      "lines": [
+        "它一晚上不吃不喝，尾巴却一直在摇，",
+        "剩下的，得你亲自去酒店里找了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#ivBody",
+      "text": "线上能查的都查完了，Happy 还没找到。12 月 31 日，请你来上海临港凯悦酒店，接着找它。",
+      "lines": [
+        "线上能查的都查完了，Happy 还没找到。",
+        "12 月 31 日，",
+        "请你来上海临港凯悦酒店，接着找它。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#subText",
+      "text": "不着急，12 月 31 日之前想好了，随时可以再打开这份邀请。",
+      "lines": [
+        "不着急，12 月 31 日之前想好了，",
+        "随时可以再打开这份邀请。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#fnBody",
+      "text": "上海临港凯悦酒店\n寻找 Happy",
+      "lines": [
+        "上海临港凯悦酒店",
+        "寻找 Happy"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "团在扶手椅上，暗处看着像睡着的 Happy。",
+      "lines": [
+        "团在扶手椅上，暗处看着像睡着的 Happy。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "它平时走到哪儿叼到哪儿，今晚掉在了门边。",
+      "lines": [
+        "它平时走到哪儿叼到哪儿，今晚掉在了门边。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "美团送来的三文鱼罐头没开封，20:45 送达。",
+      "lines": [
+        "美团送来的三文鱼罐头没开封，20:45 送达。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "廊吧玻璃上的鼻印和爪印，正对着楼下。",
+      "lines": [
+        "廊吧玻璃上的鼻印和爪印，正对着楼下。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "调酒师特意留的熟成牛排粒，它一口没碰。",
+      "lines": [
+        "调酒师特意留的熟成牛排粒，它一口没碰。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "20:56 它竖着耳朵站在楼梯口，转眼就不见了。",
+      "lines": [
+        "20:56 它竖着耳朵站在楼梯口，",
+        "转眼就不见了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "20:56 它竖着耳朵站在楼梯口，",
+      "lines": [
+        "20:56 它竖着耳朵站在楼梯口，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "转眼就不见了。",
+      "lines": [
+        "转眼就不见了。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "大堂吧的圆坐垫上有压痕，还沾着一小撮白毛。",
+      "lines": [
+        "大堂吧的圆坐垫上有压痕，",
+        "还沾着一小撮白毛。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "大堂吧的圆坐垫上有压痕，",
+      "lines": [
+        "大堂吧的圆坐垫上有压痕，"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    },
+    {
+      "vp": "390x844",
+      "target": "#nbList span",
+      "text": "还沾着一小撮白毛。",
+      "lines": [
+        "还沾着一小撮白毛。"
+      ],
+      "mid": [],
+      "forbidden": [],
+      "overflow": [],
+      "collide": []
+    }
+  ]
+}
