@@ -1,0 +1,17 @@
+{
+ "name": "dog3_growl",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297059880,
+ "state": "success",
+ "cost": 0.336,
+ "seconds": 16.6,
+ "prompt": "Isolated recording from an animal sound library: a toy terrier playing tug with a sock. A low steady rolling growl, like a small motor purring in the throat, with short breaths between, never opening the mouth, never barking, never screaming. Quiet and playful. No person, no human voice, no imitation, no music. Fifteen seconds.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog3_growl.wav"
+ ],
+ "error": null
+}

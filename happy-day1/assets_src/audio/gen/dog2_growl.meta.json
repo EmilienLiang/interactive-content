@@ -1,0 +1,17 @@
+{
+ "name": "dog2_growl",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297057689,
+ "state": "success",
+ "cost": 0.3468,
+ "seconds": 17.8,
+ "prompt": "A real field recording from a professional animal sound library. No people, no human voice, no human imitation, no music, no background noise, very close microphone, completely dry quiet room. The only animal is one tiny three kilogram Maltese lap dog with a small, high, bright voice. The little dog is holding a rope toy in its teeth and pulling: a continuous, low volume, rattling play growl made deep in a very small throat, rumbling with fast vibration, going slightly up and down with each tug, playful, mouth closed on the toy, about fifteen seconds without pause. No barking, no screaming.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog2_growl.wav"
+ ],
+ "error": null
+}

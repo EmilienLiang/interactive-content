@@ -1,0 +1,17 @@
+{
+ "name": "sfx_paw_pat",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297052487,
+ "state": "success",
+ "cost": 0.2572,
+ "seconds": 29.0,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。小狗柔软的肉垫爪子拍在放着纸的桌面上，「啪嗒」一声，轻、软、短。每次约零点二秒，中间安静一秒，一共十次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_paw_pat.wav"
+ ],
+ "error": null
+}

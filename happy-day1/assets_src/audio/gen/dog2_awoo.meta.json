@@ -1,0 +1,17 @@
+{
+ "name": "dog2_awoo",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297057688,
+ "state": "success",
+ "cost": 0.3584,
+ "seconds": 22.1,
+ "prompt": "A real field recording from a professional animal sound library. No people, no human voice, no human imitation, no music, no background noise, very close microphone, completely dry quiet room. The only animal is one tiny three kilogram Maltese lap dog with a small, high, bright voice. The little dog quietly 'talks back' to its owner: a soft low half howl that starts low, bends up and falls again, mouth almost closed, slightly grumbling, each one about one second, two seconds of silence between them, six times. No barking, no crying, no cat like sound.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog2_awoo.wav"
+ ],
+ "error": null
+}

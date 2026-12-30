@@ -1,0 +1,18 @@
+{
+ "name": "m_end_a",
+ "model": "suno-v6",
+ "task_id": 297047798,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 45.6,
+ "prompt": "Warm, satisfied closing theme for a cute mobile game: end of the first working day, evening sunlight at the office door, a tiny white puppy trots home happily. Fingerpicked acoustic guitar, soft felt piano, gentle glockenspiel melody, light shaker, warm strings underneath. Major key, around 92 BPM. Tender, content, smiling. Instrumental only: no vocals, no humming, no spoken words, no crowd, no animal sounds. Light percussion only, no heavy bass drop, no big intro, no build up, no big ending: the same groove from the first bar to the last, steady dynamics, seamless game loop. The melody instrument is bright and upfront in the middle and high register so it stays clear on a small phone speaker.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "m_end_a_1.mp3",
+  "m_end_a_2.mp3"
+ ],
+ "error": null
+}

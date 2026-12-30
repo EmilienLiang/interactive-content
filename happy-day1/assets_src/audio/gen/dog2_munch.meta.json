@@ -1,0 +1,17 @@
+{
+ "name": "dog2_munch",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297058025,
+ "state": "success",
+ "cost": 0.336,
+ "seconds": 17.3,
+ "prompt": "A real field recording from a professional animal sound library. No people, no human voice, no human imitation, no music, no background noise, very close microphone, completely dry quiet room. The only animal is one tiny three kilogram Maltese lap dog with a small, high, bright voice. The little dog crunches small dry biscuits with its tiny teeth: light, crisp, quick crunching and chewing, small dry crumbs cracking, a few soft licks of the lips, even rhythm of about four bites per second, for fifteen seconds. Not wet, not slurping.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog2_munch.wav"
+ ],
+ "error": null
+}

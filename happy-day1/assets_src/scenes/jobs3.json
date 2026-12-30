@@ -1,0 +1,42 @@
+[
+ {
+  "id": "photo_c",
+  "out": "assets_src/scenes/photo_c",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/photo.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. A simple ID photo corner set up inside the office, straight-on eye-level view. A seamless white paper backdrop fills most of the picture and sweeps down in a smooth curve to cover the floor as well, so wall and floor are the same soft white with only a very gentle light falloff and no visible horizon line. Along the left side and the right side, symmetrically, part of a glowing rectangular softbox light on a thin black stand is clearly visible in front of a strip of greige office wall, each taking roughly the outer 17 percent of the picture width, angled toward the centre. In the centre, a little below the middle of the picture, stands one single small low oak stool with a wide flat seat and four short sturdy legs, its seat at about 68 percent of the image height from the top, with a soft contact shadow on the paper. Nothing else. The area above the stool is empty. The lower part of the picture is plain white paper. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "photo_d",
+  "out": "assets_src/scenes/photo_d",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/photo.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. A simple ID photo corner set up inside the office, straight-on eye-level view. A seamless white paper backdrop fills most of the picture and sweeps down in a smooth curve to cover the floor as well, so wall and floor are the same soft white with only a very gentle light falloff and no visible horizon line. Along the left side and the right side, symmetrically, part of a glowing rectangular softbox light on a thin black stand is clearly visible in front of a strip of greige office wall, each taking roughly the outer 17 percent of the picture width, angled toward the centre. In the centre, a little below the middle of the picture, stands one single small low oak stool with a wide flat seat and four short sturdy legs, its seat at about 68 percent of the image height from the top, with a soft contact shadow on the paper. Nothing else. The area above the stool is empty. The lower part of the picture is plain white paper. The paper is a clean neutral soft white, even and smooth without coloured patches. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "desk_b",
+  "out": "assets_src/scenes/desk_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/desk_a.jpg"
+  ],
+  "prompt": "Precise retouching of the attached photo. Keep everything pixel-aligned and unchanged: same desk, same wood grain, same glass, same pen, same sticky notes, same plant, same light. The only change: every key of the keyboard in the top left corner becomes a completely blank smooth dark key cap, with no letters, no numbers, no symbols and no words printed on it at all."
+ },
+ {
+  "id": "paw_red",
+  "out": "assets_src/props/paw_red",
+  "ar": "1:1",
+  "size": "1K",
+  "transparent": true,
+  "prompt": "One single small dog paw print stamped in vermilion red ink, seen perfectly flat from directly above, pointing straight up: one larger rounded triangular central pad and four oval toe pads in an arc above it, no claws. Real rubber-stamp ink texture with slightly uneven density, tiny speckled gaps and a slightly darker wet rim, natural small irregularities at the edges. Only the ink marks are visible, everything else is fully transparent, including the gaps between the pads. Centred, filling most of the frame. No paper, no shadow, no text."
+ }
+]

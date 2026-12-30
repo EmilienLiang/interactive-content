@@ -1,0 +1,17 @@
+{
+ "name": "dog2_awoo_b",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297057690,
+ "state": "success",
+ "cost": 0.4364,
+ "seconds": 23.2,
+ "prompt": "A real field recording from a professional animal sound library. No people, no human voice, no human imitation, no music, no background noise, very close microphone, completely dry quiet room. The only animal is one tiny three kilogram Maltese lap dog with a small, high, bright voice. A tiny puppy tries to howl for the first time: a short, gentle, wavering howl, round open mouth, smooth pitch curve up then down, calm, not sad, not shrill, one and a half seconds each, two seconds of silence between, six times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog2_awoo_b.wav"
+ ],
+ "error": null
+}

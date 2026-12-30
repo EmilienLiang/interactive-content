@@ -1,0 +1,17 @@
+{
+ "name": "dog2_growl_b",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297057692,
+ "state": "success",
+ "cost": 0.336,
+ "seconds": 23.5,
+ "prompt": "A real field recording from a professional animal sound library. No people, no human voice, no human imitation, no music, no background noise, very close microphone, completely dry quiet room. The only animal is one tiny three kilogram Maltese lap dog with a small, high, bright voice. Steady soft playful growling of a toy breed puppy during tug of war, a purring throaty rattle, mouth full, breath through the nose between pulls. Fifteen seconds. No barks, no yelps.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog2_growl_b.wav"
+ ],
+ "error": null
+}

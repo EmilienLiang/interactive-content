@@ -1,0 +1,53 @@
+{
+ "summary": "超小型犬连续高音短促吠叫，多数尾音尖利刺耳偏焦躁，仅少数几段清脆可用作可爱小狗素材。",
+ "dog_size": "tiny",
+ "realism": 8,
+ "noise": "底噪较低且无人声干扰，但室内箱体混响明显，多段高音尖叫存在刺耳毛刺与轻微削波失真。",
+ "clips": [
+  {
+   "start": 1.1,
+   "end": 1.5,
+   "type": "单声汪",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 6,
+   "note": "清脆单叫无尖啸，略带混响"
+  },
+  {
+   "start": 7.0,
+   "end": 7.5,
+   "type": "连叫",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 6,
+   "note": "紧凑双连叫清脆，带室内混响"
+  },
+  {
+   "start": 3.2,
+   "end": 3.7,
+   "type": "连叫",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 6,
+   "note": "高音双叫较轻快，尾音微尖"
+  },
+  {
+   "start": 16.4,
+   "end": 16.9,
+   "type": "连叫",
+   "small_dog_fit": 7,
+   "cute": 5,
+   "clean": 5,
+   "note": "双叫有活力但高频偏刺耳"
+  },
+  {
+   "start": 0.2,
+   "end": 0.7,
+   "type": "连叫",
+   "small_dog_fit": 7,
+   "cute": 5,
+   "clean": 5,
+   "note": "短促双叫尾音尖，轻微削波"
+  }
+ ]
+}

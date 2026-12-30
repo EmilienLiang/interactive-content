@@ -1,0 +1,44 @@
+{
+ "summary": "全段无任何犬吠或叫声，仅为近距离录制的清脆咀嚼与湿润吧唧舔舐声，不适合作为叫声素材，但部分片段可用于小型犬进食音效。",
+ "dog_size": "none",
+ "realism": 8,
+ "noise": "近麦干声录制，仅有轻微底噪，无明显混响与人声干扰，整体干净。",
+ "clips": [
+  {
+   "start": 6.5,
+   "end": 10.3,
+   "type": "咀嚼",
+   "small_dog_fit": 7,
+   "cute": 7,
+   "clean": 8,
+   "note": "清脆干粮咀嚼声"
+  },
+  {
+   "start": 2.2,
+   "end": 5.8,
+   "type": "舔",
+   "small_dog_fit": 6,
+   "cute": 7,
+   "clean": 8,
+   "note": "连续轻快湿润吧唧声"
+  },
+  {
+   "start": 10.5,
+   "end": 13.9,
+   "type": "舔",
+   "small_dog_fit": 6,
+   "cute": 6,
+   "clean": 8,
+   "note": "清晰湿润舔嘴吧唧声"
+  },
+  {
+   "start": 0.1,
+   "end": 2.1,
+   "type": "咀嚼",
+   "small_dog_fit": 5,
+   "cute": 5,
+   "clean": 7,
+   "note": "脆响咀嚼略带沙沙声"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "summary": "小型犬连续发出高音、软萌的奶声嗷呜叫声，非常适合可爱小型犬的撒娇或呼唤音效。",
+ "dog_size": "tiny",
+ "realism": 9,
+ "noise": "有轻微环境底噪和少量室内混响，无明显人声或杂音干扰，整体较干净。",
+ "clips": [
+  {
+   "start": 11.4,
+   "end": 12.8,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 10,
+   "clean": 8,
+   "note": "清亮圆润的萌系嗷呜"
+  },
+  {
+   "start": 3.6,
+   "end": 5.0,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "音调上扬带颤音很可爱"
+  },
+  {
+   "start": 0.9,
+   "end": 2.1,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "轻柔奶气的短嗷呜"
+  },
+  {
+   "start": 6.3,
+   "end": 7.7,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "高音撒娇感强"
+  },
+  {
+   "start": 13.9,
+   "end": 15.2,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "高脆可爱的收尾嗷呜"
+  },
+  {
+   "start": 9.0,
+   "end": 10.3,
+   "type": "嗷呜",
+   "small_dog_fit": 8,
+   "cute": 8,
+   "clean": 8,
+   "note": "略带破音的俏皮嗷呜"
+  },
+  {
+   "start": 0.0,
+   "end": 0.4,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 7,
+   "note": "开头略仓促的短哼唧"
+  }
+ ]
+}

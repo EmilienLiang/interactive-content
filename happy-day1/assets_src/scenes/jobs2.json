@@ -1,0 +1,132 @@
+[
+ {
+  "id": "photo_a",
+  "out": "assets_src/scenes/photo_a",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/photo.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. A simple ID photo corner set up inside the office, straight-on eye-level view. A seamless white paper backdrop fills most of the picture and sweeps down in a smooth curve to cover the floor as well, so wall and floor are the same soft white with only a very gentle light falloff and no visible horizon line. At the extreme left and right edges a narrow strip of the greige office wall and the glowing edge of a softbox light on a thin stand can be seen. In the centre, a little below the middle of the picture, stands one single small low oak stool with a wide flat seat and four short sturdy legs, its seat at about 68 percent of the image height from the top, with a soft contact shadow on the paper. Nothing else. The area above the stool is empty. The lower part of the picture is plain white paper. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "photo_b",
+  "out": "assets_src/scenes/photo_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/photo.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. A simple ID photo corner set up inside the office, straight-on eye-level view. A seamless white paper backdrop fills most of the picture and sweeps down in a smooth curve to cover the floor as well, so wall and floor are the same soft white with only a very gentle light falloff and no visible horizon line. At the extreme left and right edges a narrow strip of the greige office wall and the glowing edge of a softbox light on a thin stand can be seen. In the centre, a little below the middle of the picture, stands one single small low oak stool with a wide flat seat and four short sturdy legs, its seat at about 68 percent of the image height from the top, with a soft contact shadow on the paper. Nothing else. The area above the stool is empty. The lower part of the picture is plain white paper. The paper is a very slightly warm off-white with a soft grey vignette toward the edges. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "train_a",
+  "out": "assets_src/scenes/train_a",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/train.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. The company training room seen from a very low camera near the floor. Upper half: one large completely plain greige wall, absolutely empty, with no screen, no board and no decoration on it, just soft window light grading across it. A slim cream skirting board meets the floor at about 52 percent of the image height. At the far left edge a sliver of tall window with a sheer cream curtain, at the far right edge a tall green potted plant in a cream pot, partly cut off by the frame. Lower half: wide open empty oak plank floor with nothing standing on it, coming right up to the camera. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "train_b",
+  "out": "assets_src/scenes/train_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/train.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. The company training room seen from a very low camera near the floor. Upper half: one large completely plain greige wall, absolutely empty, with no screen, no board and no decoration on it, just soft window light grading across it. A slim cream skirting board meets the floor at about 52 percent of the image height. At the far left edge a sliver of tall window with a sheer cream curtain, at the far right edge a tall green potted plant in a cream pot, partly cut off by the frame. Lower half: wide open empty oak plank floor with nothing standing on it, coming right up to the camera. The room is a little deeper, the wall slightly darker and warmer. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "laptop_a",
+  "out": "assets_src/scenes/laptop_a",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/laptop.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. First-person view of someone sitting at their own oak desk directly in front of an open silver laptop, the laptop seen perfectly straight on and symmetrical, filling almost the whole picture. The laptop has an unusually tall, almost square display with a thin black bezel. The display occupies the upper 60 percent of the picture and is perfectly rectangular, upright and front-facing; it shows only one flat uniform blank pale grey with no reflections. The lower 40 percent is the silver keyboard deck with dark blank keys without any characters printed on them and a trackpad below, narrowing in perspective toward the hinge. A thin strip of oak desk and softly blurred greige office wall is visible around the laptop. Nothing else on the desk. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "laptop_b",
+  "out": "assets_src/scenes/laptop_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/laptop.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. First-person view of someone sitting at their own oak desk directly in front of an open silver laptop, the laptop seen perfectly straight on and symmetrical, filling almost the whole picture. The laptop has an unusually tall, almost square display with a thin black bezel. The display occupies the upper 60 percent of the picture and is perfectly rectangular, upright and front-facing; it shows only one flat uniform blank pale grey with no reflections. The lower 40 percent is the silver keyboard deck with dark blank keys without any characters printed on them and a trackpad below, narrowing in perspective toward the hinge. A thin strip of oak desk and softly blurred greige office wall is visible around the laptop. Nothing else on the desk. Warm late-afternoon light. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "door_a",
+  "out": "assets_src/scenes/door_a",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/door.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. The company's front entrance hall seen from a low camera near the floor, looking straight down a short wide walkway with one-point perspective toward the entrance. In the centre, two tall glass doors with slim dark bronze frames stand wide open. Golden late-afternoon sunset light pours in through the open doorway, laying a long warm glow and door-frame shadows along the oak floor toward the camera; outside only a softly blurred golden sky, a paved path and some trees. Side walls are the greige plaster of the same office, with one green potted plant near the door and a simple oak bench along the left wall. The middle of the walkway is completely empty. The doorway glows but is not blown out to pure white; the floor and walls stay mid-tone. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "door_b",
+  "out": "assets_src/scenes/door_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/door.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. The company's front entrance hall seen from a low camera near the floor, looking straight down a short wide walkway with one-point perspective toward the entrance. In the centre, two tall glass doors with slim dark bronze frames stand wide open. Golden late-afternoon sunset light pours in through the open doorway, laying a long warm glow and door-frame shadows along the oak floor toward the camera; outside only a softly blurred golden sky, a paved path and some trees. Side walls are the greige plaster of the same office, with one green potted plant near the door and a simple oak bench along the left wall. The middle of the walkway is completely empty. The doorway glows but is not blown out to pure white; the floor and walls stay mid-tone. Calm, cinematic and tender end-of-day mood. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "desk_a",
+  "out": "assets_src/scenes/desk_a",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. Flat lay photograph looking straight down at a clean oak office desk top, camera exactly overhead, no perspective. The wood grain runs vertically, mid-tone warm oak. The middle 80 percent of the picture is completely empty wood. Only along the very edges a few objects peek in, each partly cut off by the frame: at the top left corner the corner of a slim keyboard with blank dark keys, at the top right corner a clear glass of water, at the bottom right corner a small green potted plant in a cream pot seen from above, at the bottom left edge a simple dark pen and a small stack of blank cream sticky notes. Soft window light from the left, soft short shadows to the right. The reference image is another corner of the same office: match its oak wood tone, plant, light direction and colour temperature, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "office_c",
+  "out": "assets_src/scenes/office_c",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/office.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. Low camera, about knee height, roughly level with the desk top so the desk surface is seen only as a thin sliver. Left and centre: a simple oak office desk seen from the front, with a slim silver laptop open on it facing the camera directly, its blank pale grey screen behind the keyboard; the desk is otherwise almost empty, just a small plant at its far left edge. On the wall above the desk one small oak wall shelf with two cream ceramic vases, near the top left. Right rear, farther away at the back of the room: one closed plain oak office door of normal realistic width with a dark metal lever handle on its right side, set in the greige wall. Lower half of the picture: empty clean oak plank floor with nothing on it, coming right up to the camera. An open walkway leads from the door to the front right. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "office_d",
+  "out": "assets_src/scenes/office_d",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/office.png",
+   "assets_src/scenes/office_a.jpg"
+  ],
+  "prompt": "Photorealistic interior photograph, vertical 9:16, shot in one specific modern boutique company office that feels airy, tidy and friendly. Light: warm soft natural daylight from a large window out of frame on the LEFT, soft shadows falling gently to the RIGHT, calm exposure, no blown highlights. Materials: warm greige plaster walls (clearly darker than white), mid-tone natural oak wood, warm mid-tone oak plank floor, small cream accents, one or two fresh green plants. Uncluttered. Low camera, about knee height, roughly level with the desk top so the desk surface is seen only as a thin sliver. Left and centre: a simple oak office desk seen from the front, with a slim silver laptop open on it facing the camera directly, its blank pale grey screen behind the keyboard; the desk is otherwise almost empty, just a small plant at its far left edge. On the wall above the desk one small oak wall shelf with two cream ceramic vases, near the top left. Right rear, farther away at the back of the room: one closed plain oak office door of normal realistic width with a dark metal lever handle on its right side, set in the greige wall. Lower half of the picture: empty clean oak plank floor with nothing on it, coming right up to the camera. An open walkway leads from the door to the front right. A soft cream pendant lamp hangs near the top centre. The FIRST reference image is only a rough block diagram for placement and proportions: keep the same positions and sizes but render everything as a real photograph. The SECOND reference image is a photo of another corner of the same office: match its wall colour, oak wood, floor planks, laptop model, light direction and colour temperature exactly, but do not copy its composition. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ },
+ {
+  "id": "trainB_b",
+  "out": "assets_src/scenes/trainB_b",
+  "ar": "9:16",
+  "size": "2K",
+  "refs": [
+   "assets_src/scenes/layout/train.png"
+  ],
+  "prompt": "A real handmade miniature toy diorama of a small company training room, like a stop-motion animation film set made of polymer clay, photographed with a macro lens, vertical 9:16. Every shape is fat, puffy, rounded and slightly wobbly like marshmallow, matte clay with subtle fingerprints, and real physical studio light and shadow. A three-dimensional physical model, clearly a toy, not a real room and not a flat illustration. Upper half: one plain smooth toy wall in soft muted sage-green clay, completely empty with nothing on it. At the bottom of the wall a very chubby rounded cream clay skirting board at about 52 percent of the image height. At the far left edge a fat rounded butter-yellow window frame with a puffy little curtain lets warm daylight in; at the far right edge a comically plump cactus-like clay plant with ball-shaped leaves in a coral-orange pot, partly cut off by the frame. Along the very top edge a string of tiny round clay pennant flags in butter yellow, coral and cream, all plain. Lower half: an empty toy floor of chunky rounded caramel and honey coloured clay tiles, coming right up to the camera, nothing standing on it. Low camera close to the floor. Playful comedic charm, warm soft light from the left with shadows to the right, wall and floor in focus. Mid-tone colours, no pure white areas. The reference image is only a rough block diagram for where wall and floor go. Absolutely no people, no animals, no text, no letters, no numbers, no logos, no signs, no clocks, no watermark."
+ }
+]

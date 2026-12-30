@@ -1,0 +1,62 @@
+{
+ "summary": "一段极小型犬连续发出高频尖细、带轻微哨音的撒娇哼唧声素材，没有汪汪吠叫。",
+ "dog_size": "tiny",
+ "realism": 9,
+ "noise": "整体较干净，有轻微室内底噪、换气声及哼唧后的细微咂嘴声，无人声干扰。",
+ "clips": [
+  {
+   "start": 5.3,
+   "end": 6.1,
+   "type": "哼唧",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "短促两段式撒娇哼唧很软萌"
+  },
+  {
+   "start": 10.4,
+   "end": 11.6,
+   "type": "哼唧",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "委屈起伏哼唧情绪饱满"
+  },
+  {
+   "start": 7.6,
+   "end": 8.9,
+   "type": "哼唧",
+   "small_dog_fit": 9,
+   "cute": 8,
+   "clean": 8,
+   "note": "高频尖细哼唧音色清脆"
+  },
+  {
+   "start": 2.1,
+   "end": 3.5,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 8,
+   "note": "带轻微哨音的细长哼唧"
+  },
+  {
+   "start": 13.0,
+   "end": 14.1,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 7,
+   "note": "高亢短哼唧结尾带轻咂嘴"
+  },
+  {
+   "start": 0.1,
+   "end": 0.8,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 7,
+   "note": "干脆短哼唧开头略显急促"
+  }
+ ]
+}

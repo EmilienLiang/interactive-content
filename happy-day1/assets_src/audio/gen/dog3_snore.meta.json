@@ -1,0 +1,17 @@
+{
+ "name": "dog3_snore",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297059883,
+ "state": "success",
+ "cost": 0.448,
+ "seconds": 16.8,
+ "prompt": "Isolated recording from an animal sound library: a pug puppy sleeping, light nasal snoring, small and soft, high pitched snuffly inhale, tiny puff on the exhale, regular rhythm, peaceful. No person, no human snoring, no music, no background noise. Twenty seconds.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog3_snore.wav"
+ ],
+ "error": null
+}

@@ -1,0 +1,17 @@
+{
+ "name": "sfx_door",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297053272,
+ "state": "success",
+ "cost": 0.2688,
+ "seconds": 22.8,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。办公室的门被推开：先是门把手转动「咔哒」一声，接着门轴轻轻「吱呀」一声打开。每次约一点五秒，中间安静两秒，一共四次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_door.wav"
+ ],
+ "error": null
+}

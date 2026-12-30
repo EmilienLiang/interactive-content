@@ -1,0 +1,17 @@
+{
+ "name": "sfx2_boing",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297068077,
+ "state": "success",
+ "cost": 0.2348,
+ "seconds": 22.8,
+ "prompt": "Isolated foley sound effect from a professional library, very close microphone, dry, clean, no reverb, no background noise. No people, no voice, no scream, no music. A coiled spring door stopper is flicked: a metallic twangy wobbling boing that slows down, comic. About 0.8 seconds each, one and a half seconds of silence between, five times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx2_boing.wav"
+ ],
+ "error": null
+}

@@ -1,0 +1,44 @@
+{
+ "summary": "包含6段节奏高度重复的超小型犬高频连叫，音色偏尖锐刺耳且略带机械失真，缺乏可爱脆感。",
+ "dog_size": "tiny",
+ "realism": 4,
+ "noise": "叫声间隙安静无人声，但发声时高频刺耳削波，带有明显金属感失真和轻微短混响。",
+ "clips": [
+  {
+   "start": 3.0,
+   "end": 4.1,
+   "type": "连叫",
+   "small_dog_fit": 6,
+   "cute": 4,
+   "clean": 6,
+   "note": "四声高频连叫，相对略干净但仍偏尖"
+  },
+  {
+   "start": 8.8,
+   "end": 9.9,
+   "type": "连叫",
+   "small_dog_fit": 6,
+   "cute": 4,
+   "clean": 5,
+   "note": "体型感贴合，但高频刺耳不够软萌"
+  },
+  {
+   "start": 0.0,
+   "end": 1.2,
+   "type": "连叫",
+   "small_dog_fit": 5,
+   "cute": 3,
+   "clean": 5,
+   "note": "急促四连叫，尾部尖锐且略失真"
+  },
+  {
+   "start": 14.4,
+   "end": 15.5,
+   "type": "连叫",
+   "small_dog_fit": 5,
+   "cute": 3,
+   "clean": 5,
+   "note": "节奏机械重复，听感偏生硬刺耳"
+  }
+ ]
+}

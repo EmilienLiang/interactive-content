@@ -1,0 +1,18 @@
+{
+ "name": "m_end_b",
+ "model": "suno-v6",
+ "task_id": 297047854,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 54.7,
+ "prompt": "Cozy ukulele and whistle closing theme for a cute mobile game: the working day is over and a tiny white puppy walks home into the sunset. Soft ukulele, relaxed whistled melody, gentle upright bass, brushed drums, a few celesta notes. Major key, around 88 BPM. Warm, relaxed, a little nostalgic, happy. Instrumental only: no vocals, no humming, no spoken words, no crowd, no animal sounds. Light percussion only, no heavy bass drop, no big intro, no build up, no big ending: the same groove from the first bar to the last, steady dynamics, seamless game loop. The melody instrument is bright and upfront in the middle and high register so it stays clear on a small phone speaker.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "m_end_b_1.mp3",
+  "m_end_b_2.mp3"
+ ],
+ "error": null
+}

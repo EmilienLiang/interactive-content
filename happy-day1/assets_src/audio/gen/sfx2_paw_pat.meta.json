@@ -1,0 +1,17 @@
+{
+ "name": "sfx2_paw_pat",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297068076,
+ "state": "success",
+ "cost": 0.2572,
+ "seconds": 22.0,
+ "prompt": "Isolated foley sound effect from a professional library, very close microphone, dry, clean, no reverb, no background noise. No people, no voice, no scream, no music. One soft padded puppy paw pats once on a sheet of paper lying on a table: a gentle, muted, fleshy thud with a slight paper crinkle. Not wood, not a knock, no click. About 0.2 seconds each, one second of silence between, ten times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx2_paw_pat.wav"
+ ],
+ "error": null
+}

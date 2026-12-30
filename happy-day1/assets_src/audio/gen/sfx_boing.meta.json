@@ -1,0 +1,17 @@
+{
+ "name": "sfx_boing",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297054419,
+ "state": "success",
+ "cost": 0.2733,
+ "seconds": 17.2,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。卡通弹簧门挡被拨了一下，「嘣嗯嗯」地弹动，滑稽、短。每次约零点七秒，中间安静一秒半，一共六次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_boing.wav"
+ ],
+ "error": null
+}

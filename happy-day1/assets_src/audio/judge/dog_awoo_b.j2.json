@@ -1,0 +1,62 @@
+{
+ "summary": "六段音色高脆、旋律感强的小型犬可爱嗷呜声，整体干净且表现力丰富，非常适合可爱画风的小狗素材。",
+ "dog_size": "small",
+ "realism": 8,
+ "noise": "背景底噪极低且无人声干扰，仅有轻微室内混响，段间有轻微静音切分感。",
+ "clips": [
+  {
+   "start": 0.0,
+   "end": 2.2,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 9,
+   "note": "音色脆亮起伏可爱"
+  },
+  {
+   "start": 10.6,
+   "end": 12.6,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 9,
+   "note": "起音干脆撒娇感强"
+  },
+  {
+   "start": 3.1,
+   "end": 5.4,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 9,
+   "note": "高音上扬灵动讨喜"
+  },
+  {
+   "start": 14.0,
+   "end": 16.0,
+   "type": "嗷呜",
+   "small_dog_fit": 8,
+   "cute": 9,
+   "clean": 9,
+   "note": "带转音的俏皮嗷呜"
+  },
+  {
+   "start": 6.9,
+   "end": 9.1,
+   "type": "嗷呜",
+   "small_dog_fit": 8,
+   "cute": 8,
+   "clean": 9,
+   "note": "高音清晰略带尖亮"
+  },
+  {
+   "start": 16.9,
+   "end": 19.0,
+   "type": "嗷呜",
+   "small_dog_fit": 8,
+   "cute": 8,
+   "clean": 8,
+   "note": "尾音颤动略显委屈"
+  }
+ ]
+}

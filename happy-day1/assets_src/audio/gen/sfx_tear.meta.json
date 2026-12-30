@@ -1,0 +1,17 @@
+{
+ "name": "sfx_tear",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297052118,
+ "state": "success",
+ "cost": 0.2464,
+ "seconds": 22.3,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。一张纸的角被快速撕掉一小块，「嘶啦」一声。每次约零点五秒，中间安静一秒半，一共六次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_tear.wav"
+ ],
+ "error": null
+}

@@ -1,0 +1,17 @@
+{
+ "name": "sfx_cheer",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297053640,
+ "state": "success",
+ "cost": 0.336,
+ "seconds": 22.6,
+ "prompt": "办公室里十几个同事突然听到好消息，一起欢呼「耶」，有鼓掌和一两声口哨，热闹、开心。录音清楚，没有音乐，没有旁白，没有任何人说完整的句子。欢呼持续大约三秒，然后安静两秒，再来一次，一共三次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_cheer.wav"
+ ],
+ "error": null
+}

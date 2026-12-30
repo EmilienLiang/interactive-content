@@ -1,0 +1,44 @@
+{
+ "summary": "前半段为干净的小型犬单声吠叫，后半段逐渐转为尖锐刺耳且偏惊恐痛苦的高频尖叫，仅前四段短吠勉强适合可爱小狗。",
+ "dog_size": "small",
+ "realism": 8,
+ "noise": "片段间做了静音截断，发声时有轻微空间混响，无明显底噪和人声，但后半段高频尖锐刺耳。",
+ "clips": [
+  {
+   "start": 7.0,
+   "end": 7.4,
+   "type": "尖短叫",
+   "small_dog_fit": 7,
+   "cute": 6,
+   "clean": 8,
+   "note": "高脆贴合略显紧绷"
+  },
+  {
+   "start": 0.0,
+   "end": 0.4,
+   "type": "单声汪",
+   "small_dog_fit": 6,
+   "cute": 6,
+   "clean": 8,
+   "note": "短促干脆音色略厚"
+  },
+  {
+   "start": 2.1,
+   "end": 2.5,
+   "type": "单声汪",
+   "small_dog_fit": 6,
+   "cute": 6,
+   "clean": 8,
+   "note": "自然清晰体型感稍大"
+  },
+  {
+   "start": 4.0,
+   "end": 4.4,
+   "type": "单声汪",
+   "small_dog_fit": 5,
+   "cute": 5,
+   "clean": 8,
+   "note": "嗓音偏低不够娇小"
+  }
+ ]
+}

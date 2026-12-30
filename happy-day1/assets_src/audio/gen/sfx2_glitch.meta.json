@@ -1,0 +1,17 @@
+{
+ "name": "sfx2_glitch",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297068073,
+ "state": "success",
+ "cost": 0.2598,
+ "seconds": 22.1,
+ "prompt": "Isolated foley sound effect from a professional library, very close microphone, dry, clean, no reverb, no background noise. No people, no voice, no scream, no music. Electrical short circuit in an old projector: a short buzzing electric zap with irregular crackling sparks and a mains hum stutter, cutting in and out. About 0.6 seconds each, one and a half seconds of silence between, six times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx2_glitch.wav"
+ ],
+ "error": null
+}

@@ -1,0 +1,17 @@
+{
+ "name": "sfx_keys",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297052886,
+ "state": "success",
+ "cost": 0.3244,
+ "seconds": 17.9,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。两只手掌在笔记本电脑键盘上胡乱拍打，一阵噼里啪啦的按键声，连续按下二十来个键。每次约一点二秒，中间安静两秒，一共五次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_keys.wav"
+ ],
+ "error": null
+}

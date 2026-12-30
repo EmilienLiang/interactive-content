@@ -1,0 +1,17 @@
+{
+ "name": "sfx_shutter",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297051698,
+ "state": "success",
+ "cost": 0.2213,
+ "seconds": 17.4,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。单反相机按下快门，「咔嚓」一声，清脆利落。每次不到半秒，中间安静一秒半，一共六次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_shutter.wav"
+ ],
+ "error": null
+}

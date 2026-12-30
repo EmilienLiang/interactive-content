@@ -1,0 +1,17 @@
+{
+ "name": "sfx2_wipe",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297068074,
+ "state": "success",
+ "cost": 0.2598,
+ "seconds": 17.2,
+ "prompt": "Isolated foley sound effect from a professional library, very close microphone, dry, clean, no reverb, no background noise. No people, no voice, no scream, no music. A dry microfiber cloth rubs quickly back and forth on a smooth wooden desk, three short strokes, soft friction with a tiny rubbery squeak, no water, no liquid. About 0.6 seconds each, one and a half seconds of silence between, six times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx2_wipe.wav"
+ ],
+ "error": null
+}

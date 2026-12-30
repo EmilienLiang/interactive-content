@@ -1,0 +1,17 @@
+{
+ "name": "dog3_sniff",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297059882,
+ "state": "success",
+ "cost": 0.3002,
+ "seconds": 22.2,
+ "prompt": "Isolated foley recording for a wildlife documentary: the wet nose of a small dog sniffing the floor right in front of the microphone. Only quick, light, airy nasal sniffs in short bursts of five to eight sniffs, breath noise only. The animal never uses its voice. No talking, no person, no music, no background noise. Six bursts, one second of silence between bursts.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "dog3_sniff.wav"
+ ],
+ "error": null
+}

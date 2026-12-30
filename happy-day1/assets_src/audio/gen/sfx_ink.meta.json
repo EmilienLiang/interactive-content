@@ -1,0 +1,17 @@
+{
+ "name": "sfx_ink",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297052442,
+ "state": "success",
+ "cost": 0.3002,
+ "seconds": 27.5,
+ "prompt": "手机小游戏的音效素材。专业拟音素材，近距离收音，声音干净清楚，录音环境非常安静，没有混响，没有背景噪声。全程没有人说话，没有人声模仿，没有音乐。软软湿湿的海绵印泥被轻轻按了一下，有一点黏糊糊的「啪叽」声，很轻很短。每次约零点三秒，中间安静一秒半，一共八次。",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx_ink.wav"
+ ],
+ "error": null
+}

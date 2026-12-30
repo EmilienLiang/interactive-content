@@ -1,0 +1,44 @@
+{
+ "summary": "整体是音调极高且带明显变调或合成感的小型幼犬哼唧与尖嚎，前半段较轻柔，后半段尖锐刺耳偏痛苦哭嚎或猫叫。",
+ "dog_size": "tiny",
+ "realism": 4,
+ "noise": "背景非常干净、几乎无底噪混响和人声，但声音有较明显的变调加工感且后半段高频刺耳。",
+ "clips": [
+  {
+   "start": 0.2,
+   "end": 0.9,
+   "type": "哼唧",
+   "small_dog_fit": 7,
+   "cute": 7,
+   "clean": 9,
+   "note": "轻柔委屈哼唧"
+  },
+  {
+   "start": 4.0,
+   "end": 4.7,
+   "type": "哼唧",
+   "small_dog_fit": 6,
+   "cute": 6,
+   "clean": 9,
+   "note": "短促软萌撒娇"
+  },
+  {
+   "start": 1.3,
+   "end": 2.2,
+   "type": "哼唧",
+   "small_dog_fit": 6,
+   "cute": 5,
+   "clean": 9,
+   "note": "颤音哼唧略卡通"
+  },
+  {
+   "start": 2.9,
+   "end": 3.7,
+   "type": "嗷呜",
+   "small_dog_fit": 5,
+   "cute": 5,
+   "clean": 8,
+   "note": "偏鼻音略失真"
+  }
+ ]
+}

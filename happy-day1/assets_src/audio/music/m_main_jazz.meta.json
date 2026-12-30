@@ -1,0 +1,18 @@
+{
+ "name": "m_main_jazz",
+ "model": "suno-v6",
+ "task_id": 297047138,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 46.6,
+ "prompt": "Light swinging comedy jazz loop for a cute mobile game about a tiny white puppy wandering around an office. Muted trumpet and clarinet trade a cheeky catchy melody, bright piano comping, walking upright bass, brushed drums with a soft swing. Major key, around 126 BPM. Elegant, witty, relaxed, like an old cartoon coffee break. Instrumental only: no vocals, no humming, no spoken words, no crowd, no animal sounds. Light percussion only, no heavy bass drop, no big intro, no build up, no big ending: the same groove from the first bar to the last, steady dynamics, seamless game loop. The melody instrument is bright and upfront in the middle and high register so it stays clear on a small phone speaker.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "m_main_jazz_1.mp3",
+  "m_main_jazz_2.mp3"
+ ],
+ "error": null
+}

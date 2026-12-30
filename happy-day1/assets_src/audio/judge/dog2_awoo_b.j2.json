@@ -1,0 +1,62 @@
+{
+ "summary": "小型犬连续发出的高音调撒娇式嗷呜与哼唧，音色细高可爱，适合表现委屈或求关注。",
+ "dog_size": "small",
+ "realism": 9,
+ "noise": "有轻微室内混响、底噪和换气声，无人声干扰，整体较干净。",
+ "clips": [
+  {
+   "start": 13.0,
+   "end": 15.1,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "起音脆亮撒娇感强"
+  },
+  {
+   "start": 15.8,
+   "end": 17.8,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 9,
+   "clean": 8,
+   "note": "高音尾调俏皮可爱"
+  },
+  {
+   "start": 3.9,
+   "end": 6.1,
+   "type": "嗷呜",
+   "small_dog_fit": 9,
+   "cute": 8,
+   "clean": 8,
+   "note": "旋律平滑委屈感足"
+  },
+  {
+   "start": 9.8,
+   "end": 12.4,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 8,
+   "clean": 8,
+   "note": "细软颤音像求抱抱"
+  },
+  {
+   "start": 6.7,
+   "end": 9.1,
+   "type": "嗷呜",
+   "small_dog_fit": 8,
+   "cute": 8,
+   "clean": 7,
+   "note": "起伏明显略有气声"
+  },
+  {
+   "start": 0.0,
+   "end": 2.3,
+   "type": "哼唧",
+   "small_dog_fit": 8,
+   "cute": 7,
+   "clean": 7,
+   "note": "开头略贴边高音细"
+  }
+ ]
+}

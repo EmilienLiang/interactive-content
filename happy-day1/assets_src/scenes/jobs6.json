@@ -1,0 +1,24 @@
+[
+ {
+  "id": "boss_hand_v2a",
+  "out": "assets_src/props/boss_hand_v2a",
+  "ar": "9:16",
+  "size": "2K",
+  "transparent": true,
+  "refs": [
+   "qa/scenes/ref_suit.png"
+  ],
+  "prompt": "A businessman's whole right arm reaching straight down from the top edge of the image, nothing else of his body visible. The arm is long and slim in the frame: the dark charcoal navy suit sleeve, exactly the same cloth and colour as the suit in the reference photo, runs vertically from the top edge down through the upper 74 percent of the image height, with natural soft folds at the elbow, then a narrow band of white shirt cuff, then the bare hand, which takes only the lower 22 percent of the image height. The hand is open and gentle, held out for a handshake with a very small dog: seen from the thumb side, palm turned toward the right side of the image and a little upward, fingers together and softly curved, pointing down and to the right, thumb raised slightly apart on top. Middle-aged man's hand, natural realistic skin, exactly five fingers, no ring, no watch. The sleeve is cut by the top edge of the image. Photorealistic, isolated on a fully transparent background, warm soft light from the left, crisp clean edges, a small margin below the fingertips, no legs, no torso, no animal, no text, no logos."
+ },
+ {
+  "id": "boss_hand_v2b",
+  "out": "assets_src/props/boss_hand_v2b",
+  "ar": "9:16",
+  "size": "2K",
+  "transparent": true,
+  "refs": [
+   "qa/scenes/ref_suit.png"
+  ],
+  "prompt": "A businessman's whole right arm reaching straight down from the top edge of the image, nothing else of his body visible. The arm is long and slim in the frame: the dark charcoal navy suit sleeve, exactly the same cloth and colour as the suit in the reference photo, runs vertically from the top edge down through the upper 74 percent of the image height, with natural soft folds at the elbow, then a narrow band of white shirt cuff, then the bare hand, which takes only the lower 22 percent of the image height. The hand is offered palm up like a small tray to receive a tiny dog's paw: wrist bent so the four fingers extend toward the right side of the image almost horizontally, slightly cupped, the palm facing up, thumb resting near the viewer's side. Middle-aged man's hand, natural realistic skin, exactly five fingers, no ring, no watch. The sleeve is cut by the top edge of the image. Photorealistic, isolated on a fully transparent background, warm soft light from the left, crisp clean edges, a small margin below the fingertips, no legs, no torso, no animal, no text, no logos."
+ }
+]

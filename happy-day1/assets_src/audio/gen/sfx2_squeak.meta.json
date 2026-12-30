@@ -1,0 +1,17 @@
+{
+ "name": "sfx2_squeak",
+ "model": "doubao-seed-audio-1-5-261128",
+ "task_id": 297068075,
+ "state": "success",
+ "cost": 0.4229,
+ "seconds": 32.9,
+ "prompt": "Isolated foley sound effect from a professional library, very close microphone, dry, clean, no reverb, no background noise. No people, no voice, no scream, no music. A small hollow rubber dog toy with a plastic reed squeaker inside is squeezed once and released: a nasal, reedy, comic squeak followed by a softer reverse squeak as air goes back in. About 0.4 seconds each, one and a half seconds of silence between, eight times.",
+ "params": {
+  "output_format": "wav",
+  "sample_rate": "44100"
+ },
+ "files": [
+  "sfx2_squeak.wav"
+ ],
+ "error": null
+}

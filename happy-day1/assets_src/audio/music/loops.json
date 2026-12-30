@@ -1,0 +1,65 @@
+{
+ "m_main_a": {
+  "source": "m_main_pizz_1.mp3",
+  "start_s": 3.737,
+  "loop_s": 58.499,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -22.5,
+  "peak_db": -14.5,
+  "kb": 400
+ },
+ "m_main_b": {
+  "source": "m_main_uke_1.mp3",
+  "start_s": 7.105,
+  "loop_s": 57.927,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -24.3,
+  "peak_db": -12.4,
+  "kb": 396
+ },
+ "m_main_c": {
+  "source": "m_main_jazz_1.mp3",
+  "start_s": 43.437,
+  "loop_s": 48.0,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -22.7,
+  "peak_db": -10.8,
+  "kb": 329
+ },
+ "m_rush_a": {
+  "source": "m_rush_a_2.mp3",
+  "start_s": 15.637,
+  "loop_s": 32.3,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -23.0,
+  "peak_db": -9.4,
+  "kb": 221
+ },
+ "m_rush_b": {
+  "source": "m_rush_b_2.mp3",
+  "start_s": 51.236,
+  "loop_s": 40.501,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -24.1,
+  "peak_db": -11.2,
+  "kb": 277
+ },
+ "m_end_a": {
+  "source": "m_end_a_2.mp3",
+  "start_s": 78.809,
+  "loop_s": 54.641,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -21.5,
+  "peak_db": -8.6,
+  "kb": 374
+ },
+ "m_end_b": {
+  "source": "m_end_b_2.mp3",
+  "start_s": 5.338,
+  "loop_s": 43.154,
+  "phone_mean_db": -29.0,
+  "phone_loudest_200ms_db": -24.2,
+  "peak_db": -13.4,
+  "kb": 295
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "name": "m_rush_a",
+ "model": "suno-v6",
+ "task_id": 297047132,
+ "state": "success",
+ "cost": 0.4973,
+ "seconds": 50.8,
+ "prompt": "Funny panic music for a cute mobile game: a tiny puppy has caused chaos in the office and everyone hurries to clean up before the boss walks in. Fast tiptoeing pizzicato strings, bouncing bassoon, staccato clarinet, xylophone runs, woodblock ticking like a clock, light snare. Minor key but comic, around 150 BPM. Slapstick hurry, never scary or dark. Instrumental only: no vocals, no humming, no spoken words, no crowd, no animal sounds. Light percussion only, no heavy bass drop, no big intro, no build up, no big ending: the same groove from the first bar to the last, steady dynamics, seamless game loop. The melody instrument is bright and upfront in the middle and high register so it stays clear on a small phone speaker.",
+ "params": {
+  "mv": "v6",
+  "make_instrumental": "instrumental"
+ },
+ "files": [
+  "m_rush_a_1.mp3",
+  "m_rush_a_2.mp3"
+ ],
+ "error": null
+}
