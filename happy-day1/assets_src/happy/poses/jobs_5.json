@@ -1,0 +1,90 @@
+[
+ {
+  "id": "creep_5a",
+  "out": "assets_src/happy/poses/cand/creep_5a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has stood up and is sneaking from left to right in exact side view, like a tiny burglar: crouched low, neck stretched forward, head low, looking ahead to the right with a sly sideways glance, mouth closed, one front paw reaching forward on tiptoe, legs mid-step. The long hair of its body hangs down like a soft skirt, half covering the short legs. Tail low behind. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ]
+ },
+ {
+  "id": "creep_5b",
+  "out": "assets_src/happy/poses/cand/creep_5b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has stood up and is sneaking from left to right in exact side view, like a tiny burglar: crouched low, neck stretched forward, head low, looking ahead to the right with a sly sideways glance, mouth closed, one front paw reaching forward on tiptoe, legs mid-step. The long hair of its body hangs down like a soft skirt, half covering the short legs. Tail low behind. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_full.png"
+  ]
+ },
+ {
+  "id": "run_5a",
+  "out": "assets_src/happy/poses/cand/run_5a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy is racing from left to right in exact side view, caught in mid-air at full gallop: front paws reaching forward, hind paws kicked back, no paw touching the floor. Its long ear hair and long silky body hair stream backwards in the wind, tail plume flying behind, happy open mouth with a small pink tongue. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ]
+ },
+ {
+  "id": "run_5b",
+  "out": "assets_src/happy/poses/cand/run_5b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy is racing from left to right in exact side view, caught in mid-air at full gallop: front paws reaching forward, hind paws kicked back, no paw touching the floor. Its long ear hair and long silky body hair stream backwards in the wind, tail plume flying behind, happy open mouth with a small pink tongue. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_full.png"
+  ]
+ },
+ {
+  "id": "eat_5a",
+  "out": "assets_src/happy/poses/cand/eat_5a",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has turned around and stands with its back to the camera, photographed exactly from behind at dog height, its head lowered far forward out of sight in front of its body so that we only see its round fluffy bottom, two shaggy hind legs, the tips of the front paws between them, and the big plume tail raised straight up with its long hair cascading down over the rump. Long white hair covers everything, modest and cute. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ]
+ },
+ {
+  "id": "eat_5b",
+  "out": "assets_src/happy/poses/cand/eat_5b",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has turned around and stands with its back to the camera, photographed exactly from behind at dog height, its head lowered far forward out of sight in front of its body so that we only see its round fluffy bottom, two shaggy hind legs, the tips of the front paws between them, and the big plume tail raised straight up with its long hair cascading down over the rump. Long white hair covers everything, modest and cute. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_full.png"
+  ]
+ },
+ {
+  "id": "trot_5a",
+  "out": "assets_src/happy/poses/cand/trot_5a",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has turned around and trots away from the camera, photographed exactly from behind at dog height: we see the back of its huge round fluffy head with the long ear hair hanging on both sides and bouncing outwards, the compact shaggy body below it, two shaggy hind legs with one paw lifted, and the big plume tail carried high over the back with its long hair cascading down. Long white hair covers everything, modest and cute. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ]
+ },
+ {
+  "id": "trot_5b",
+  "out": "assets_src/happy/poses/cand/trot_5b",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "This is the next photo from the same studio photo session as the reference: the very same long-haired white Maltese puppy, same backdrop, same soft bright light, same camera. Its appearance is unchanged: huge round fluffy head, long straight silky ear hair, messy tuft on top of the head, long silky white hair flowing down over the chest, body and legs, thick shaggy legs, big wispy plume tail, compact little body. Now the puppy has turned around and trots away from the camera, photographed exactly from behind at dog height: we see the back of its huge round fluffy head with the long ear hair hanging on both sides and bouncing outwards, the compact shaggy body below it, two shaggy hind legs with one paw lifted, and the big plume tail carried high over the back with its long hair cascading down. Long white hair covers everything, modest and cute. Full body in frame with plenty of empty space around it, nothing cropped, plain seamless light grey studio background. Photorealistic.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_full.png"
+  ]
+ }
+]

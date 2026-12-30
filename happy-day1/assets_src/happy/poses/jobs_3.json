@@ -1,0 +1,170 @@
+[
+ {
+  "id": "creep_3a",
+  "out": "assets_src/happy/poses/cand/creep_3a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, sneaking like a little thief on tiptoe: low crouched body, neck stretched forward, head low with top of head just above the back line, eyes glancing ahead slyly, mouth closed, four legs mid-step, each visible. Tail plume low behind. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_creep_2b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_3b",
+  "out": "assets_src/happy/poses/cand/creep_3b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, sneaking like a little thief on tiptoe: low crouched body, neck stretched forward, head low with top of head just above the back line, eyes glancing ahead slyly, mouth closed, four legs mid-step, each visible. Tail plume low behind. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_creep_2b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_3c",
+  "out": "assets_src/happy/poses/cand/creep_3c",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, sneaking like a little thief on tiptoe: low crouched body, neck stretched forward, head low with top of head just above the back line, eyes glancing ahead slyly, mouth closed, four legs mid-step, each visible. Tail plume low behind. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_creep_2b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_3a",
+  "out": "assets_src/happy/poses/cand/run_3a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, joyful full-speed gallop at the airborne stretched phase, front legs reaching forward, hind legs kicked back, ear hair and body hair blown backwards, tail plume streaming behind, happy open mouth with a little pink tongue. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_run_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_3b",
+  "out": "assets_src/happy/poses/cand/run_3b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, joyful full-speed gallop at the airborne stretched phase, front legs reaching forward, hind legs kicked back, ear hair and body hair blown backwards, tail plume streaming behind, happy open mouth with a little pink tongue. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_run_2a.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_3c",
+  "out": "assets_src/happy/poses/cand/run_3c",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: strict side profile facing RIGHT, joyful full-speed gallop at the airborne stretched phase, front legs reaching forward, hind legs kicked back, ear hair and body hair blown backwards, tail plume streaming behind, happy open mouth with a little pink tongue. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_run_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_3a",
+  "out": "assets_src/happy/poses/cand/eat_3a",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, centred and symmetrical, standing, head hidden in front of the body and not visible, round fluffy bottom to the camera, two shaggy hind legs slightly apart, huge plume tail raised straight up from the middle with long wispy hair fanning and falling to both sides. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_eat_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_3b",
+  "out": "assets_src/happy/poses/cand/eat_3b",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, centred and symmetrical, standing, head hidden in front of the body and not visible, round fluffy bottom to the camera, two shaggy hind legs slightly apart, huge plume tail raised straight up from the middle with long wispy hair fanning and falling to both sides. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_eat_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_3c",
+  "out": "assets_src/happy/poses/cand/eat_3c",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, centred and symmetrical, standing, head hidden in front of the body and not visible, round fluffy bottom to the camera, two shaggy hind legs slightly apart, huge plume tail raised straight up from the middle with long wispy hair fanning and falling to both sides. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_eat_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_3a",
+  "out": "assets_src/happy/poses/cand/trot_3a",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, trotting away from the camera, centred, head looking straight ahead away from us, back of the big round fluffy head above the body, two long ears hanging at left and right and swinging slightly outward, tuft on top, short shaggy back, huge plume tail raised high from the middle of the rump and curling to the right, right hind paw lifted a little. The left half of the body must not show a long flank: pure rear view. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_trot_2a.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_3b",
+  "out": "assets_src/happy/poses/cand/trot_3b",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, trotting away from the camera, centred, head looking straight ahead away from us, back of the big round fluffy head above the body, two long ears hanging at left and right and swinging slightly outward, tuft on top, short shaggy back, huge plume tail raised high from the middle of the rump and curling to the right, right hind paw lifted a little. The left half of the body must not show a long flank: pure rear view. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_trot_2b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_3c",
+  "out": "assets_src/happy/poses/cand/trot_3c",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 and image 2 are the IDENTITY reference: one specific individual dog. Image 3 is only a POSE draft: use its body position and camera angle, but its dog is a poor likeness and must be corrected. Repaint the dog of image 3 so that it is unmistakably the very same individual as in image 1. Corrections required: (a) PROPORTIONS: make the head clearly bigger, about 30 percent larger relative to the body than in image 3, big round fluffy puppy-like head exactly as in image 1; make the torso much shorter and rounder, the back only about one head-length long between neck and rump; short legs. (b) FUR: much longer. The hair everywhere is the long loose straight-to-wavy shaggy hair of image 1: feathery layered strands hanging from the back, flanks, chest, belly and legs, belly hair hanging low like a soft fringe that hides the upper half of the legs, legs like thick shaggy columns, wispy flyaway hairs along the whole outline. Not curly, not woolly, not trimmed, not a bichon, not a poodle. (c) EARS: longer, big hanging curtains of straight silky white hair as long as the head is tall with loose wispy ends. (d) COLOUR: clean bright neutral white like image 1, soft light cool-grey shading, ears white with only the faintest hint of ivory, no beige, no dirty paws. (e) keep the spiky messy tuft on the head, the small black button nose, round dark eyes and the huge airy plume tail of long wispy hair of image 1. Same bright soft diffused studio light as image 1. Photorealistic photograph. POSE: seen exactly from behind, trotting away from the camera, centred, head looking straight ahead away from us, back of the big round fluffy head above the body, two long ears hanging at left and right and swinging slightly outward, tuft on top, short shaggy back, huge plume tail raised high from the middle of the rump and curling to the right, right hind paw lifted a little. The left half of the body must not show a long flank: pure rear view. Cover the whole middle of the rear completely with long clean white hair falling from the tail base like a fountain: one continuous white furry surface, absolutely no skin, no dark spot, no pink area, no hole. Camera at the dog's own eye level, long lens. The entire dog inside the frame with generous empty margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/hero_full.png",
+   "assets_src/happy/poses/ref/pose_trot_2a.png"
+  ],
+  "transparent": true
+ }
+]

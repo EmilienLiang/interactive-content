@@ -1,0 +1,26 @@
+[
+ {
+  "id": "cut_run_8b",
+  "out": "assets_src/happy/poses/cut/run_8b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe.",
+  "refs": [
+   "assets_src/happy/poses/cand/run_8b.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "cut_run_8d",
+  "out": "assets_src/happy/poses/cut/run_8d",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe.",
+  "refs": [
+   "assets_src/happy/poses/cand/run_8d.jpg"
+  ],
+  "transparent": true
+ }
+]

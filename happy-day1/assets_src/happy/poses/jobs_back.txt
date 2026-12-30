@@ -1,0 +1,24 @@
+请调用 image-generator 子代理生成 1 张图片。这是一个互动小游戏里小狗角色的素材，和之前的任务无关。
+
+参考图（同一只狗，外形、毛质、比例、颜色必须一致）：
+1. ref_front.png （正面坐姿，主参考）
+2. ref_back_stand.jpg （背面站立，参考它后脑勺和背上的毛）
+
+宽高比：3:4。
+
+画面要求（英文提示词，可以原样使用）：
+The very same long-haired white Maltese puppy from the reference photos, same studio session, same soft bright light, same lens, dog-height camera. Now it is SITTING with its back turned to the camera, photographed exactly from behind, symmetrical and centered: we see the back of its big round fluffy head with the messy tuft on top, two long silky ears hanging down on both sides, the round fluffy back and hips sitting on the floor like a soft pear shape, no face visible at all. It sits upright and calm, head straight, same height and same body proportions as in reference 1 (head about as wide as the body). The big wispy plume tail comes out at the very bottom of the back and is raised, sweeping out to the RIGHT side of the picture so that most of the tail is clearly visible beside the body against the background, not covering the back. Clean white fur, modest and cute. The whole dog is in frame with empty space around it, nothing cropped. The background is one completely flat uniform solid blue color (hex #3F6FB0), no gradient, no floor line, no shadow on the floor. Photorealistic, sharp fur detail.
+
+生成后不要做别的处理，只回报图片保存的绝对路径（可以用普通文字回答，一行一个路径）。
+
+----
+
+很好，这张可用。请再调用 image-generator 子代理，在这张图上做一次局部修改，生成 1 张图片。
+
+参考图（要修改的原图）：back_1.jpg
+宽高比：3:4。
+
+修改要求（英文提示词，可以原样使用）：
+Edit this exact photo. Remove the tail completely. Everything else stays exactly the same, pixel for pixel: same dog, same position and scale in the frame, same head, ears, back, same lighting, same flat solid blue background (#3F6FB0). Where the tail was, show the right hip and right hind leg of the sitting puppy covered in the same fluffy white fur, mirroring the left hip: the same rounded outline and a small bit of the hind paw peeking out at the bottom right. No tail anywhere, no stray tail hair, no shadow on the background.
+
+生成后不要做别的处理，只回报图片保存的绝对路径。

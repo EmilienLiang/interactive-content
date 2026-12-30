@@ -1,0 +1,41 @@
+[
+ {
+  "id": "tail_a",
+  "out": "assets_src/happy/poses/cand/tail_a",
+  "ar": "1:1",
+  "size": "1K",
+  "thinking": "high",
+  "prompt": "The references show a long-haired white Maltese puppy from the front and from behind. Produce an isolated cut-out element for animation: ONLY this puppy's plume tail, nothing else of the dog, photographed from behind, held straight up in the air. The short fluffy tail root is at the bottom centre of the picture; from there the tail rises vertically and its very long, silky, wispy white hair fans out upwards and to both sides and falls over in soft arcs, like a fountain or a white feather duster, slightly leaning to the right at the tip. Same airy long curved strands, same clean white with soft light cool-grey shading and same soft studio light as the big tail in the first reference. The root fades out into soft loose white fur at the bottom. Tail fills about 75 percent of the frame height, centred, nothing cropped. Fully transparent background, no body, no floor, no shadow. Photorealistic, fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/cand/trot_5a.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "tail_b",
+  "out": "assets_src/happy/poses/cand/tail_b",
+  "ar": "1:1",
+  "size": "1K",
+  "thinking": "minimal",
+  "prompt": "The references show a long-haired white Maltese puppy from the front and from behind. Produce an isolated cut-out element for animation: ONLY this puppy's plume tail, nothing else of the dog, photographed from behind, held straight up in the air. The short fluffy tail root is at the bottom centre of the picture; from there the tail rises vertically and its very long, silky, wispy white hair fans out upwards and to both sides and falls over in soft arcs, like a fountain or a white feather duster, slightly leaning to the right at the tip. Same airy long curved strands, same clean white with soft light cool-grey shading and same soft studio light as the big tail in the first reference. The root fades out into soft loose white fur at the bottom. Tail fills about 75 percent of the frame height, centred, nothing cropped. Fully transparent background, no body, no floor, no shadow. Photorealistic, fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/cand/trot_5a.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "tail_c",
+  "out": "assets_src/happy/poses/cand/tail_c",
+  "ar": "1:1",
+  "size": "1K",
+  "thinking": "minimal",
+  "prompt": "The references show a long-haired white Maltese puppy from the front and from behind. Produce an isolated cut-out element for animation: ONLY this puppy's plume tail, nothing else of the dog, photographed from behind, held straight up in the air. The short fluffy tail root is at the bottom centre of the picture; from there the tail rises vertically and its very long, silky, wispy white hair fans out upwards and to both sides and falls over in soft arcs, like a fountain or a white feather duster, slightly leaning to the right at the tip. Same airy long curved strands, same clean white with soft light cool-grey shading and same soft studio light as the big tail in the first reference. The root fades out into soft loose white fur at the bottom. Tail fills about 75 percent of the frame height, centred, nothing cropped. Fully transparent background, no body, no floor, no shadow. Photorealistic, fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/cand/trot_5a.jpg"
+  ],
+  "transparent": true
+ }
+]

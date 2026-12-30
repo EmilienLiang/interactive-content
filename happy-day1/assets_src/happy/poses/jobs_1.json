@@ -1,0 +1,134 @@
+[
+ {
+  "id": "creep_1a",
+  "out": "assets_src/happy/poses/cand/creep_1a",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is sneaking like a little thief: body lowered close to the ground, back flat, neck stretched forward and head held low at the height of the back, eyes looking ahead with a sly guilty glance, mouth closed. It is mid-step in a slow tiptoe walk: the near front leg reaches forward, the far front leg is back, the near hind leg is back, the far hind leg is forward, so that all four legs are clearly separated from each other and individually visible with gaps between them. Tail held low and level behind. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_1b",
+  "out": "assets_src/happy/poses/cand/creep_1b",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is sneaking like a little thief: body lowered close to the ground, back flat, neck stretched forward and head held low at the height of the back, eyes looking ahead with a sly guilty glance, mouth closed. It is mid-step in a slow tiptoe walk: the near front leg reaches forward, the far front leg is back, the near hind leg is back, the far hind leg is forward, so that all four legs are clearly separated from each other and individually visible with gaps between them. Tail held low and level behind. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_1c",
+  "out": "assets_src/happy/poses/cand/creep_1c",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is sneaking like a little thief: body lowered close to the ground, back flat, neck stretched forward and head held low at the height of the back, eyes looking ahead with a sly guilty glance, mouth closed. It is mid-step in a slow tiptoe walk: the near front leg reaches forward, the far front leg is back, the near hind leg is back, the far hind leg is forward, so that all four legs are clearly separated from each other and individually visible with gaps between them. Tail held low and level behind. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_1a",
+  "out": "assets_src/happy/poses/cand/run_1a",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is running wildly at full speed with joy, captured at the airborne stretched phase of a gallop: both front legs reach far forward, both hind legs kick far back, all four paws off the ground, the near and far legs slightly offset so all four are visible. The long ear hair and body fur are blown backwards by the wind, tail plume streaming behind and slightly up. Happy open mouth with a little pink tongue. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_1b",
+  "out": "assets_src/happy/poses/cand/run_1b",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is running wildly at full speed with joy, captured at the airborne stretched phase of a gallop: both front legs reach far forward, both hind legs kick far back, all four paws off the ground, the near and far legs slightly offset so all four are visible. The long ear hair and body fur are blown backwards by the wind, tail plume streaming behind and slightly up. Happy open mouth with a little pink tongue. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_1c",
+  "out": "assets_src/happy/poses/cand/run_1c",
+  "ar": "3:2",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: strict side profile view, the dog faces RIGHT (head on the right side of the image, tail on the left). It is running wildly at full speed with joy, captured at the airborne stretched phase of a gallop: both front legs reach far forward, both hind legs kick far back, all four paws off the ground, the near and far legs slightly offset so all four are visible. The long ear hair and body fur are blown backwards by the wind, tail plume streaming behind and slightly up. Happy open mouth with a little pink tongue. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_1a",
+  "out": "assets_src/happy/poses/cand/eat_1a",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, camera behind the dog's rump at dog height. The dog stands on all four short legs with its rear end towards the camera, head stretched forward and down deep into something in front of it so the head is completely hidden behind its own big fluffy body (no face, no ears visible, or only the very tips of the ear hair at the sides). The round fluffy bottom fills the view, two fluffy hind legs planted slightly apart, the front paws just visible between them. The big plume tail is raised straight up and curls slightly to one side, its long wispy hair fanning out. Symmetrical, centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_1b",
+  "out": "assets_src/happy/poses/cand/eat_1b",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, camera behind the dog's rump at dog height. The dog stands on all four short legs with its rear end towards the camera, head stretched forward and down deep into something in front of it so the head is completely hidden behind its own big fluffy body (no face, no ears visible, or only the very tips of the ear hair at the sides). The round fluffy bottom fills the view, two fluffy hind legs planted slightly apart, the front paws just visible between them. The big plume tail is raised straight up and curls slightly to one side, its long wispy hair fanning out. Symmetrical, centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_1c",
+  "out": "assets_src/happy/poses/cand/eat_1c",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, camera behind the dog's rump at dog height. The dog stands on all four short legs with its rear end towards the camera, head stretched forward and down deep into something in front of it so the head is completely hidden behind its own big fluffy body (no face, no ears visible, or only the very tips of the ear hair at the sides). The round fluffy bottom fills the view, two fluffy hind legs planted slightly apart, the front paws just visible between them. The big plume tail is raised straight up and curls slightly to one side, its long wispy hair fanning out. Symmetrical, centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_1a",
+  "out": "assets_src/happy/poses/cand/trot_1a",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, the dog is trotting happily away from the camera, camera at dog height. We see the back of its fluffy head with the two long drooping ears hanging at both sides and swinging outward, the tuft on top of the head, its fluffy back and round bottom, and the big plume tail raised high and proudly curling, long wispy hair fanning out. Mid-trot: one hind leg is pushing off with the paw pad of the rear foot slightly visible, the other hind leg is under the body, the front legs just visible. Head is higher than the back so the head is clearly visible above the body. Centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_1b",
+  "out": "assets_src/happy/poses/cand/trot_1b",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, the dog is trotting happily away from the camera, camera at dog height. We see the back of its fluffy head with the two long drooping ears hanging at both sides and swinging outward, the tuft on top of the head, its fluffy back and round bottom, and the big plume tail raised high and proudly curling, long wispy hair fanning out. Mid-trot: one hind leg is pushing off with the paw pad of the rear foot slightly visible, the other hind leg is under the body, the front legs just visible. Head is higher than the back so the head is clearly visible above the body. Centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_1c",
+  "out": "assets_src/happy/poses/cand/trot_1c",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "The reference photo shows one specific real dog: a small pure white Maltese with very long, fluffy, slightly tousled soft fur, drooping ears that are long curtains of straight silky hair ending in wispy tips, a messy little tuft standing up on top of the head, a short round muzzle, small black button nose, round dark eyes, thick shaggy legs like fluffy columns with small round paws, and a big plume tail of long wispy hair. Create a new studio photograph of EXACTLY this same individual dog, same fur length and texture, same fluffiness, same body proportions (big fluffy head, compact short body, short legs), same neutral white colour with only very faint warm cream in the ears, same soft diffused studio light. Photorealistic, not a cartoon, not a 3D render. POSE: seen directly from BEHIND, the dog is trotting happily away from the camera, camera at dog height. We see the back of its fluffy head with the two long drooping ears hanging at both sides and swinging outward, the tuft on top of the head, its fluffy back and round bottom, and the big plume tail raised high and proudly curling, long wispy hair fanning out. Mid-trot: one hind leg is pushing off with the paw pad of the rear foot slightly visible, the other hind leg is under the body, the front legs just visible. Head is higher than the back so the head is clearly visible above the body. Centred. Family friendly: the area under the tail is completely covered by thick fur. Camera is at the dog's own eye level, long telephoto lens, no perspective distortion, no tilt. The entire dog is inside the frame with generous empty margin on all sides, nothing cropped: all four paws, the whole tail and all fur wisps are visible. Isolated on a fully transparent background: no floor, no shadow, no backdrop, no props, no collar, no clothing, no text. Fine individual hair strands along the outline are kept.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png"
+  ],
+  "transparent": true
+ }
+]

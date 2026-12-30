@@ -1,0 +1,62 @@
+[
+ {
+  "id": "cut_creep_5a",
+  "out": "assets_src/happy/poses/cut/creep_5a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe.",
+  "refs": [
+   "assets_src/happy/poses/cand/creep_5a.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "cut_creep_5b",
+  "out": "assets_src/happy/poses/cut/creep_5b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe.",
+  "refs": [
+   "assets_src/happy/poses/cand/creep_5b.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "cut_run_5b",
+  "out": "assets_src/happy/poses/cut/run_5b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe.",
+  "refs": [
+   "assets_src/happy/poses/ref/run_5b_flip.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "cut_trot_5a",
+  "out": "assets_src/happy/poses/cut/trot_5a",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe. The only permitted change: in the middle of the rear, under the tail base, let long clean white hair fall straight down so that the pinkish parting is completely covered by plain white hair.",
+  "refs": [
+   "assets_src/happy/poses/cand/trot_5a.jpg"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "cut_eat_5a",
+  "out": "assets_src/happy/poses/cut/eat_5a",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "minimal",
+  "prompt": "Remove the studio background and the floor shadow from this photo and return only the dog on a fully transparent background. Do not redraw the dog: position, size, pose, fur texture, lighting and colours stay pixel-identical. Preserve every fine flyaway hair with soft semi-transparent edges and no grey fringe. The only permitted change: in the middle of the rear, under the tail base, let long clean white hair fall straight down so that the pinkish parting is completely covered by plain white hair. Also remove the ear tip that peeks out at the right side of the body.",
+  "refs": [
+   "assets_src/happy/poses/cand/eat_5a.jpg"
+  ],
+  "transparent": true
+ }
+]

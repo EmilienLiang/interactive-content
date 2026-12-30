@@ -1,0 +1,132 @@
+[
+ {
+  "id": "creep_4a",
+  "out": "assets_src/happy/poses/cand/creep_4a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short muzzle, large round dark eyes, small black button nose, long straight silky ear curtains, spiky tuft on top. The dog sneaks forward on tiptoe facing right, low crouch, eyes glancing ahead slyly, mouth closed. All four short legs are visible below the belly fringe. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_creep_3c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_4b",
+  "out": "assets_src/happy/poses/cand/creep_4b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short muzzle, large round dark eyes, small black button nose, long straight silky ear curtains, spiky tuft on top. The dog sneaks forward on tiptoe facing right, low crouch, eyes glancing ahead slyly, mouth closed. All four short legs are visible below the belly fringe. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_creep_3b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "creep_4c",
+  "out": "assets_src/happy/poses/cand/creep_4c",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short muzzle, large round dark eyes, small black button nose, long straight silky ear curtains, spiky tuft on top. The dog sneaks forward on tiptoe facing right, low crouch, eyes glancing ahead slyly, mouth closed. All four short legs are visible below the belly fringe. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_creep_3c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_4a",
+  "out": "assets_src/happy/poses/cand/run_4a",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short round muzzle, large round dark eyes, small black button nose, spiky tuft on top; happy open mouth with a small pink tongue. The long straight silky ear hair (as long as the head is tall) streams backwards in the wind, and the long body hair is also swept backwards. The dog gallops to the right at the airborne stretched phase, all four short shaggy legs visible, huge airy plume tail streaming behind. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_run_3a.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_4b",
+  "out": "assets_src/happy/poses/cand/run_4b",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short round muzzle, large round dark eyes, small black button nose, spiky tuft on top; happy open mouth with a small pink tongue. The long straight silky ear hair (as long as the head is tall) streams backwards in the wind, and the long body hair is also swept backwards. The dog gallops to the right at the airborne stretched phase, all four short shaggy legs visible, huge airy plume tail streaming behind. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_run_3b.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "run_4c",
+  "out": "assets_src/happy/poses/cand/run_4c",
+  "ar": "3:2",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. Face exactly like image 1: big round fluffy head, short round muzzle, large round dark eyes, small black button nose, spiky tuft on top; happy open mouth with a small pink tongue. The long straight silky ear hair (as long as the head is tall) streams backwards in the wind, and the long body hair is also swept backwards. The dog gallops to the right at the airborne stretched phase, all four short shaggy legs visible, huge airy plume tail streaming behind. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_run_3a.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_4a",
+  "out": "assets_src/happy/poses/cand/eat_4a",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. This is the view from behind with the head hidden in front of the body. The huge plume tail is raised straight up in the middle; its very long straight wispy hair rises, fans out and falls to both sides and down over the middle of the rear. The complete rear below the tail is one continuous curtain of long clean white hair: absolutely no skin, no pink area, no dark spot, no parting. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_eat_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "eat_4b",
+  "out": "assets_src/happy/poses/cand/eat_4b",
+  "ar": "1:1",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. This is the view from behind with the head hidden in front of the body. The huge plume tail is raised straight up in the middle; its very long straight wispy hair rises, fans out and falls to both sides and down over the middle of the rear. The complete rear below the tail is one continuous curtain of long clean white hair: absolutely no skin, no pink area, no dark spot, no parting. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_eat_2c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_4a",
+  "out": "assets_src/happy/poses/cand/trot_4a",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. This is the view from behind, trotting away from the camera, looking ahead away from us: back of the big round fluffy head, long straight silky ear curtains at left and right swinging slightly outward, huge plume tail raised high above the back and curling to the right. The complete rear below the tail is one continuous curtain of long clean white hair: absolutely no skin, no pink area, no dark spot, no parting. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_trot_3c.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "trot_4b",
+  "out": "assets_src/happy/poses/cand/trot_4b",
+  "ar": "3:4",
+  "size": "2K",
+  "thinking": "high",
+  "prompt": "Image 1 is the identity reference: one specific individual dog. Image 2 is a draft picture of the same dog in another pose. Keep the pose, the camera angle, the framing and the body position of image 2, but replace its coat with the real coat of the dog in image 1. The coat in image 2 is wrong: too short, too curly, woolly like a trimmed poodle. The correct coat, as in image 1, is LONG, SILKY, STRAIGHT hair: long smooth strands like brushed human hair, falling in soft layered feathery locks, slightly tousled, with fine wispy ends sticking out along the whole outline. On the back it lies smooth and falls down over the flanks in long straight strands; under the belly it hangs as a long soft fringe reaching down to the level of the knees, hiding the underside completely; on the legs it hangs in long straight shaggy locks from the elbow and thigh down to the paws, exactly like the front legs in image 1, so the legs look like thick fluffy columns. No curls, no crimps, no waves tighter than in image 1. Colour: clean bright white, high-key, soft light cool-grey shading as in image 1; the ears are white with only the faintest ivory; the paws are white, not beige. This is the view from behind, trotting away from the camera, looking ahead away from us: back of the big round fluffy head, long straight silky ear curtains at left and right swinging slightly outward, huge plume tail raised high above the back and curling to the right. The complete rear below the tail is one continuous curtain of long clean white hair: absolutely no skin, no pink area, no dark spot, no parting. Same bright soft diffused studio light as image 1, photorealistic photograph. The entire dog inside the frame with margin, nothing cropped. Isolated on a fully transparent background: no floor, no shadow, no props, no text. Keep fine individual hair strands along the outline.",
+  "refs": [
+   "assets_src/happy/poses/ref/hero_crop.png",
+   "assets_src/happy/poses/ref/pose_trot_3c.png"
+  ],
+  "transparent": true
+ }
+]
