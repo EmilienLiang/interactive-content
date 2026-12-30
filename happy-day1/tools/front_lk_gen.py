@@ -8,7 +8,7 @@ Env file: LK_ENV_FILE (default: the 云绮传 project .env) with LK_API_KEY / LK
 import base64, json, mimetypes, os, sys, time, urllib.error, urllib.request
 from pathlib import Path
 
-ENV_FILE = os.environ.get("LK_ENV_FILE", "/Users/USERNAME/Desktop/多模态硬件/云绮传互动短剧/.env")
+ENV_FILE = os.environ.get("LK_ENV_FILE", os.path.expanduser("~/Desktop/多模态硬件/云绮传互动短剧/.env"))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 
 

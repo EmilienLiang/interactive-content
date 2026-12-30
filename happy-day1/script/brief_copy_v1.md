@@ -1,7 +1,7 @@
 上一轮你给的点子作者看过了，大纲已经确认。现在请你写这个游戏的最终文案，也就是屏幕上出现的每一个字和老板要说出来的每一句话。
 
 请先读这份文件，它是唯一依据：
-/Users/USERNAME/Desktop/多模态硬件/hp-invite12.31/happy-day1/script/outline_v1.md
+~/Desktop/多模态硬件/hp-invite12.31/happy-day1/script/outline_v1.md
 
 ## 和你上一轮点子不同的几处定论
 1. 第 5 环定为「全员群事故」：Happy 跳上办公桌踩键盘，用谢睿的账号往全员群发了「明天全员放假」。不做逛各部门。

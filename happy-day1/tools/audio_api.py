@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "assets_src/audio"
 CALLS = SRC / "calls.jsonl"
-ENV_FILE = os.environ.get("LK_ENV_FILE", "/Users/USERNAME/Desktop/多模态硬件/云绮传互动短剧/.env")
+ENV_FILE = os.environ.get("LK_ENV_FILE", os.path.expanduser("~/Desktop/多模态硬件/云绮传互动短剧/.env"))
 UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 JUDGE_MODEL = "gem-4-neon"
 _lock = threading.Lock()

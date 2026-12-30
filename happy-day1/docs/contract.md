@@ -2,7 +2,7 @@
 
 所有执行方共用这一份。内容依据是 `script/outline_v1.md`（分镜和文字槽位）和 `script/final_v1.md`（最终文案，稍后到位）。有冲突时先停下来在汇报里说明，不要各自发挥。
 
-项目根目录：`/Users/USERNAME/Desktop/多模态硬件/hp-invite12.31/happy-day1/`
+项目根目录：`~/Desktop/多模态硬件/hp-invite12.31/happy-day1/`
 
 只读参考（不要改动里面任何文件，需要就复制过来）：
 1. `../game/` 上一个作品《寻找 Happy》的全部工程：`src/` 引擎、`tools/` 生图配音打包脚本、`vendor/three.js`（r170）。
