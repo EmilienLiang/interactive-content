@@ -1,0 +1,90 @@
+[
+ {
+  "id": "base_2k",
+  "out": "assets_src/happy/front/gen/base_2k",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position of the dog stay pixel-aligned with the original: same head size, same head position, same ears, same body, same paws, same tail, same fur strands, same soft light coming from the upper left, same neutral white colour. The only change: remove the background and increase the sharpness and resolution of the fur. Mouth stays closed. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "base_4k",
+  "out": "assets_src/happy/front/gen/base_4k",
+  "ar": "1:1",
+  "size": "4K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position of the dog stay pixel-aligned with the original: same head size, same head position, same ears, same body, same paws, same tail, same fur strands, same soft light coming from the upper left, same neutral white colour. The only change: remove the background and increase the sharpness and resolution of the fur. Mouth stays closed. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "pant_1",
+  "out": "assets_src/happy/front/gen/pant_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position of the dog stay pixel-aligned with the original: same head size, same head position, same ears, same body, same paws, same tail, same fur strands, same soft light coming from the upper left, same neutral white colour. The only change is the mouth: the dog now pants happily with its mouth open, lower jaw dropped, a soft pink tongue hanging out over the lower lip and down over the chin fur, dark mouth interior visible above the tongue, tiny lower teeth barely visible. A joyful friendly dog smile. Eyes stay open and bright, unchanged. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "yawn_1",
+  "out": "assets_src/happy/front/gen/yawn_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position of the dog stay pixel-aligned with the original: same head size, same head position, same ears, same body, same paws, same tail, same fur strands, same soft light coming from the upper left, same neutral white colour. The only change is the face: the dog is in the middle of a huge sleepy yawn. Both eyes are squeezed completely shut into soft curved fur lines, the mouth is opened as wide as possible, lower jaw dropped far down, pink tongue curled up at the tip inside the mouth, small white teeth visible, muzzle fur pushed up and wrinkled. The head stays at the same place and faces the camera. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "bark_1",
+  "out": "assets_src/happy/front/gen/bark_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position of the dog stay pixel-aligned with the original: same head size, same head position, same ears, same body, same paws, same tail, same fur strands, same soft light coming from the upper left, same neutral white colour. The only change is the mouth: the dog is caught in the middle of one crisp bark. The mouth is open in a round lively shape, lower jaw dropped, dark mouth interior, pink tongue lying flat inside the mouth and not hanging out, two tiny lower canine teeth visible. Eyes stay open and bright, unchanged. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "lookl_1",
+  "out": "assets_src/happy/front/gen/lookl_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. Retouch the attached photo so that ONLY the head changes: the dog turns its head clearly towards the LEFT side of the image, about 55 degrees, so we see a three quarter to near profile view of its face, muzzle and black nose pointing to the left edge of the image, the eyes looking left. The near ear (on the right side of the image) hangs in front of us, the far ear is mostly hidden behind the head. The head keeps the same size and stays at the same place on the neck. Body, legs, paws, tail, framing and scale stay pixel-aligned with the original. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "held_1",
+  "out": "assets_src/happy/front/gen/held_1",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. Create a new photo of EXACTLY this same dog, same fur, same white colour, same soft light, facing the camera frontally with the same head size and the same calm slightly smug face, mouth closed. POSE: a person standing behind the dog holds it up in the air with two hands under its armpits, the hands coming from behind and below at both sides of the chest, only the two hands, wrists and the dark navy blazer sleeves with a thin white shirt cuff are visible, no face, no torso of the person. The dog hangs vertically and relaxed: its body is stretched long like a noodle, fluffy belly fully visible to the camera, front legs sticking out limply to both sides above the hands, both hind legs dangling straight down with small round paws, tail tip visible between or beside the hind legs. The whole dog from the top of the head to the hind paws is inside the frame. The sleeves run down and out of the bottom edge of the picture. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "lie_1",
+  "out": "assets_src/happy/front/gen/lie_1",
+  "ar": "4:3",
+  "size": "2K",
+  "prompt": "The attached photo shows one specific small white Maltese dog sitting and facing the camera. Create a new photo of EXACTLY this same dog, same fur, same white colour, same soft light, same camera direction straight from the front. POSE: the dog lies flat on its belly on the ground, sphinx-like and completely relaxed, chin resting on its two front paws which stretch forward toward the camera, head facing the camera frontally and upright without tilt, both long fluffy ears spreading softly on the ground at both sides, the round fluffy back and bottom visible behind and above the head as a low white hill, tail plume lying at the right side. Eyes are open and look into the camera. Mouth closed. The whole dog is inside the frame with margin on all sides. The dog is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, natural real dog anatomy, not a cartoon, not a 3D render. No text, no collar, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/hero_sq.png"
+  ],
+  "transparent": true
+ }
+]

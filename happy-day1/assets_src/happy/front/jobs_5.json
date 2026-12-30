@@ -1,0 +1,90 @@
+[
+ {
+  "id": "hc_base_1",
+  "out": "assets_src/happy/front/gen/hc_base_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/base_sq.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_base_2",
+  "out": "assets_src/happy/front/gen/hc_base_2",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/base_sq.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_pant_1",
+  "out": "assets_src/happy/front/gen/hc_pant_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/pant_1_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_yawn_1",
+  "out": "assets_src/happy/front/gen/hc_yawn_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/yawn_1_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_bark_1",
+  "out": "assets_src/happy/front/gen/hc_bark_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/bark_1_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_bite_1",
+  "out": "assets_src/happy/front/gen/hc_bite_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/bite_1_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_look_1",
+  "out": "assets_src/happy/front/gen/hc_look_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/lookl_1_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ },
+ {
+  "id": "hc_shake_1",
+  "out": "assets_src/happy/front/gen/hc_shake_1",
+  "ar": "1:1",
+  "size": "2K",
+  "refs": [
+   "assets_src/happy/front/ref/shake_2_bg.png"
+  ],
+  "transparent": true,
+  "prompt": "This is a precise retouching and masking job on the attached photo of a white Maltese dog, for a layered 2D puppet animation. Separate the HEAD layer: keep only the fluffy head with its topknot, both long ears, face, cheeks and chin, exactly pixel-aligned with the original, same size, same position in the frame, same expression, same fur strands. Everything that belongs to the body (neck, chest, shoulders, legs, paws, tail) is erased and becomes fully transparent. The lower edge of the head layer is the natural lower outline of the chin fur and of the ear tips, ending in soft fine fur strands with semi-transparent hair tips, like a high quality portrait cut-out. The rest of the picture below the chin is completely empty and transparent. Photorealistic, unchanged neutral white colour, no outline, no sticker border, no shadow, no text."
+ }
+]

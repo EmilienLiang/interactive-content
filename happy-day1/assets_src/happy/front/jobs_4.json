@@ -1,0 +1,123 @@
+[
+ {
+  "id": "liftf_1",
+  "out": "assets_src/happy/front/gen/liftf_1",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The hands and the sleeves stay unchanged. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/lift_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "liftf_2",
+  "out": "assets_src/happy/front/gen/liftf_2",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The hands and the sleeves stay unchanged. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/lift_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "liftg_1",
+  "out": "assets_src/happy/front/gen/liftg_1",
+  "ar": "3:4",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The hands and the sleeves stay unchanged. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/lift_2_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "begg_1",
+  "out": "assets_src/happy/front/gen/begg_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/begf_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "begg_2",
+  "out": "assets_src/happy/front/gen/begg_2",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/begf_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "pawupf_1",
+  "out": "assets_src/happy/front/gen/pawupf_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/pawup_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "pawuplf_1",
+  "out": "assets_src/happy/front/gen/pawuplf_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the short-haired pinkish area on the lower belly and between the hind legs is now completely covered by the same very long, thick, neutral white fluffy fur as on the chest, hanging down in soft strands, so that not a single spot of skin is visible anywhere, like a plush toy. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/pawupl_2_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "ink_1",
+  "out": "assets_src/happy/front/gen/ink_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the front paw on the LEFT side of the image has just been dipped into a red stamp ink pad: the toes and the lower rim of this one paw are stained with bright wet red ink, the red soaks softly upwards into the white fur for about half of the paw height and fades out in uneven strands. The other three paws stay perfectly white. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/base_sq.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "inkup_1",
+  "out": "assets_src/happy/front/gen/inkup_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the raised paw on the left side of the image has just been dipped into a red stamp ink pad: all toe pads and the main pad are covered with bright wet red ink, and the white fur directly around the pads is stained red in uneven strands, fading out to white. Everything else stays perfectly white. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/pawup_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "inkup_2",
+  "out": "assets_src/happy/front/gen/inkup_2",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: the raised paw on the left side of the image has just been dipped into a red stamp ink pad: all toe pads and the main pad are covered with bright wet red ink, and the white fur directly around the pads is stained red in uneven strands, fading out to white. Everything else stays perfectly white. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/pawup_1_bg.png"
+  ],
+  "transparent": true
+ },
+ {
+  "id": "lookclosed_1",
+  "out": "assets_src/happy/front/gen/lookclosed_1",
+  "ar": "1:1",
+  "size": "2K",
+  "prompt": "This is a precise retouching job on the attached photo, not a new picture. The camera, framing, crop, scale and position stay pixel-aligned with the original: same head, same face, same ears, same body outline, same paws, same tail, same fur strands, same soft light, same neutral white colour. The only change: both visible eyes are gently closed, each closed eyelid is a soft dark curved lash line at exactly the place of the eye. The subject is isolated on a fully transparent background, no floor, no shadow, with every fine hair strand along the outline kept. Photorealistic, not a cartoon, not a 3D render. No text, no props.",
+  "refs": [
+   "assets_src/happy/front/ref/lookl_1_bg.png"
+  ],
+  "transparent": true
+ }
+]

@@ -1,0 +1,67 @@
+01:03:23 saved base_2k .png 6775326 bytes cost 0.0605 41s
+01:03:24 saved bark_1 .png 6387557 bytes cost 0.0605 43s
+01:03:27 saved lookl_1 .png 9701285 bytes cost 0.1613 45s
+01:03:28 saved pant_1 .png 9677745 bytes cost 0.0605 47s
+01:03:47 saved base_4k .png 21946573 bytes cost 0.1183 65s
+01:03:50 saved yawn_1 .png 6604923 bytes cost 0.0672 69s
+01:03:54 saved lie_1 .png 6896850 bytes cost 0.0672 73s
+01:04:27 saved held_1 .png 10322614 bytes cost 0.0672 105s
+01:04:27 batch done
+01:07:06 saved closed_1 .png 6762657 bytes cost 0.0672 44s
+01:07:09 saved sad_1 .png 7012026 bytes cost 0.0672 48s
+01:07:11 saved bite_1 .png 6138193 bytes cost 0.0605 50s
+01:07:18 saved shake_1 .png 7284200 bytes cost 0.0672 57s
+01:07:21 saved nose_1 .jpg 2311264 bytes cost 0.0672 60s
+01:07:23 saved bite_2 .png 6669800 bytes cost 0.0672 62s
+01:07:36 saved nose_2 .jpg 2287684 bytes cost 0.0739 30s
+01:07:40 saved sad_2 .png 6865997 bytes cost 0.0672 78s
+01:07:41 saved pawup_1 .png 9375987 bytes cost 0.1613 32s
+01:07:41 skip held_1
+01:07:44 saved shake_2 .png 7575745 bytes cost 0.0672 83s
+01:07:44 skip lie_1
+01:07:55 saved notail_1 .png 5820796 bytes cost 0.1613 31s
+01:07:55 saved pawup_2 .png 6798900 bytes cost 0.0672 44s
+01:08:09 saved beg_1 .png 6754086 bytes cost 0.0672 50s
+01:08:22 saved lie_2 .png 7203912 bytes cost 0.0739 38s
+01:08:23 saved beg_2 .png 6795970 bytes cost 0.0672 62s
+01:08:25 saved mound_2 .png 9072114 bytes cost 0.0605 45s
+01:08:39 saved tailup_2 .png 8299066 bytes cost 0.0672 44s
+01:08:41 saved crumbs_1 .png 9540034 bytes cost 0.0605 32s
+01:08:53 saved tailup_1 .png 8123176 bytes cost 0.0605 58s
+01:09:43 saved held_2 .png 10137621 bytes cost 0.0672 122s
+01:10:55 saved begf_2 .png 6249754 bytes cost 0.0739 38s
+01:10:57 saved lift_3 .png 6700731 bytes cost 0.0605 40s
+01:11:02 saved lift_1 .png 6661435 bytes cost 0.0739 45s
+01:11:21 saved lay_1 .png 6831950 bytes cost 0.0672 64s
+01:11:26 saved pawupl_1 .png 9465513 bytes cost 0.0605 31s
+01:11:34 saved lay_2 .png 9009527 bytes cost 0.0605 77s
+01:11:45 saved snout_2 .jpg 2379717 bytes cost 0.1774 25s
+01:11:50 saved pawupl_2 .png 9672128 bytes cost 0.0605 53s
+01:11:53 saved lay_3 .png 6805980 bytes cost 0.0672 96s
+01:11:53 saved lift_2 .png 7295326 bytes cost 0.0672 96s
+01:11:53 saved begf_1 .png 6979171 bytes cost 0.0672 96s
+01:13:18 saved mound_1 .png 9164378 bytes cost 0.0605 342s
+01:13:18 batch done
+01:13:36 saved pawupf_1 .png 5809067 bytes cost 0.0605 32s
+01:13:41 saved liftf_2 .png 5756758 bytes cost 0.1183 38s
+01:13:42 saved pawuplf_1 .png 5992743 bytes cost 0.0739 38s
+01:13:42 saved liftf_1 .png 5754314 bytes cost 0.0739 38s
+01:13:51 saved begg_2 .png 9593163 bytes cost 0.1774 47s
+01:13:51 saved ink_1 .png 6806261 bytes cost 0.0672 47s
+01:13:56 saved begg_1 .png 9509274 bytes cost 0.0605 52s
+01:14:17 saved inkup_2 .png 5970885 bytes cost 0.0739 35s
+01:14:40 saved lookclosed_1 .png 6462144 bytes cost 0.0672 58s
+01:14:43 saved inkup_1 .png 6777067 bytes cost 0.0672 67s
+01:14:56 saved liftg_1 .png 6506513 bytes cost 0.0672 112s
+01:14:56 batch done
+01:16:28 saved hc_base_2 .png 6736101 bytes cost 0.0672 44s
+01:16:31 saved hc_pant_1 .png 9154127 bytes cost 0.0605 47s
+01:16:35 saved hc_look_1 .png 6384757 bytes cost 0.0672 51s
+01:16:36 saved hc_shake_1 .png 6645639 bytes cost 0.0672 52s
+01:16:36 saved hc_yawn_1 .png 4937000 bytes cost 0.0887 52s
+01:16:37 saved hc_bark_1 .png 6745810 bytes cost 0.0672 53s
+01:16:40 saved hc_bite_1 .png 6784187 bytes cost 0.0672 56s
+01:16:41 saved hc_base_1 .png 6617268 bytes cost 0.0672 57s
+01:16:41 batch done
+01:16:47 saved snout_1 .jpg 2406922 bytes cost 0.0605 345s
+01:16:47 batch done
