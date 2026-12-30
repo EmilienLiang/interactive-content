@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Happy 正面动作试看</title>
+<style>
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html,body{height:100%;background:#e9e3d6;color:#2b2723;font:15px/1.4 -apple-system,"PingFang SC","Helvetica Neue",sans-serif;overflow:hidden;-webkit-user-select:none;user-select:none}
+#phone{position:relative;width:min(100vw,calc(100dvh*390/844));height:100dvh;margin:0 auto;background:#f6f1e6;overflow:hidden;display:flex;flex-direction:column}
+#stage{position:relative;flex:1 1 auto;min-height:0;overflow:hidden;background:linear-gradient(#f3ede1 0 74%,#e6dccb 74%)}
+#stage.dark{background:linear-gradient(#5b6b78 0 74%,#45525d 74%)}
+#stage canvas{position:absolute;left:0;top:0;touch-action:none}
+#paper{position:absolute;left:0;top:0;width:100%;height:100%;pointer-events:none;display:none}
+#shot{position:absolute;right:10px;top:10px;width:92px;padding:6px 6px 8px;background:#fffdf7;border-radius:6px;box-shadow:0 2px 10px #3a2e1a40;display:none;text-align:center;font-size:12px}
+#shot img{display:block;width:80px;height:107px;margin-bottom:5px;border-radius:2px}
+#say{position:absolute;left:12px;top:10px;font-size:13px;color:#7a7065}
+#dark,#fps{position:absolute;left:12px;font-size:12px;color:#7a7065}#fps{top:30px}
+#panel{flex:0 0 auto;padding:10px 10px calc(10px + env(safe-area-inset-bottom));background:#fffdf7;box-shadow:0 -1px 0 #0000000f}
+.row{display:flex;flex-wrap:wrap;gap:6px}
+.row+.row{margin-top:8px;padding-top:8px;border-top:1px solid #efe8da}
+button{font:inherit;font-size:14px;height:32px;padding:0 10px;border:0;border-radius:8px;background:#efe8da;color:#2b2723}
+button:active{background:#e0d6c3}button.on{background:#2b2723;color:#fff}button.shot{background:#c8372d;color:#fff}
+label{display:flex;align-items:center;gap:6px;font-size:13px;flex:1 1 45%}input[type=range]{flex:1;min-width:0;accent-color:#2b2723}
+</style>
+</head>
+<body>
+<div id="phone">
+  <div id="stage"><canvas id="happy"></canvas><svg id="paper"><path id="sheet" fill="#fffef9" stroke="#d8cfbd"/><path id="lines" stroke="#c9c0b0" stroke-width="2" fill="none"/></svg><div id="say">点小狗或下面的按钮</div><div id="fps"></div><div id="shot"><img alt=""><span></span></div></div>
+  <div id="panel"><div class="row" id="acts"></div><div class="row" id="sets"></div></div>
+</div>
+<script>/*THREE*/</script>
+<script>/*DATA*/</script>
+<script>/*HAPPY*/</script>
+<script>
+(async () => {
+  const $ = s => document.querySelector(s), D = window.DEMO, stage = $('#stage'), cv = $('#happy'), pics = {};
+  const image = k => pics[k] || (pics[k] = new Promise((r, x) => { const i = new Image(); i.onload = () => r(i); i.onerror = x; i.src = D.img[k]; }));
+  const W = 390; let H = 520, scale = 1;
+  const h = window.h = await HappyActor.create({ canvas: cv, THREE: window.YQThree, width: W, height: H, img: k => D.img[k], image, json: k => D.json[k], bin: () => null, has: k => !!D.img[k], setLayer() { } });
+  const home = o => h.place(Object.assign({ x: 180, y: H - 34, size: Math.min(400, H * .78) }, o));
+  function fit() { scale = stage.clientWidth / W; H = stage.clientHeight / scale; cv.style.width = stage.clientWidth + 'px'; cv.style.height = stage.clientHeight + 'px'; h.resize({ width: W, height: H, pixelRatio: (window.devicePixelRatio || 1) * scale }); home(); $('#paper').setAttribute('viewBox', '0 0 ' + W + ' ' + H); }
+  const acts = [['idle', '待着'], ['bark', '叫一声'], ['double', '连叫两声'], ['popUp', '蹦上来'], ['lookL', '看左边'], ['lookR', '看右边'], ['tilt', '歪头'], ['yawn', '打哈欠'], ['tongue', '吐舌头'], ['shakeOff', '甩头'], ['lunge', '扑镜头'], ['tug', '咬住拽'], ['pawUp', '抬爪'], ['stamp', '拍爪印'], ['shakeHand', '握手'], ['sleep', '趴下睡'], ['peek', '睁一下眼'], ['joy', '开心'], ['step', '踩键盘'], ['hopLoop', '原地蹦'], ['held', '被举起来']];
+  const F = {}; let hold = 'idle';
+  for (const [k, name] of acts) { const b = document.createElement('button'); b.textContent = name; b.dataset.act = k; $('#acts').append(b); b.onclick = () => play(k); }
+  const mark = () => { for (const b of $('#acts').children) b.classList.toggle('on', b.dataset.act === hold); };
+  async function play(k) {
+    const once = ['bark', 'double', 'popUp', 'tilt', 'yawn', 'shakeOff', 'lunge', 'stamp', 'shakeHand', 'peek'].includes(k); if (!once) hold = k; mark();
+    if (k === 'held') home({ y: H * .5 + 60, size: Math.min(300, H * .56) }); else if (k === 'hopLoop') home({ size: Math.min(300, H * .5) }); else if (!once) home();
+    if (k === 'double') await h.act('bark', { times: 2 }); else await h.act(k);
+  }
+  const add = (label, on) => { const b = document.createElement('button'); b.textContent = label; $('#sets').append(b); b.onclick = () => on(b); return b; };
+  const sw = (label, key) => add(label, b => { F[key] = !F[key]; b.classList.toggle('on', F[key]); h.set({ [key]: F[key] }); });
+  add('拍照', () => { const s = h.state, t = s.tailOnly ? '只有尾巴' : s.nose ? '大鼻子' : s.blur ? '拍糊了' : s.eyesClosed ? '闭眼' : s.tongue ? '吐舌头' : s.facing !== 'front' ? '侧脸' : '正脸'; $('#shot img').src = h.snapshot({ w: 300, h: 400, bg: '#ffffff' }); $('#shot span').textContent = t; $('#shot').style.display = 'block'; }).className = 'shot';
+  sw('爪子沾红', 'inkPaw'); sw('嘴边饼干渣', 'crumbs'); add('镜像', () => { home({ flip: !h.p.flip }); }); add('深色背景', b => { b.classList.toggle('on', stage.classList.toggle('dark')); });
+  for (const [k, name, v] of [['sad', '委屈', 0], ['pull', '拽的力度', .5]]) { const l = document.createElement('label'); l.innerHTML = name + '<input type="range" min="0" max="1" step="0.01" value="' + v + '">'; $('#sets').append(l); l.lastChild.dataset.set = k; l.lastChild.oninput = e => h.set({ [k]: +e.target.value }); h.set({ [k]: v }); }
+  const pt = e => { const r = stage.getBoundingClientRect(); return [(e.clientX - r.left) / scale, (e.clientY - r.top) / scale]; };
+  cv.addEventListener('pointerdown', e => { const p = pt(e); h.look(...p); $('#say').textContent = h.hit(...p) ? '点到 Happy 了' : '没点到 Happy'; }); cv.addEventListener('pointermove', e => { if (e.buttons || e.pointerType === 'mouse') h.look(...pt(e)); }); cv.addEventListener('pointerleave', () => h.look(null)); window.addEventListener('pointerup', e => { if (e.pointerType !== 'mouse') setTimeout(() => h.look(null), 900); });
+  // 拔河时画一张纸，纸角跟着嘴走
+  function paper() {
+    const on = h.state.act === 'tug'; $('#paper').style.display = on ? 'block' : 'none'; if (!on) return; const m = h.anchor('mouth'), a = [-20, -20], b = [250, -20], x = m.x, y = m.y;
+    $('#sheet').setAttribute('d', `M${a} L${b} Q${b[0] - 10},${y * .35} ${x + 9},${y + 3} Q${x},${y + 7} ${x - 10},${y + 1} Q${x * .55},${y * .72} -20,${y * .62} Z`); let d = ''; for (let i = 0; i < 5; i++) { const q = .12 + i * .11; d += `M${20 + i * 3},${y * q} L${205 - i * 7},${y * (q + .03)} `; } $('#lines').setAttribute('d', d);
+  }
+  window.addEventListener('resize', fit); fit(); h.show(); mark(); let last = 0, n = 0, acc = 0, cost = 0; window.auto = true;
+  window.stepTo = (sec, d) => { for (let t = 0; t < sec - 1e-6; t += d || 1 / 60) h.tick(d || 1 / 60); paper(); };
+  (function loop(ts) { requestAnimationFrame(loop); const dt = Math.min(.05, (ts - last) / 1000 || 0); last = ts; if (!window.auto) return; const t0 = performance.now(); h.tick(dt); paper(); cost += performance.now() - t0; acc += dt; if (++n === 60) { window.perf = { fps: 60 / acc, cpu: cost / 60 }; $('#fps').textContent = Math.round(60 / acc) + ' 帧每秒'; n = acc = cost = 0; } })(0);
+  window.ready = true;
+})().catch(e => { document.querySelector('#say').textContent = '没有启动成功：' + e.message; console.error(e); });
+</script>
+</body>
+</html>

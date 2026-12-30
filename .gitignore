@@ -5,3 +5,14 @@ node_modules/
 .env
 .env.*
 find-happy/game/tools/models/
+happy-day1/assets_src/
+happy-day1/dist/dev_*.html
+happy-day1/qa/**/*.png
+happy-day1/qa/**/*.jpg
+happy-day1/qa/**/*.webp
+happy-day1/**/*.status.json
+happy-day1/**/*.log
+happy-day1/**/*.task
+happy-day1/**/*.err
+happy-day1/**/calls.jsonl
+happy-day1/**/log_*.txt

@@ -1,0 +1,9 @@
+.s-T.back{background:radial-gradient(120% 62% at 50% 58%,#e9dcc2,#f1e8d6 55%,#f6f1e6)}
+.t-title{position:absolute;left:0;right:0;top:96px;text-align:center;font-weight:800;line-height:1.22;letter-spacing:.02em}
+.t-title span{display:block;font-size:50px;animation:t-in .7s var(--ease) .35s both}
+.t-title span+span{animation-delay:.47s}
+.t-floor{position:absolute;left:62px;top:626px;width:262px;height:44px;border-radius:50%;background:radial-gradient(closest-side,rgba(94,78,50,.3),rgba(94,78,50,0))}
+.t-start{top:708px;animation:t-in2 .6s var(--ease) .7s both}
+.t-sound{position:absolute;left:0;right:0;top:778px;text-align:center;font-size:14px;color:var(--ink-2)}
+@keyframes t-in{from{transform:translateY(24px);opacity:0}}
+@keyframes t-in2{from{transform:translate(-50%,24px);opacity:0}}

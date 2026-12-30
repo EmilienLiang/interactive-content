@@ -1,0 +1,9 @@
+import json
+from pathlib import Path
+R = Path(__file__).resolve().parent.parent
+base = ("A businessman's whole right arm reaching straight down from the top edge of the image, nothing else of his body visible. The arm is long and slim in the frame: the dark charcoal navy suit sleeve, exactly the same cloth and colour as the suit in the reference photo, runs vertically from the top edge down through the upper 74 percent of the image height, with natural soft folds at the elbow, then a narrow band of white shirt cuff, then the bare hand, which takes only the lower 22 percent of the image height. "
+ "{hand} Middle-aged man's hand, natural realistic skin, exactly five fingers, no ring, no watch. The sleeve is cut by the top edge of the image. Photorealistic, isolated on a fully transparent background, warm soft light from the left, crisp clean edges, a small margin below the fingertips, no legs, no torso, no animal, no text, no logos.")
+h1 = "The hand is open and gentle, held out for a handshake with a very small dog: seen from the thumb side, palm turned toward the right side of the image and a little upward, fingers together and softly curved, pointing down and to the right, thumb raised slightly apart on top."
+h2 = "The hand is offered palm up like a small tray to receive a tiny dog's paw: wrist bent so the four fingers extend toward the right side of the image almost horizontally, slightly cupped, the palm facing up, thumb resting near the viewer's side."
+jobs = [dict(id=f"boss_hand_{k}", out=f"assets_src/props/boss_hand_{k}", ar="9:16", size="2K", transparent=True, refs=["qa/scenes/ref_suit.png"], prompt=base.format(hand=h)) for k, h in (("v2a", h1), ("v2b", h2))]
+(R / "assets_src/scenes/jobs6.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1), encoding="utf-8")

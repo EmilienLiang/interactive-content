@@ -1,0 +1,51 @@
+{
+  "text": {
+    "S7.machine.title": "员工考勤终端",
+    "S7.machine.prompt": "请正对摄像头",
+    "S7.machine.none": "未检测到人脸",
+    "S7.hint": "按住 Happy 往上拖，把它举进识别框里稳住",
+    "S7.machine.ok": "打卡成功 Happy 18:00:00",
+    "S7.machine.match": "与入职工牌照相似度 {n}%，确认本人",
+    "S7.narr": "六点整的提示音刚响，它就摇着尾巴一路小跑出了大门，连头也没回。"
+  },
+  "tune": {
+    "_说明": {
+      "不设时限": "举进识别框、看比对结果都等玩家自己动手",
+      "hintAgainMs": "它在下面蹦了多久没人举，就再出一次提示，毫秒",
+      "match": "按第 1 环拍到的照片类型给的相似度，back 是只拍到背影"
+    },
+    "clockLead": 14,
+    "size": 290,
+    "hopPeek": 77,
+    "hopRise": 0.3,
+    "face": {
+      "x": 195,
+      "y": 310
+    },
+    "faceK": 0.78,
+    "faceReach": [
+      58,
+      58
+    ],
+    "holdMs": 1000,
+    "grabK": 0.42,
+    "followMs": 70,
+    "wobblePx": 5,
+    "fallMs": 430,
+    "hintAgainMs": 6000,
+    "autoLiftMs": 900,
+    "match": {
+      "front": 96,
+      "side": 71,
+      "tongue": 64,
+      "eyes": 58,
+      "blur": 23,
+      "nose": 9,
+      "back": 12
+    },
+    "runMs": 4600,
+    "runCurve": 2.1,
+    "glowMs": 900,
+    "afterRunMs": 500
+  }
+}

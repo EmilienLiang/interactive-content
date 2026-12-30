@@ -1,0 +1,53 @@
+/* S6 老板来了。类名以 s6- 开头 */
+.s6-world{position:absolute;left:0;top:0;width:390px;height:844px;transform-origin:0 0}
+.s6-world img{position:absolute;max-width:none}
+.s6-bg{left:-42.375px;top:0;width:474.75px;height:844px}
+.s6-door{opacity:0}
+/* 桌上笔记本的屏幕：S5 那张桌面的缩小版 */
+.s6-screen{position:absolute;overflow:hidden;background:radial-gradient(90% 80% at 24% 108%,#dfe6da 0,rgba(223,230,218,0) 62%),radial-gradient(80% 90% at 92% 100%,#e8d3b4 0,rgba(232,211,180,0) 60%),linear-gradient(#7ea3b4,#a9c2c4)}
+.s6-screen>div{position:absolute;left:18px;top:3px;width:115px;height:92px;border-radius:3px;background:linear-gradient(#fff 12px,#f3f4f6 12px);box-shadow:0 2px 8px rgba(24,38,48,.3)}
+.s6-screen i{position:absolute;left:8px;width:46px;height:9px;border-radius:3px;background:#fff}
+.s6-screen i:nth-child(1){top:3px;width:34px;height:6px;background:#c9ced6}.s6-screen i:nth-child(2){top:20px;width:52px}.s6-screen i:nth-child(3){top:35px;width:66px}
+.s6-screen i:nth-child(4){top:50px;width:38px;background:#2b2723}.s6-screen i:nth-child(5){top:65px;width:60px;background:#2b2723}
+.s6-mat{transform:translate(-50%,-50%);transition:filter .18s;filter:brightness(.93)}
+.s6-mat.on{filter:brightness(1.12) drop-shadow(0 0 12px rgba(255,250,230,.95))}
+.s6-mat.land{animation:s6-land .42s var(--pop)}
+@keyframes s6-land{35%{transform:translate(-50%,-50%) scale(1.07,.86)}}
+.s6-item{position:absolute;width:0;height:0}
+.s6-item>img{left:0;top:0;transform:translate(-50%,-50%)}
+.s6-flat>.paw{animation:none}
+.s6-flat{transform:scaleY(.52)}
+.s6-item.crushed>img{transform:translate(-50%,-38%) scale(1.28,.5);filter:brightness(.92);transition:transform .09s ease-out}
+.s6-item.seen>.paw{animation:s6-seen .5s var(--ease)}
+@keyframes s6-seen{40%{transform:translate(-50%,-50%) rotate(var(--rot)) scale(1.4)}}
+.s6-sheet{position:absolute;width:46px;height:5px;border-radius:1px;background:linear-gradient(#fffef9 55%,#d8d0bf);box-shadow:0 1px 1px rgba(60,48,30,.22);animation:s6-sheet .26s var(--pop) both}
+@keyframes s6-sheet{from{transform:translateY(-9px)}}
+.s6-bit{position:absolute;border-radius:45%;will-change:transform}
+.s6-ring{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:3px solid #fffdf6;animation:s6-ring .42s ease-out both}
+@keyframes s6-ring{from{transform:scale(.35);opacity:1}to{transform:scale(1.25);opacity:0}}
+.s6-count{position:absolute;left:0;right:0;top:44px;text-align:center;font-size:104px;line-height:1;font-weight:800;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:var(--ink);text-shadow:0 2px 0 rgba(253,250,242,.75),0 0 22px rgba(253,250,242,.8)}
+.s6-count b{display:inline-block}
+.s6-count b.t{animation:s6-tick .32s var(--ease)}
+.s6-count b.t.hot{animation:s6-hot .5s var(--ease)}
+.s6-count b.end{animation:s6-end .3s ease-in both}
+@keyframes s6-tick{from{transform:scale(1.18)}}
+@keyframes s6-hot{0%{transform:scale(1.62)}30%{transform:scale(1.2) rotate(-5deg)}55%{transform:scale(1.12) rotate(4deg)}}
+@keyframes s6-end{to{transform:scale(1.7);opacity:0}}
+.s6-shade{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(58,38,18,.42),rgba(58,38,18,0));transform:translate(-50%,-50%)}
+.s6-boss{position:absolute;left:0;top:0;width:0;height:0;visibility:hidden}
+.s6-boss.in .s6-look.in{visibility:visible}
+.s6-look{position:absolute;left:0;top:0;width:0;height:0;visibility:hidden;transform-origin:0 0}
+.s6-look img,.s6-low img{will-change:transform}
+.s6-leg.far{position:absolute;left:-22px;top:-22px;filter:brightness(.74)}
+.s6-low{position:absolute;visibility:hidden}.s6-low.in{visibility:visible}
+.s6-limb{position:absolute}.s6-limb.off{display:none}
+.s6-limb>.paw{animation:none;mix-blend-mode:multiply}.s6-limb>.paw.new{animation:s6-seen .5s .15s var(--ease)}
+.say.boss.s6-above span:after{left:calc(50% + 70px)}                                                     /* 老板站在右边，箭头跟过去 */
+.say.boss.s6-below span:after{top:auto;bottom:-5px;left:calc(50% + 58px);border-radius:0 0 3px 0}      /* 蹲下时气泡在他头顶上方，箭头朝下 */
+.s6-rain{position:absolute;will-change:transform}
+/* 群消息看完点这里继续：和旁白一样的小三角，外面套一个圆 */
+.s6-next{position:absolute;left:50%;bottom:5px;width:36px;height:36px;margin-left:-18px;border-radius:50%;background:#fffefa;box-shadow:var(--shadow);animation:s6-next .4s .25s var(--pop) both}
+.s6-next i{position:absolute;left:50%;top:50%;margin:-3px 0 0 -6px;border:6px solid transparent;border-top:8px solid var(--ink-2);border-bottom:0;animation:s6-nudge 1s ease-in-out infinite}
+.s6-next.bye{animation:none;opacity:0;transition:opacity .2s}
+@keyframes s6-next{from{transform:scale(.4);opacity:0}}
+@keyframes s6-nudge{50%{transform:translateY(4px)}}

@@ -1,0 +1,34 @@
+/* 签合同。纸的位置由程序按弹簧算，被咬住时跟着 Happy 的嘴走 */
+.s2-doc{position:absolute;left:32px;top:84px;width:326px;height:470px;transform-origin:0 0;will-change:transform}
+.s2-doc>.paper{inset:0;padding:22px 20px 0}
+.s2-doc.torn{filter:drop-shadow(0 5px 12px rgba(60,48,30,.24))}
+.s2-doc.torn>.paper{box-shadow:none}
+.s2-doc h2{letter-spacing:.3em;text-indent:.3em;margin-bottom:9px}
+.s2-party{display:flex;justify-content:space-between;padding:7px 2px;margin-bottom:9px;border:solid var(--line);border-width:1px 0;font-size:14.5px;line-height:1.5}
+.s2-doc p{font-size:14.5px;line-height:1.62;margin-top:7px;text-align:justify}
+.s2-sign{position:absolute;right:18px;bottom:18px;width:150px;height:112px;padding-top:9px;border:1.5px dashed #bcb09a;border-radius:5px;display:flex;align-items:flex-start;justify-content:center;font-size:12.5px;line-height:1.3;color:var(--ink-2);background:none}
+.s2-sign.call{border-color:var(--red);color:var(--red);animation:s2-call 1.2s ease-in-out infinite}
+@keyframes s2-call{50%{background:rgba(200,55,45,.1)}}
+/* 后脑勺压在纸上的影子：比头大一圈毛边，超出纸的部分不画 */
+.s2-dim{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none}
+.s2-dim i{position:absolute;left:-119px;top:-125px;width:238px;height:218px;background:radial-gradient(closest-side,rgba(70,50,24,.24) 76%,rgba(70,50,24,.09) 90%,rgba(70,50,24,0));will-change:transform}
+/* 折痕画在纸面上，松口后变淡留着 */
+.s2-folds{position:absolute;left:0;top:0;visibility:hidden;pointer-events:none}
+.s2-folds.old{opacity:.3;transition:opacity .35s}
+/* 被它咬下来叼走的小角 */
+.s2-chip{position:absolute;left:0;top:0;width:84px;height:80px;transform-origin:0 60px;filter:drop-shadow(0 2px 3px rgba(60,48,30,.35));will-change:transform}
+.s2-chip i{position:absolute;inset:0;background:#fdfaf2}
+/* 牙印：两排浅凹痕，紧贴纸角 */
+.s2-bite{position:absolute;left:0;bottom:0;width:80px;height:80px;pointer-events:none;animation:s2-bite .3s var(--ease) both}
+@keyframes s2-bite{from{opacity:0}}
+.s2-pad{position:absolute;left:14px;top:590px;width:118px;height:101px;filter:drop-shadow(3px 7px 7px rgba(60,40,20,.34));animation:s2-pad .5s var(--pop) both}
+.s2-pad img{width:100%;height:100%}
+.s2-pad.hit img{animation:s2-hit .3s var(--ease)}
+.s2-pad.away{transform:translateX(-170px);transition:transform .4s ease-in;animation:none}
+.s2-pad.call img{animation:s2-pad2 1.2s ease-in-out infinite}
+@keyframes s2-pad{from{transform:translateX(-170px) rotate(-30deg)}}
+@keyframes s2-pad2{50%{transform:scale(1.07)}}
+@keyframes s2-hit{35%{transform:scale(1.1,.84)}}
+.s2-stop{top:764px;animation:s2-stop .4s var(--pop) both}
+.s2-stop.wait{opacity:.55}.s2-stop.bye{animation:none;opacity:0;pointer-events:none}
+@keyframes s2-stop{from{transform:translateX(-50%) scale(.5);opacity:0}}

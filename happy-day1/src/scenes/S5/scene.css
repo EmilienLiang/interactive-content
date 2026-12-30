@@ -1,0 +1,49 @@
+/* 聊天窗口。蓝色只用在「自己的消息、可以点的字」上，老板用深色，和字幕气泡同一套 */
+/* 屏幕比手机画面宽，左右出画：桌面壁纸 + 后面一个窗口 + 群聊窗口。壁纸和 S6 桌上那台小笔记本的屏幕是同一套颜色 */
+.s5-bg{position:absolute;left:-54px;top:0;width:498px;height:844px;max-width:none}
+.s5-screen{position:absolute;overflow:hidden;background:radial-gradient(90% 80% at 24% 108%,#dfe6da 0,rgba(223,230,218,0) 62%),radial-gradient(80% 90% at 92% 100%,#e8d3b4 0,rgba(232,211,180,0) 60%),linear-gradient(#7ea3b4,#a9c2c4)}
+.s5-behind{position:absolute;border-radius:9px;background:linear-gradient(#e4e7ea 26px,#f8f9fa 26px);box-shadow:0 0 0 .5px rgba(30,44,54,.2),0 6px 18px rgba(24,38,48,.22)}
+.s5-win{position:absolute;overflow:hidden;border-radius:10px;box-shadow:0 0 0 .5px rgba(30,44,54,.28),0 8px 26px rgba(24,38,48,.34);display:flex;flex-direction:column;background:#f3f4f6;--blue:#2f6fde}
+.s5-ic{display:block;width:20px;height:20px;color:#8b9099}.s5-ic svg{display:block;width:100%;height:100%}
+.s5-head{flex:0 0 36px;display:flex;align-items:center;gap:8px;padding:0 12px;background:#fff;border-bottom:1px solid #e2e4e8}
+.s5-head b{flex:1;font-size:16px;font-weight:600}
+.s5-lights{display:flex;gap:5px;margin-right:3px}.s5-lights i{width:9px;height:9px;border-radius:50%;background:#ec6a5e}.s5-lights i+i{background:#f4bf4f}.s5-lights i+i+i{background:#61c554}
+.s5-logo{width:24px;height:24px;padding:3px;border-radius:7px;background:#e8ebf0;display:grid;grid-template-columns:1fr 1fr;gap:2px}.s5-logo i{border-radius:50%}
+.s5-list{flex:1;position:relative;overflow:hidden}
+.s5-inner{position:absolute;left:0;right:0;top:0;padding:5px 12px 6px;will-change:transform}
+
+.s5-row{position:relative;display:flex;align-items:flex-start;gap:8px;padding:4px 0;animation:s5-in .24s var(--ease) both;transform-origin:0 100%}
+.s5-row.me{flex-direction:row-reverse;transform-origin:100% 100%;animation:s5-pop .28s var(--pop) both}
+.s5-av{flex:0 0 32px;height:32px;margin-top:2px;border-radius:50%;overflow:hidden}.s5-av svg{display:block}
+.s5-col{display:flex;flex-direction:column;align-items:flex-start}.me .s5-col{align-items:flex-end}
+.s5-col b{font-size:12px;line-height:15px;font-weight:400;color:#858a93;margin-bottom:2px}
+.s5-bub{max-width:264px;padding:5px 11px;border-radius:4px 11px 11px;background:#fff;font-size:15px;line-height:21px;overflow-wrap:anywhere;box-shadow:0 1px 1px rgba(30,40,60,.05)}
+.me .s5-bub{border-radius:11px 4px 11px 11px;background:#cfe1ff}
+.s5-bub em{font-style:normal;color:var(--blue)}
+.s5-bub.pic{padding:3px;background:#fff}.s5-bub.pic img{width:54px;height:72px;object-fit:cover;border-radius:8px 2px 8px 8px}
+.boss .s5-col b{color:var(--ink);font-weight:700;font-size:13px}
+.boss .s5-bub{background:var(--ink);color:#fffdf7;font-size:17px;line-height:25px;font-weight:600;padding:7px 14px}
+.s5-recall{position:relative;align-self:center;margin:15px 2px 0 0;height:30px;padding:0 12px;border-radius:15px;background:#fff;color:var(--blue);font-size:14px;font-weight:600;line-height:30px;box-shadow:0 0 0 1px rgba(47,111,222,.34),0 2px 6px rgba(47,111,222,.14)}
+.s5-recall:before{content:"";position:absolute;inset:-13px -14px}      /* 手指的感应区比看到的大 */
+.s5-recall:active{background:#e6efff}
+.s5-recall:disabled{color:#a9adb5;background:#e9eaed;box-shadow:none;animation:s5-no .3s linear}
+.s5-sys{padding:6px 0;text-align:center;font-size:12.5px;line-height:18px;color:#8b9099;animation:s5-fade .3s both}
+.s5-row.gone{animation:none;overflow:hidden;padding:0}.s5-row.gone>*{opacity:0}.s5-row.gone>.s5-sys{position:absolute;left:0;right:0;top:0;opacity:1}
+
+/* 输入区 */
+.s5-box{flex:0 0 66px;padding:0 9px 8px;background:linear-gradient(#f3f4f6,#e3e6eb)}
+.s5-card{position:relative;height:100%;padding:5px 12px 0;border-radius:9px;background:#fff;box-shadow:0 0 0 1px #dcdfe5}
+.s5-bar{display:flex;gap:14px;height:20px}
+.s5-plane{margin-left:auto;color:#c3c7ce;transition:color .12s}.s5-plane.on{color:var(--blue)}
+.s5-line{position:relative;display:flex;align-items:center;height:26px;margin-top:4px;font-size:16px;line-height:26px}
+.s5-typed{display:flex;white-space:pre}.s5-typed span{display:block;animation:s5-key .16s var(--pop) both}.s5-typed img{width:27px;height:36px;margin-top:-8px;border-radius:4px;object-fit:cover;animation:s5-key .2s var(--pop) both}
+.s5-line.raw .s5-typed{letter-spacing:.06em;box-shadow:inset 0 -1.5px #6b7078}
+.s5-caret{width:1.5px;height:18px;margin-left:2px;background:var(--blue);animation:s5-blink 1s steps(1) infinite}
+.s5-ime{position:absolute;left:7px;bottom:31px;display:flex;padding:3px;border-radius:8px;background:#fff;box-shadow:0 0 0 1px #dcdfe4,0 5px 16px rgba(30,40,60,.18);font-size:15px;line-height:26px;animation:s5-fade .12s both}
+.s5-ime span{padding:0 8px;border-radius:6px;white-space:nowrap;color:#3b3f46}.s5-ime span.on{background:var(--blue);color:#fff}.s5-ime span.hit{transform:scale(.93);filter:brightness(.82)}
+@keyframes s5-in{from{transform:translateY(16px);opacity:0}}
+@keyframes s5-pop{from{transform:translateY(12px) scale(.8);opacity:0}}
+@keyframes s5-key{from{transform:translateY(-7px) scale(1.5);opacity:0}}
+@keyframes s5-fade{from{opacity:0}}
+@keyframes s5-blink{50%{opacity:0}}
+@keyframes s5-no{25%{transform:translateX(-3px)}50%{transform:translateX(3px)}75%{transform:translateX(-2px)}}

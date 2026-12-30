@@ -1,0 +1,38 @@
+{
+  "text": {
+    "S0.notice.from": "人事系统",
+    "S0.notice.body": "今日 9:00 有一位新员工前来报到，请尽快核验入职登记表",
+    "S0.form.title": "新员工入职登记表",
+    "S0.form.name": "Happy",
+    "S0.form.breed": "马尔济斯",
+    "S0.form.job": "首席快乐官",
+    "S0.form.exp": "在家巡逻全屋，按时迎接家长下班，偶尔拆快递盒",
+    "S0.form.skill": "握手，搞破坏，第一时间听见拆零食袋的声音",
+    "S0.form.pay": "每天两根鸡肉干，日结",
+    "S0.form.photo": "入职当天现场补拍",
+    "S0.form.labels": [
+      "姓名",
+      "品种",
+      "应聘岗位",
+      "工作经历",
+      "特长",
+      "期望薪资",
+      "照片"
+    ],
+    "S0.btn": "办理入职",
+    "S0.stamp": "准予入职",
+    "S0.narr": "这只狗你本来就认识，入职章已经盖了，先带它去拍工牌照吧。"
+  },
+  "tune": {
+    "beforeNotice": 500,
+    "nudgeEvery": 2600,
+    "rowEvery": 130,
+    "beforeButton": 500,
+    "stampHold": 650,
+    "happyY": 934,
+    "happySize": 400,
+    "knockAt": 190,
+    "afterBark": 250,
+    "knockCap": 600
+  }
+}

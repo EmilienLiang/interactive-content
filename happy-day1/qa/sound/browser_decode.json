@@ -1,0 +1,498 @@
+[
+ {
+  "key": "boss_l1",
+  "seconds": 2.56,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_l2",
+  "seconds": 3.1,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_l3",
+  "seconds": 3.04,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "bark1",
+  "seconds": 0.3909,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "bark2",
+  "seconds": 0.3894,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "bark3",
+  "seconds": 0.4166,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0001,
+  "last": 0
+ },
+ {
+  "key": "bark_double",
+  "seconds": 0.8036,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "yip",
+  "seconds": 0.1377,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0003,
+  "last": 0.0001
+ },
+ {
+  "key": "awoo1",
+  "seconds": 1.6808,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "awoo2",
+  "seconds": 1.8261,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "whimper1",
+  "seconds": 1.2727,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "whimper2",
+  "seconds": 0.88,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0002,
+  "last": 0
+ },
+ {
+  "key": "growl",
+  "seconds": 1.4789,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "pant",
+  "seconds": 2.793,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0002,
+  "last": 0.0022
+ },
+ {
+  "key": "sniff",
+  "seconds": 2,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "munch",
+  "seconds": 3.2581,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0094,
+  "last": 0.0043
+ },
+ {
+  "key": "yawn",
+  "seconds": 1.6333,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "snore",
+  "seconds": 3.7768,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "ui_tap",
+  "seconds": 0.12,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0246,
+  "last": 0
+ },
+ {
+  "key": "notify",
+  "seconds": 0.88,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0002,
+  "last": 0
+ },
+ {
+  "key": "paper",
+  "seconds": 0.57,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0009,
+  "last": 0
+ },
+ {
+  "key": "stamp",
+  "seconds": 0.4307,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0094,
+  "last": -0.001
+ },
+ {
+  "key": "shutter",
+  "seconds": 0.35,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "squeak",
+  "seconds": 0.5185,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0021,
+  "last": 0
+ },
+ {
+  "key": "tear",
+  "seconds": 0.73,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0002,
+  "last": 0
+ },
+ {
+  "key": "ink",
+  "seconds": 0.37,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0002,
+  "last": -0.0001
+ },
+ {
+  "key": "paw_pat",
+  "seconds": 0.3273,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0101,
+  "last": -0.0036
+ },
+ {
+  "key": "slide_next",
+  "seconds": 0.5429,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "glitch",
+  "seconds": 0.65,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0023,
+  "last": 0
+ },
+ {
+  "key": "boing",
+  "seconds": 1.2,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "keys",
+  "seconds": 1.64,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.017,
+  "last": 0
+ },
+ {
+  "key": "msg_send",
+  "seconds": 0.32,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0016,
+  "last": 0.0001
+ },
+ {
+  "key": "msg_in",
+  "seconds": 0.152,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0001,
+  "last": 0.0001
+ },
+ {
+  "key": "recall",
+  "seconds": 0.35,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "steps",
+  "seconds": 10.3,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "step1",
+  "seconds": 0.3255,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0218,
+  "last": 0.0001
+ },
+ {
+  "key": "tick",
+  "seconds": 0.06,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0072,
+  "last": 0
+ },
+ {
+  "key": "wipe",
+  "seconds": 0.69,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0002,
+  "last": 0
+ },
+ {
+  "key": "pickup",
+  "seconds": 0.52,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "door",
+  "seconds": 1.5,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "crunch",
+  "seconds": 0.73,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0001,
+  "last": 0
+ },
+ {
+  "key": "cheer",
+  "seconds": 3.68,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "beep_ok",
+  "seconds": 0.285,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0012,
+  "last": 0
+ },
+ {
+  "key": "beep_no",
+  "seconds": 0.37,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "whoosh",
+  "seconds": 0.69,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0001,
+  "last": 0
+ },
+ {
+  "key": "card",
+  "seconds": 0.48,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "m_main_a",
+  "seconds": 58.499,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0013,
+  "last": -0.0017
+ },
+ {
+  "key": "m_main_b",
+  "seconds": 57.927,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.006,
+  "last": 0.0068
+ },
+ {
+  "key": "m_main_c",
+  "seconds": 48,
+  "channels": 1,
+  "rate": 44100,
+  "first": -0.0055,
+  "last": -0.0055
+ },
+ {
+  "key": "m_rush_a",
+  "seconds": 32.3,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0085,
+  "last": 0.0068
+ },
+ {
+  "key": "m_rush_b",
+  "seconds": 40.501,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0275,
+  "last": 0.0148
+ },
+ {
+  "key": "m_end_a",
+  "seconds": 54.641,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0094,
+  "last": 0
+ },
+ {
+  "key": "m_end_b",
+  "seconds": 43.154,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0.0169,
+  "last": 0.0183
+ },
+ {
+  "key": "boss_a_l1",
+  "seconds": 2.17,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_a_l2",
+  "seconds": 1.84,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_a_l3",
+  "seconds": 2.3,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_b_l1",
+  "seconds": 2.1,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_b_l2",
+  "seconds": 1.81,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_b_l3",
+  "seconds": 1.92,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_c_l1",
+  "seconds": 2.32,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_c_l2",
+  "seconds": 1.8,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ },
+ {
+  "key": "boss_c_l3",
+  "seconds": 1.89,
+  "channels": 1,
+  "rate": 44100,
+  "first": 0,
+  "last": 0
+ }
+]

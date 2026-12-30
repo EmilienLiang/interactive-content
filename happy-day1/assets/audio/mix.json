@@ -1,0 +1,22 @@
+{
+ "cheer": 0.9,
+ "door": 1.25,
+ "growl": 1.25,
+ "munch": 1.15,
+ "yawn": 1.1,
+ "boing": 0.85,
+ "shutter": 0.85,
+ "tear": 0.85,
+ "pant": 1.35,
+ "sniff": 1.15,
+ "snore": 1.35,
+ "paper": 1.4,
+ "recall": 1.2,
+ "ui_tap": 1.25,
+ "msg_send": 1.1,
+ "msg_in": 1.4,
+ "keys": 1.35,
+ "m_main": 2.4,
+ "m_rush": 2.4,
+ "m_end": 2.4
+}

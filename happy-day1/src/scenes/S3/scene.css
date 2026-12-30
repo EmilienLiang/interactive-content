@@ -1,0 +1,87 @@
+/* S3 环节自己的样式。类名请以 s3- 开头，避免和别的环节撞名 */
+.s-S3{--s3:#48708a}
+.s3-prop,.s3-shade{position:absolute}
+.s3-shade{border-radius:50%;background:radial-gradient(closest-side,rgba(74,50,22,.42),rgba(74,50,22,.2) 55%,rgba(74,50,22,0));transition:opacity .12s}
+.s3-print{position:absolute;width:0;height:0;transform:scaleY(.5);opacity:.62}
+
+/* 投影幕 */
+.s3-screen{position:absolute;left:28px;top:80px;width:334px;height:266px;background:#fffefa;box-shadow:0 10px 26px rgba(74,56,30,.24);transform-origin:50% 0}
+.s3-screen:before{content:"";position:absolute;left:-9px;right:-9px;top:-7px;height:15px;border-radius:7px;background:linear-gradient(#6b655d,#3d3832);z-index:4;box-shadow:0 2px 5px rgba(43,39,35,.3)}
+.s3-screen:after{content:"";position:absolute;left:-4px;right:-4px;bottom:-5px;height:7px;border-radius:3px;background:linear-gradient(#5b554e,#3d3832);z-index:4}
+.s3-view{position:absolute;inset:0;overflow:hidden}
+.s3-slide{position:absolute;inset:0;padding:26px 17px 0 23px;background:#fffefa;animation:s3-in .36s var(--ease) both}
+.s3-slide.out{animation:s3-out .36s var(--ease) both}
+.s3-slide:not(.cover):before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:var(--s3)}
+@keyframes s3-in{from{transform:translateX(100%)}}
+@keyframes s3-out{to{transform:translateX(-34%);opacity:.3}}
+.s3-slide.cover{padding:58px 17px 0;background:var(--s3);color:#fffefa;text-align:center;animation:none}
+.s3-slide.cover.out{animation:s3-out .36s var(--ease) both}
+.s3-slide.cover h3{font-size:30px;line-height:1.4;font-weight:700;letter-spacing:.03em;margin-top:8px}
+.s3-logo svg{width:76px;height:76px;opacity:.92}
+.s3-slide h4{font-size:18px;line-height:1.4;font-weight:700;color:var(--s3);margin-bottom:8px}
+.s3-slide p{font-weight:700;line-height:1.6;white-space:nowrap;color:#c6beb0}
+.s3-slide p span{transition:color .12s}
+.s3-slide p .on{color:var(--ink)}
+.s3-pic{position:absolute;right:20px;bottom:22px;width:88px;height:88px;color:var(--s3)}
+.s3-logo svg,.s3-pic svg{display:inline-block}
+.s3-pic svg{width:100%;height:100%}
+.s3-dots{position:absolute;left:23px;bottom:22px;display:flex;gap:5px;z-index:2}
+.s3-dots i{display:block;width:15px;height:5px;border-radius:3px;background:#e4dccd;overflow:hidden}
+.s3-dots b{display:block;width:0;height:100%;background:var(--s3)}
+
+/* 被咬线时的抽风 */
+.s3-screen.glitch .s3-slide{animation:s3-shake .34s steps(1) infinite}
+.s3-screen.glitch .s3-view:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(rgba(43,39,35,.13) 0 2px,transparent 2px 5px),linear-gradient(transparent 0 16%,rgba(72,112,138,.4) 16% 21%,transparent 21% 47%,rgba(43,39,35,.5) 47% 50%,transparent 50% 71%,rgba(242,184,75,.4) 71% 77%,transparent 77%);background-size:100% 100%,100% 130%;animation:s3-roll .5s steps(7) infinite}
+.s3-screen.glitch .s3-dots b{background:#a99f90}
+@keyframes s3-shake{0%{transform:translate(-7px,2px) skewX(3deg)}22%{transform:translate(9px,-2px) skewX(-5deg)}40%{transform:translate(-3px,0)}58%{transform:translate(5px,4px) scaleY(1.05)}78%{transform:translate(-10px,-3px) skewX(7deg)}}
+@keyframes s3-roll{from{background-position:0 0,0 -80px}to{background-position:0 0,0 190px}}
+
+/* 插座和线 */
+.s3-socket{position:absolute;left:325px;top:408px;width:30px;height:34px;border-radius:5px;background:#f8f4ea;box-shadow:0 1px 3px rgba(74,56,30,.4),inset 0 0 0 1px rgba(74,56,30,.1)}
+.s3-socket:before{content:"";position:absolute;left:8px;top:10px;width:14px;height:15px;border-radius:4px;background:#3d3832}
+.s3-cable,.s3-cable svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.s3-cable path{fill:none;stroke:#2f2a26;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.s3-cable path+path{stroke:#7d756b;stroke-width:1.2;transform:translate(-1px,-1px)}
+
+/* 计数 */
+.s3-chips{position:absolute;right:68px;top:14px;display:flex;gap:8px}
+.s3-chip{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px 0 9px;border-radius:16px;background:rgba(253,250,242,.94);box-shadow:0 1px 6px rgba(60,48,30,.16)}
+.s3-chip b{font-size:17px;line-height:1;min-width:10px;text-align:center;font-variant-numeric:tabular-nums}
+.s3-chip svg,.s3-chip img{width:22px;height:22px}
+.s3-chip.pop{animation:s3-pop .42s var(--pop)}
+@keyframes s3-pop{30%{transform:scale(1.32)}}
+.s3-fly{position:absolute;left:0;top:0;width:40px;height:40px}
+
+/* 讲课按钮 */
+.s3-hold{position:absolute;left:131px;top:716px;width:128px;height:128px;transition:transform .3s var(--ease),opacity .3s}
+.s3-hold.bye{transform:translateY(60px);opacity:0}
+.s3-prog{position:absolute;left:4px;top:4px;width:120px;height:120px;transform:rotate(-90deg)}
+.s3-prog circle{fill:none;stroke:rgba(253,250,242,.92);stroke-width:9}
+.s3-prog circle+circle{stroke:var(--s3);stroke-dasharray:100 100;stroke-dashoffset:100}
+.s3-face{position:absolute;left:16px;top:16px;width:96px;height:96px;border-radius:50%;background:var(--ink);color:#fffdf7;font-style:normal;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 7px 0 #15110e,0 12px 20px rgba(43,39,35,.34);transform:translateY(-4px);transition:transform .09s ease-out,box-shadow .09s ease-out,background .15s}
+.s3-face svg{width:31px;height:31px}
+.s3-face span{font-size:16px;font-weight:700;line-height:1.3;letter-spacing:.02em}
+.s3-hold.down .s3-face{transform:translateY(3px);box-shadow:0 0 0 #15110e,0 2px 6px rgba(43,39,35,.3)}
+.s3-hold.talk .s3-face{background:#34566c}
+.s3-hold.call .s3-face{animation:s3-call .9s ease-in-out infinite}
+@keyframes s3-call{50%{transform:translateY(-10px)}}
+.s3-hold.full .s3-prog{animation:s3-full .34s var(--ease)}
+@keyframes s3-full{40%{transform:rotate(-90deg) scale(1.13)}}
+.s3-hold.stuck .s3-prog circle+circle{stroke:#a99f90}
+.s3-hold.no{animation:s3-no .3s linear}
+@keyframes s3-no{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
+.s3-wave{position:absolute;inset:8px;border-radius:50%;border:3px solid var(--s3);opacity:0}
+.s3-hold.talk .s3-wave{animation:s3-wave 1.1s ease-out infinite}
+.s3-hold.talk .s3-wave.two{animation-delay:.55s}
+@keyframes s3-wave{0%{transform:scale(1);opacity:.6}100%{transform:scale(1.42);opacity:0}}
+
+/* 点中、哆嗦、饼干渣、提示圈 */
+.s3-tap{position:absolute;width:56px;height:56px;margin:-28px 0 0 -28px;border-radius:50%;border:4px solid #fffdf7;box-shadow:0 0 0 1px rgba(43,39,35,.14);animation:s3-tap .4s ease-out both}
+@keyframes s3-tap{from{transform:scale(.3);opacity:1}to{transform:scale(1.15);opacity:0}}
+.s3-burst{position:absolute;width:60px;height:40px;margin:-40px 0 0 -30px;color:var(--ink);animation:s3-burst .4s var(--pop) both}
+.s3-burst svg{width:100%;height:100%}
+@keyframes s3-burst{from{transform:scale(.3) translateY(20px);opacity:0}}
+.s3-crumb{position:absolute;width:8px;height:7px;border-radius:45% 55% 60% 40%;background:#c8924c;box-shadow:inset -1px -1px 0 #a8743a;animation:s3-cx .75s linear both}
+@keyframes s3-cx{0%{transform:translate(0,0) scale(var(--s))}45%{transform:translate(calc(var(--dx)*.5),var(--dy)) rotate(140deg) scale(var(--s));animation-timing-function:ease-in}85%{opacity:1}100%{transform:translate(var(--dx),84px) rotate(320deg) scale(var(--s));opacity:0}}
+.s3-ring{position:absolute;border-radius:50%;border:4px dashed #fffdf7;filter:drop-shadow(0 1px 3px rgba(43,39,35,.5));animation:s3-ring 1s ease-in-out infinite}
+@keyframes s3-ring{50%{transform:scale(1.09)}}

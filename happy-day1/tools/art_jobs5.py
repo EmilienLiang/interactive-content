@@ -1,0 +1,8 @@
+import json
+from pathlib import Path
+R = Path(__file__).resolve().parent.parent
+T = " Handmade miniature toy prop made of matte polymer clay, fat, puffy, rounded and slightly wobbly, subtle fingerprints, real physical light from the upper left, exactly the same clay material and colour world as the reference photo of the miniature toy room. A real three-dimensional object, not an illustration. This single object only, isolated on a fully transparent background, crisp clean edges, whole object inside the frame with a small margin, no cast shadow outside the object, no text, no letters, no logos."
+jobs = [
+ dict(id="stool_B", out="assets_src/props/stool_B", ar="1:1", size="1K", transparent=True, refs=["assets_src/scenes/trainB_b.jpg"], prompt="A small low chubby stool with a wide pillow-like butter-yellow seat and four very short stubby rounded legs in caramel, about twice as wide as it is high. Straight front view, camera very slightly above the seat." + T),
+ dict(id="cabinet_B", out="assets_src/props/cabinet_B", ar="1:1", size="1K", transparent=True, refs=["assets_src/scenes/trainB_b.jpg"], prompt="A small low open-front snack cabinet, about as wide as it is high, straight-on front view, coral-orange clay box with thick rounded edges. One inner shelf high up; the narrow upper compartment holds two plain rounded cream boxes. The big lower compartment is wide open without a door, deep inside, and on its floor stand a jar of reddish-brown chicken jerky sticks, a bowl of bone-shaped plain biscuits and a bowl of pale yellow apple cubes, all made of clay." + T)]
+(R / "assets_src/scenes/jobs5.json").write_text(json.dumps(jobs, ensure_ascii=False, indent=1), encoding="utf-8")

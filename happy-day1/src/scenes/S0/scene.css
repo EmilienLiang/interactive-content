@@ -1,0 +1,17 @@
+/* 开场：入职登记表。纸用外壳的 .paper，位置由程序按弹簧算 */
+.s0-form{left:32px;top:112px;width:326px;height:538px;padding:20px 16px 16px;visibility:hidden;will-change:transform}
+.s0-form h2{margin-bottom:14px}
+.s0-form .sheet{position:relative}
+.s0-form .sheet .row{min-height:47px}
+.s0-form .sheet .row>span{font-size:15px}
+.s0-form .row.s0-top{margin-right:104px}
+.s0-form .row.s0-tall{min-height:76px}
+.s0-form .row>span{opacity:0;transform:translateY(5px);transition:opacity .24s,transform .24s var(--ease)}
+.s0-form .row.on>span{opacity:1;transform:none}
+.s0-photo{position:absolute;right:0;top:0;width:104px;height:143px;padding:8px 9px 10px;border-left:1px solid var(--line);display:flex;flex-direction:column;gap:5px;text-align:center}
+.s0-photo b{font-size:13px;font-weight:500;line-height:1.3;color:var(--ink-2)}
+.s0-photo span{flex:1;display:flex;align-items:center;justify-content:center;padding:0 14px;border:1.5px dashed #bcb09a;border-radius:3px;font-size:12.5px;line-height:1.5;color:#988d7b}
+.s0-btn{top:686px;animation:s0-btn .4s var(--pop) both}
+.s0-btn.bye{animation:none;opacity:0;pointer-events:none}
+@keyframes s0-btn{from{transform:translateX(-50%) scale(.6);opacity:0}}
+

@@ -1,0 +1,73 @@
+{
+  "text": {
+    "S6.narr": "门外响起皮鞋声，离你的工位越来越近了。",
+    "S6.hint": "十秒内擦掉红爪印，点文件和饼干渣收好，再把 Happy 拖回垫子上",
+    "S6.boss.l1": "群里那个放假通知，是谁批的？",
+    "S6.boss.l2": "行，明天就放一天，不调休。",
+    "S6.boss.l3": "对了，它试用期免了，你走一下流程。",
+    "S6.group.boss": "明天全员放假一天，不调休，大家注意休息。",
+    "S6.group.cheer": [
+      "设计：老板大气，谢睿大气",
+      "销售：这就去把明天的闹钟全删了",
+      "财务：收到，祝各位和首席快乐官假期愉快"
+    ]
+  },
+  "tune": {
+    "_说明": {
+      "countMs": "十秒倒计时。第一次碰到爪印、文件、饼干渣或 Happy 才开始走，之前一直停着",
+      "farVolume": "还没动手时，走廊远处脚步声的音量",
+      "stride": "老板一步迈多远，设计像素；stepMs 是一步多久，turnMs 是转身中间那一下停多久",
+      "tuck": "刚蹲下时收在身前的手的位置，palmAt 是摊开看的掌心的位置，都以蹲姿图左上角为原点",
+      "bossX": "老板站定的横坐标，大小和脚底高度在 assets/scenes/meta.json 的 bg_office.boss"
+    },
+    "farVolume": 0.22,
+    "countMs": 10000,
+    "allDoneMs": 600,
+    "rubPx": 480,
+    "rubRadius": 46,
+    "tapRadius": 44,
+    "matReach": [
+      104,
+      84
+    ],
+    "backMs": 620,
+    "bossX": 290,
+    "stepMs": 620,
+    "stride": 226,
+    "turnMs": 110,
+    "stepSound": "step1",
+    "stepRate": 1,
+    "stepVolume": 0.7,
+    "crunchPauseMs": 260,
+    "lookMs": 520,
+    "jumpMs": 460,
+    "pawMs": 560,
+    "squatMs": 330,
+    "handStopMs": 220,
+    "tuck": [31, 336],
+    "reachMs": 520,
+    "releaseMs": 420,
+    "palmAt": [44, 272],
+    "sayUp": 74,
+    "shakeDelayMs": 300,
+    "holdMs": 1450,
+    "shakeMs": 1100,
+    "shakePx": 13,
+    "beatMs": 1300,
+    "printMs": 1500,
+    "camera": {
+      "x": 195,
+      "y": 424,
+      "s": 1.005,
+      "ms": 900
+    },
+    "voMs": {
+      "boss_l1": 2600,
+      "boss_l2": 2500,
+      "boss_l3": 3000
+    },
+    "noticeGapMs": 820,
+    "cheerMs": 2600,
+    "runView": "run_b"
+  }
+}
